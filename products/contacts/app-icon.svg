@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="GoreeCloud Contacts">
+  <rect x="4" y="4" width="120" height="120" rx="30" fill="#00697A"/>
+  <path d="M35 30H88Q96 30 96 38V90Q96 98 88 98H35Q28 98 28 91V37Q28 30 35 30Z" fill="#C4F2F4"/>
+  <path d="M96 42H103V53H96ZM96 61H103V72H96ZM96 80H103V91H96Z" fill="#FFFFFF"/>
+  <path d="M62 43A13 13 0 1 1 62 69A13 13 0 1 1 62 43ZM42 88V84C42 75 51 72 62 72C73 72 82 75 82 84V88Z" fill="#064D58"/>
+</svg>

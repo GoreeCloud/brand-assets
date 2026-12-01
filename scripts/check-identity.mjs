@@ -2,6 +2,8 @@ import {readFileSync} from 'node:fs';
 import {createHash} from 'node:crypto';
 
 const expected={
+  'products/contacts/app-icon.svg':'2281264bda184023bb4586bc6ea590a4833aa9b4',
+  'products/contacts/favicon.svg':'2281264bda184023bb4586bc6ea590a4833aa9b4',
   'brand/goreecloud/profile-logo-1024.png':'ce1a975bd0500bc7f79386926decb1be3523b992',
   'brand/goreecloud/logo.svg':'c171733ccb86ba5349f27a5d64f5ff8db59a82f4',
   'brand/goreecloud/app-icon.svg':'c171733ccb86ba5349f27a5d64f5ff8db59a82f4',
