@@ -2,6 +2,9 @@ import {readFileSync} from 'node:fs';
 import {createHash} from 'node:crypto';
 
 const expected={
+  'products/github-access/app-icon.svg':'85761dfc25ea4b3ced8562f90ca3419a99ed3f69',
+  'products/github-access/favicon.svg':'85761dfc25ea4b3ced8562f90ca3419a99ed3f69',
+
   'products/contacts/app-icon.svg':'2281264bda184023bb4586bc6ea590a4833aa9b4',
   'products/contacts/favicon.svg':'2281264bda184023bb4586bc6ea590a4833aa9b4',
   'brand/goreecloud/profile-logo-1024.png':'ce1a975bd0500bc7f79386926decb1be3523b992',

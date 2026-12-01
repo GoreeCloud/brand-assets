@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="GoreeCloud GitHub Access">
+  <rect x="4" y="4" width="120" height="120" rx="30" fill="#1E3A8A"/>
+  <path d="M46 47V81M84 47V53Q84 67 70 67H46" fill="none" stroke="#DBEAFE" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M46 30A9 9 0 1 1 46 48A9 9 0 1 1 46 30ZM84 30A9 9 0 1 1 84 48A9 9 0 1 1 84 30ZM46 80A9 9 0 1 1 46 98A9 9 0 1 1 46 80Z" fill="#FFFFFF"/>
+</svg>
