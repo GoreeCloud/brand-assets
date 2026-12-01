@@ -354,6 +354,13 @@
       "review_state": "copyright_and_trademark_review_required"
     },
     {
+      "path": "products/dialer/app-icon.svg",
+      "git_blob_sha1": "a7569453f2a30cc11fee5eb8f758e95f21ec98ef",
+      "source_group": "dialer_approved_composite_material_icons_phone_apache_2_0",
+      "external_artwork_license": null,
+      "review_state": "copyright_and_trademark_review_required"
+    },
+    {
       "path": "products/gc-ui/app-icon.svg",
       "git_blob_sha1": "f931dada18f8743706981ea6eb1e61f426d96170",
       "source_group": "product_identity_master_or_derivative",
