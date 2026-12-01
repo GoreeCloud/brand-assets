@@ -31,6 +31,8 @@ The [per-file rights manifest](ASSET-RIGHTS-MANIFEST.json) provides a source-pin
 
 This mapping is **group-level** and based on inspected current-source evidence. Before public art licensing, inventory each relevant source and generated derivative, confirm creator/rightsholder authority, check inherited licenses, font/image/stock provenance, attribution, and relevant existing consumer distribution terms. A root software license is insufficient proof that those checks are complete.
 
+Dialer-specific provenance: see [approved launcher identity](../products/dialer/README.md). The upstream Google Material Icons phone design is Apache-2.0; the composite artwork has no additional public grant here.
+
 ## Next rights decisions
 
 1. Confirm the founder/rightsholder's intended **copyright license** for the permanent umbrella master separately from trademark and endorsement permissions. Do not edit its bytes, geometry, color or SHA-256 pin.
