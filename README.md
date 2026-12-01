@@ -22,6 +22,10 @@ available alongside it. Do not replace the umbrella G with the GoreeCloud UI
 mark or automatically recolor its official geometry. Consumer adoption and
 human visual/favicon acceptance remain distinct gates.
 
+## GoreeCloud Contacts
+
+The first-party [Contacts app icon and favicon](products/contacts/README.md) are centrally maintained from original source vectors. Consumer build and founder visual acceptance are separate gates.
+
 ## Verified asset recovery
 
 ### GoreeCloud UI
