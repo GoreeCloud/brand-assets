@@ -354,6 +354,13 @@
       "review_state": "copyright_and_trademark_review_required"
     },
     {
+      "path": "products/gallery/candidates/mosaic-stack.svg",
+      "git_blob_sha1": "67e993571fffbe0044c3ff1339a5e0c6c1e0afe4",
+      "source_group": "original_gallery_icon_candidate_unapproved",
+      "external_artwork_license": null,
+      "review_state": "copyright_and_trademark_review_required"
+    },
+    {
       "path": "products/gc-ui/app-icon.svg",
       "git_blob_sha1": "f931dada18f8743706981ea6eb1e61f426d96170",
       "source_group": "product_identity_master_or_derivative",

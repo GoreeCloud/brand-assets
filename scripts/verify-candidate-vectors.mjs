@@ -8,7 +8,8 @@ import assert from 'node:assert/strict';
 const candidates=[
   'products/notify/candidates/linux-app-icon.svg',
   'products/notify/candidates/web-favicon.svg',
-  'products/photos/candidates/linux-app-icon.svg'
+  'products/photos/candidates/linux-app-icon.svg',
+  'products/gallery/candidates/mosaic-stack.svg'
 ];
 for(const name of candidates){
  const svg=readFileSync(new URL('../'+name,import.meta.url),'utf8');
