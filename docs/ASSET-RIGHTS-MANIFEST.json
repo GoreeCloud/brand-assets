@@ -886,6 +886,20 @@
       "review_state": "copyright_and_trademark_review_required"
     },
     {
+      "path": "products/ntfy/candidates/relay-n-v1/app-icon.svg",
+      "git_blob_sha1": "c44bd9311c641bb1f61de461c4c57be7e0390025",
+      "source_group": "unapproved_product_identity_candidate",
+      "external_artwork_license": null,
+      "review_state": "copyright_and_trademark_review_required"
+    },
+    {
+      "path": "products/ntfy/candidates/relay-n-v1/symbol.svg",
+      "git_blob_sha1": "a0fbc2e0c0ebc8a125dace00765488ef7f7f937e",
+      "source_group": "unapproved_product_identity_candidate",
+      "external_artwork_license": null,
+      "review_state": "copyright_and_trademark_review_required"
+    },
+    {
       "path": "products/photos/app-icon.svg",
       "git_blob_sha1": "3231d720b1ae17a2c49f4d58e98c60acd331118a",
       "source_group": "product_identity_master_or_derivative",

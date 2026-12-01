@@ -1,0 +1,16 @@
+{
+  "schema": "ntfy-identity-candidate.v1",
+  "status": "unapproved-source-study",
+  "founder_visual_approval": false,
+  "consumer_adoption": "not-started",
+  "files": {
+    "app-icon.svg": {
+      "sha256": "49ba5d34faae78506c5d2b2e6068ac05537d91c9bcb98d9874354f064eca81ea",
+      "bytes": 521
+    },
+    "symbol.svg": {
+      "sha256": "e8e1e3a2abb57ba44a8888ad8ef974c0ff7dc66c8410c560d5228e2385ba8feb",
+      "bytes": 260
+    }
+  }
+}

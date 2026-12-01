@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">NTFY Relay N candidate</title>
+  <desc id="desc">An angular white N with a pale cyan relay endpoint on a deep lagoon tile.</desc>
+  <rect x="12" y="12" width="488" height="488" rx="116" fill="#00697A"/>
+  <path d="M144 354V158h55l169 196V158" fill="none" stroke="#FFFFFF" stroke-width="56" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="368" cy="158" r="28" fill="#C4F2F4"/>
+</svg>
