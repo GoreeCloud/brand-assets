@@ -551,7 +551,7 @@
     },
     {
       "path": "products/launcher/app-icon.svg",
-      "git_blob_sha1": "8f4b59888c403dc9a0b1d41683b7d19fff02875f",
+      "git_blob_sha1": "b5e770929366868eb44da44e1278417309ff5a69",
       "source_group": "goreecloud_original_launcher_product_identity",
       "external_artwork_license": null,
       "review_state": "copyright_and_trademark_review_required"

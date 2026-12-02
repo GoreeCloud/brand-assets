@@ -2,7 +2,7 @@ import {readFileSync} from 'node:fs';
 import {createHash} from 'node:crypto';
 
 const expected={
-  'products/launcher/app-icon.svg':'8f4b59888c403dc9a0b1d41683b7d19fff02875f',
+  'products/launcher/app-icon.svg':'b5e770929366868eb44da44e1278417309ff5a69',
   'products/dialer/app-icon.svg':'a7569453f2a30cc11fee5eb8f758e95f21ec98ef',
   'products/github-access/app-icon.svg':'85761dfc25ea4b3ced8562f90ca3419a99ed3f69',
   'products/github-access/favicon.svg':'85761dfc25ea4b3ced8562f90ca3419a99ed3f69',

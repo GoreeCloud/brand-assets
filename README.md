@@ -28,7 +28,7 @@ The first-party [GitHub Access icon and favicon](products/github-access/README.m
 
 ## GoreeCloud Launcher
 
-The [Home Grid identity](products/launcher/README.md) provides a first-party adaptive Android icon, pending founder visual review.
+The [Focus Grid candidate](products/launcher/README.md) provides a first-party adaptive Android icon, pending founder visual review.
 
 ## GoreeCloud Contacts
 
