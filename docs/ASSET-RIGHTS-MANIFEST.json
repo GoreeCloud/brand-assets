@@ -550,6 +550,13 @@
       "review_state": "copyright_and_trademark_review_required"
     },
     {
+      "path": "products/launcher/app-icon.svg",
+      "git_blob_sha1": "b5e770929366868eb44da44e1278417309ff5a69",
+      "source_group": "goreecloud_original_launcher_product_identity",
+      "external_artwork_license": null,
+      "review_state": "copyright_and_trademark_review_required"
+    },
+    {
       "path": "products/messenger/app-icon.svg",
       "git_blob_sha1": "3422fc05429233a22b7f543a69cb9d78c2fd91d4",
       "source_group": "product_identity_master_or_derivative",
