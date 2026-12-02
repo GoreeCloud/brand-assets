@@ -26,6 +26,10 @@ human visual/favicon acceptance remain distinct gates.
 
 The first-party [GitHub Access icon and favicon](products/github-access/README.md) are original Ocean-token vectors. Founder visual review and consumer acceptance remain separate gates.
 
+## GoreeCloud Launcher
+
+The [Home Grid identity](products/launcher/README.md) provides a first-party adaptive Android icon, pending founder visual review.
+
 ## GoreeCloud Contacts
 
 The first-party [Contacts app icon and favicon](products/contacts/README.md) are centrally maintained from original source vectors. Consumer build and founder visual acceptance are separate gates.
