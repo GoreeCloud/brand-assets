@@ -28,7 +28,7 @@ The first-party [GitHub Access icon and favicon](products/github-access/README.m
 
 ## GoreeCloud Launcher
 
-The [Focus Grid candidate](products/launcher/README.md) provides a first-party adaptive Android icon, pending founder visual review.
+The [Focus Grid identity](products/launcher/README.md) is the official founder-approved adaptive Android icon (December 2, 2026).
 
 ## GoreeCloud Contacts
 
