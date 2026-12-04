@@ -1054,6 +1054,34 @@
       "review_state": "copyright_and_trademark_review_required"
     },
     {
+      "path": "products/search/candidates/focus-lens/app-icon.svg",
+      "git_blob_sha1": "2a0b808f2f9afa28f4f77b5bfd80abd7071d08eb",
+      "source_group": "product_identity_candidate",
+      "external_artwork_license": null,
+      "review_state": "copyright_and_trademark_review_required"
+    },
+    {
+      "path": "products/search/candidates/focus-lens/logo-dark.svg",
+      "git_blob_sha1": "16ee4f1bfea7017186d5d2792c555e61b116af5f",
+      "source_group": "product_identity_candidate",
+      "external_artwork_license": null,
+      "review_state": "copyright_and_trademark_review_required"
+    },
+    {
+      "path": "products/search/candidates/focus-lens/logo.svg",
+      "git_blob_sha1": "226c223f4880a313eebc0cf3c5a960b9b2dc45fd",
+      "source_group": "product_identity_candidate",
+      "external_artwork_license": null,
+      "review_state": "copyright_and_trademark_review_required"
+    },
+    {
+      "path": "products/search/candidates/focus-lens/monochrome.svg",
+      "git_blob_sha1": "3e70e9c236375c654247da2a61af519cee372ecb",
+      "source_group": "product_identity_candidate",
+      "external_artwork_license": null,
+      "review_state": "copyright_and_trademark_review_required"
+    },
+    {
       "path": "products/search/logo-dark.svg",
       "git_blob_sha1": "7ce6b0e7f8c8b079ea14c6134043f7679c2ec844",
       "source_group": "product_identity_master_or_derivative",
