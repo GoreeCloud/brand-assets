@@ -344,7 +344,13 @@
       "git_blob_sha1": "0dd7b9b2d62b329d8bba258b6f8582960179af63",
       "source_group": "product_identity_master_or_derivative",
       "external_artwork_license": null,
-      "review_state": "copyright_and_trademark_review_required"
+      "review_state": "copyright_and_trademark_review_required",
+      "official_release_distribution": {
+        "decision": "founder_authorized",
+        "date": "2026-12-04",
+        "sha256": "8913c6c28f0ea03f8b5d7d3847d17d600b0297097a8fe06adde942f314267191",
+        "scope": "Founder authorized inclusion and distribution of these exact unmodified masters by GoreeCloud with official CLI-ADM releases, December 4, 2026. No independent public reuse, modification, redistribution or trademark license; third-party rights review and other release gates remain separate."
+      }
     },
     {
       "path": "products/cli-adm/candidates/segment-relay-monochrome.svg",
@@ -365,7 +371,13 @@
       "git_blob_sha1": "8b688cea0bf566de4e5008afdb9754f4c8cc5475",
       "source_group": "product_identity_master_or_derivative",
       "external_artwork_license": null,
-      "review_state": "copyright_and_trademark_review_required"
+      "review_state": "copyright_and_trademark_review_required",
+      "official_release_distribution": {
+        "decision": "founder_authorized",
+        "date": "2026-12-04",
+        "sha256": "1975f8770c32d288c209dca36e37f6b94afa0f3f912cdcf7b8673a9985d9f0c4",
+        "scope": "Founder authorized inclusion and distribution of these exact unmodified masters by GoreeCloud with official CLI-ADM releases, December 4, 2026. No independent public reuse, modification, redistribution or trademark license; third-party rights review and other release gates remain separate."
+      }
     },
     {
       "path": "products/contacts/app-icon.svg",
