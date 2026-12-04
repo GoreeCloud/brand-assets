@@ -15,6 +15,7 @@ As GoreeCloud's founder, I require official, correctly integrated icons, logos, 
 | [`DNS`](https://github.com/GoreeCloud/DNS) | Not assessed | No central product asset verification in this audit |
 | [`drive`](https://github.com/GoreeCloud/drive) | Not assessed | No central product asset verification in this audit |
 | [`firefox-addons`](https://github.com/GoreeCloud/firefox-addons) | Not assessed | No central product asset verification in this audit |
+| [`gallery`](https://github.com/GoreeCloud/gallery) | Founder visual approval recorded; official source promotion proposed | Mosaic Stack original SVG blob 67e993571fffbe0044c3ff1339a5e0c6c1e0afe4 approved December 4, 2026; Android packaging, adaptive mask and device acceptance pending. No new external artwork rights. |
 | [`gateway`](https://github.com/GoreeCloud/gateway) | Not assessed | No central product asset verification in this audit |
 | [`gc-ui`](https://github.com/GoreeCloud/gc-ui) | Partially evidenced | Four source-matched official SVGs and PNG/ICO derivatives published; native packaging and consumer rendering still require verification |
 | [`github-dashboard`](https://github.com/GoreeCloud/github-dashboard) | Not assessed | No central product asset verification in this audit |
@@ -39,6 +40,8 @@ As GoreeCloud's founder, I require official, correctly integrated icons, logos, 
 | [`wardveil`](https://github.com/GoreeCloud/wardveil) | Not assessed | No central product asset verification in this audit |
 | [`workspace-ai`](https://github.com/GoreeCloud/workspace-ai) | Not assessed | No central product asset verification in this audit |
 | [`workspace-teams`](https://github.com/GoreeCloud/workspace-teams) | Not assessed | No central product asset verification in this audit |
+
+| [`dialer`](https://github.com/GoreeCloud/dialer) | Founder-approved existing Android launcher recovered; central source hashes verified | White handset on teal, Material Icons phone design provenance and upstream Apache-2.0 notice recorded. Native resource copies match existing package; consumer revision pin and actual device rendering remain pending. |
 
 ## Verification semantics
 

@@ -26,6 +26,14 @@ human visual/favicon acceptance remain distinct gates.
 
 The first-party [GitHub Access icon and favicon](products/github-access/README.md) are original Ocean-token vectors. Founder visual review and consumer acceptance remain separate gates.
 
+## GoreeCloud Gallery
+
+The [Mosaic Stack icon](products/gallery/README.md) was visually approved by the founder on December 4, 2026. The exact vector is preserved as the official source; Android adaptive packaging, rendered launcher acceptance and external artwork rights remain separate gates.
+
+## GoreeCloud Launcher
+
+The [Focus Grid identity](products/launcher/README.md) is the official founder-approved adaptive Android icon (December 2, 2026).
+
 ## GoreeCloud Contacts
 
 The first-party [Contacts app icon and favicon](products/contacts/README.md) are centrally maintained from original source vectors. Consumer build and founder visual acceptance are separate gates.
@@ -91,7 +99,7 @@ Official design sources and maintained derivatives belong in this repository. In
 
 ## Repository source license, graphic rights, and trademarks
 
-The original GoreeCloud-authored **build and verification scripts, workflows, source configuration and written project documentation** are available under [Apache License 2.0](LICENSE), limited to rights the contributors actually hold. See the [asset-rights map](docs/LICENSE-SCOPE-AND-ASSET-RIGHTS.md) for precise source categories, provenance and exclusions. The [per-file rights manifest](docs/ASSET-RIGHTS-MANIFEST.json) enumerates all 165 currently tracked visual files with their Git blob identifiers and unresolved reuse status; CI requires future graphic additions or edits to update this inventory.
+The original GoreeCloud-authored **build and verification scripts, workflows, source configuration and written project documentation** are available under [Apache License 2.0](LICENSE), limited to rights the contributors actually hold. See the [asset-rights map](docs/LICENSE-SCOPE-AND-ASSET-RIGHTS.md) for precise source categories, provenance and exclusions. The [per-file rights manifest](docs/ASSET-RIGHTS-MANIFEST.json) enumerates all 169 currently tracked visual files with their Git blob identifiers and unresolved reuse status; CI requires future graphic additions or edits to update this inventory.
 
 **The root software license does not automatically license official images or brand identities.** The founder-supplied permanent umbrella G, its vectors and raster derivatives, product logos/icons/wordmarks, original illustrations and procedural TV wallpapers need separate copyright and attribution decisions for external reuse. Public repository access is not permission to redistribute those files. Product identity approval, asset-source checks and consumer packaging do not establish that permission; rejected visual candidates remain unusable as official identities.
 

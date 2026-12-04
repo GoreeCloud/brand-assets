@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="108" height="108" viewBox="0 0 108 108" role="img" aria-label="GoreeCloud Launcher">
+  <rect width="108" height="108" rx="26" fill="#1E3A8A"/>
+  <path fill="#FFFFFF" fill-rule="evenodd" d="M31,35Q31,31 35,31H47Q51,31 51,35V47Q51,51 47,51H35Q31,51 31,47Z"/>
+  <path fill="#DBEAFE" fill-rule="evenodd" d="M60,31H73Q77,31 77,35V47Q77,51 73,51H60Q56,51 56,47V35Q56,31 60,31ZM61,36V46H72V36Z"/>
+  <path fill="#FFFFFF" fill-rule="evenodd" d="M31,60Q31,56 35,56H47Q51,56 51,60V73Q51,77 47,77H35Q31,77 31,73Z"/>
+  <path fill="#FFFFFF" fill-rule="evenodd" d="M56,60Q56,56 60,56H73Q77,56 77,60V73Q77,77 73,77H60Q56,77 56,73Z"/>
+</svg>

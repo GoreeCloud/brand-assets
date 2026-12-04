@@ -1,7 +1,7 @@
-# GoreeCloud Gallery — icon candidate review
+# GoreeCloud Gallery — Mosaic Stack
 
-Product source: https://github.com/GoreeCloud/gallery
+Founder visual approval: December 4, 2026, interpreted from “I approve it” following the Gallery report identifying this icon approval as outstanding; recorded in [PR #48](https://github.com/GoreeCloud/brand-assets/pull/48#issuecomment-7417156150). This is approval of the existing mark only, not release or installation acceptance.
 
-**Mosaic Stack** is an original, unapproved proposed mark, not an official identity. Its overlapping cards and tiled mosaic distinguish a local media browser from the separately branded GoreeCloud Photos service. Geometry was authored for Gallery; no Samsung, Photos, stock or other graphic asset was copied. The candidate uses the Iris semantic colors already published in GoreeCloud UI and consumed by Gallery (pinned upstream UI commit 8b06bfb04aef5974fc3b01fb69f6af343aa24cee).
+Canonical source: [app-icon.svg](app-icon.svg), byte-identical to [original candidate](candidates/mosaic-stack.svg), Git blob `67e993571fffbe0044c3ff1339a5e0c6c1e0afe4`, original candidate head `3713012c993d97576072f548009564be356faaba`. Original first-party geometry and Iris colors from the pinned Gallery UI snapshot. No third-party graphics were copied. Preserve the separate Photos mark.
 
-Candidate source: [mosaic-stack.svg](candidates/mosaic-stack.svg). Do not adopt, install, publish an APK or infer founder approval from this draft. The central rights inventory records no external artwork license; copyright/trademark clearance and founder visual approval remain separate gates. Before adoption, qualify adaptive foreground/background and launcher mask safety, raster derivatives, contrast and rendered Android identity. Preserve the existing Photos identity unchanged.
+For Android, native vector/adaptive derivation must preserve the approved colors and geometry, keep the motif within launcher safe masks and be verified in the actual package. No physical rendering, external artwork license, trademark grant, release signing or Stable qualification is asserted. The artwork remains excluded from the root software license.
