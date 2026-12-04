@@ -1,12 +1,12 @@
-# GoreeCloud CLI-ADM — Segment Relay candidate
+# GoreeCloud CLI-ADM — Segment Relay
 
-The founder approved the segmented-download icon direction on December 4, 2026. The exact artwork below is newly authored after that approval and awaits visual approval of its immutable source; it is not yet an official icon.
+Founder explicitly approved the exact displayed Segment Relay color icon and monochrome variant on December 4, 2026 as the official CLI-ADM identity. Approval refers to immutable candidate commit 43b4e5ad0091ea66ce66f1f94fbde801cef511dc, not a general artwork license or release approval.
 
-- [Color candidate](candidates/segment-relay.svg)
-- [Monochrome candidate](candidates/segment-relay-monochrome.svg)
+Canonical masters (byte-identical to preserved candidates):
 
-Original vector geometry: three independent transfer segments converge toward a single verified destination. Uses the inspected GC UI Lagoon light brand/container/on-brand values, which are provisional central token candidates, not a new ecosystem palette. No third-party mark or image copied. SVG contains only static local geometry. No new external artwork license or trademark grant. See central rights manifest.
+- [app-icon.svg](app-icon.svg) — SHA-256 8913c6c28f0ea03f8b5d7d3847d17d600b0297097a8fe06adde942f314267191
+- [monochrome.svg](monochrome.svg) — SHA-256 1975f8770c32d288c209dca36e37f6b94afa0f3f912cdcf7b8673a9985d9f0c4
 
-CLI-ADM ships native command-line executables, not a graphical app, web UI or APK. After exact visual approval, promote the pinned master, retain the provenance, package the official identity in the native archives, update the installer allowlist and test integrity and actual installation separately. Favicon/launcher derivatives are not applicable to the current CLI scope. No release or installation approval is implied.
+Original static vector geometry, three independent transfer segments converging toward one destination. Uses inspected GC UI Lagoon candidate tokens; exact mark approval is not global token approval. The title metadata preserves historical candidate bytes. No external graphic copied. No new public artwork license or trademark grant; root software license does not automatically cover artwork.
 
-Tracking: GoreeCloud/brand-assets#51 and GoreeCloud/CLI-ADM#14.
+CLI-ADM is a native command-line tool, not a graphical app or APK. Include revision-pinned byte-identical masters as package identity assets; no browser favicon/launcher is required for the current CLI scope. Native package, installer, rights and release acceptance remain separate. See #51, PR #52 and GoreeCloud/CLI-ADM#14.
