@@ -15,5 +15,26 @@ for(const product of ['gc-ui','gc-ui/artwork','search','music','music/artwork','
   else console.log('PASS '+product+'/'+file);
  }
 }
+// Shared preview candidates are deliberately not product identities.
+const previewDirectory=new URL('../brand/placeholders/',import.meta.url);
+const expectedPreviewFiles=['preview-canvas-dark.svg','preview-canvas-light.svg'];
+const actualPreviewFiles=readdirSync(previewDirectory).filter(v=>v.endsWith('.svg')).sort();
+if(JSON.stringify(expectedPreviewFiles)!==JSON.stringify(actualPreviewFiles)){
+ issues++; console.error('FAIL unexpected placeholder inventory');
+}
+for(const file of expectedPreviewFiles){
+ const svg=readFileSync(new URL(file,previewDirectory),'utf8');
+ const elements=[...svg.matchAll(/<\/?([a-zA-Z][\w:-]*)\b/g)].map(m=>m[1]);
+ const allowed=new Set(['svg','title','desc','rect','path','circle']);
+ const valid=svg.startsWith('<svg xmlns="http://www.w3.org/2000/svg"')
+  && svg.includes('viewBox="0 0 128 128"')
+  && svg.includes('aria-labelledby="title desc"')
+  && svg.includes('Temporary preview artwork, not an official product icon.')
+  && elements.every(name=>allowed.has(name))
+  && !/\b(?:href|src|style|on[a-z]+)\s*=|url\s*\(|<!|<\?/i.test(svg);
+ total++;
+ if(valid) console.log('PASS brand/placeholders/'+file);
+ else{issues++;console.error('FAIL brand/placeholders/'+file);}
+}
 console.log('SVG checks:',total,'failures:',issues);
 if(issues)process.exitCode=1;

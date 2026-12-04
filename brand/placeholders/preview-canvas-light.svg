@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title desc">
+  <title id="title">GoreeCloud provisional preview artwork — light</title>
+  <desc id="desc">A neutral unfinished canvas with a small circular marker and a continuous abstract horizon. Temporary preview artwork, not an official product icon.</desc>
+  <rect x="8" y="8" width="112" height="112" rx="26" fill="#FFFFFF"/>
+  <rect x="24" y="24" width="80" height="80" rx="18" fill="#EEEEEE"/>
+  <path d="M37 85 54 65Q60 58 67 65L76 75Q82 81 88 75L94 69V85Z" fill="#202020"/>
+  <circle cx="82" cy="46" r="8" fill="#202020"/>
+  <path d="M37 49V43Q37 37 43 37H49M91 91H85" fill="none" stroke="#202020" stroke-width="4" stroke-linecap="round"/>
+</svg>
