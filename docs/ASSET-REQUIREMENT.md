@@ -17,6 +17,19 @@ As GoreeCloud's founder, **I require every GoreeCloud application and service to
 
 **If an official asset does not exist, I require it to be created and integrated.** Record missing work accurately until the real asset and its usage are verified.
 
+## Founder directive — GoreeCloud Placeholders (December 4, 2026)
+
+I require all Flutter placeholder logos to be removed from GoreeCloud preview clients. Do not use framework defaults as product identity. Flutter's source-code BSD-3-Clause license is separate from the trademark rules for its name and logo; preserve applicable source notices and legitimate technology attribution. See [Flutter brand guidance](https://docs.flutter.dev/brand).
+
+Use approved product icons and artwork from this repository first. When the relevant official artwork does not exist, create original GoreeCloud-designed temporary artwork under **GoreeCloud Placeholders**. Preserve its source, provenance, rights status and pending founder approval, and use a revision-pinned copy in preview source. Never present a provisional asset as official or use a rejected identity. Shared placeholder artwork is a temporary visual fallback, not a substitute for a product-specific identity.
+
+Review launcher and package resources, native splash screens, web favicons/manifests, login, onboarding, documentation and other preview surfaces. Remove default marks from GoreeCloud-controlled surfaces without removing required third-party notices or modifying upstream framework internals unnecessarily.
+
+The canonical OpenCloud Directive.md §11 retains the December 1 official-icon gate for installation and deployment. Preview placeholders do not waive this gate, authorize external artwork redistribution, or establish release readiness. Create missing product-specific artwork and obtain required approval before installation/deployment. Actual packaging, rendering and consumer rollout require independent verification.
+
+See [GoreeCloud Placeholders source candidates](../brand/placeholders/README.md) for provisional shared vectors and usage boundaries.
+
+
 ## Asset coverage
 
 - **Product icon:** recognizable, original mark for app launchers, navigation, shortcuts, package identity, desktop/mobile app bundles, and management consoles as applicable.
