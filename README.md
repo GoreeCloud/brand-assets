@@ -54,7 +54,7 @@ Run `node scripts/check-identity.mjs` to verify the exact source fingerprints of
 
 ### GoreeCloud Search
 
-The [Search app icon](products/search/app-icon.svg) is a byte-exact recovery of the existing Search web companion favicon. See [Search source mapping and outstanding assets](products/search/README.md). The light/dark Search wordmarks are now centrally published; consumer integration, artwork and supported-platform derivatives remain pending.
+The [Search Focus Lens icon](products/search/app-icon.svg) received founder visual approval on December 4, 2026. See [Search identity provenance](products/search/README.md). Matching wordmarks and raster derivatives are provided; production consumer adoption and full visual acceptance remain pending.
 
 ### GoreeCloud Notes
 
@@ -95,7 +95,7 @@ These candidate files are historical implementation evidence, not a shortcut aro
 
 Official design sources and maintained derivatives belong in this repository. Individual app repositories may carry revision-pinned, source-identical copies for platform packaging and offline use. [GoreeCloud UI](https://github.com/GoreeCloud/gc-ui) is the separate sole design-system authority for interface composition and accessibility.
 
-**Current limitations:** The four GC UI SVGs and the recovered Search source icon are published, alongside Search light/dark logos. This repository also provides [reproducible PNG/ICO derivatives](docs/RASTER-DERIVATIVES.md) for GC UI, Search, and Music, with size and integrity manifests and pinned tooling. These are distribution assets, **not evidence of application packaging, deployed favicons, visual acceptance, or cross-platform compliance**. All applications still require complete asset coverage and integration checks. The previously cited `GoreeCloud/branding-assets` repository was not accessible through the current connected GitHub account; the original GC UI provenance record is retained, not erased.
+**Current limitations:** The four GC UI SVGs and the approved Search Focus Lens icon are published, alongside Search light/dark logos. This repository also provides [reproducible PNG/ICO derivatives](docs/RASTER-DERIVATIVES.md) for GC UI, Search, and Music, with size and integrity manifests and pinned tooling. These are distribution assets, **not evidence of application packaging, deployed favicons, visual acceptance, or cross-platform compliance**. All applications still require complete asset coverage and integration checks. The previously cited `GoreeCloud/branding-assets` repository was not accessible through the current connected GitHub account; the original GC UI provenance record is retained, not erased.
 
 ## Repository source license, graphic rights, and trademarks
 
