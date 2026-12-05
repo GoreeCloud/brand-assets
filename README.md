@@ -24,6 +24,10 @@ available alongside it. Do not replace the umbrella G with the GoreeCloud UI
 mark or automatically recolor its official geometry. Consumer adoption and
 human visual/favicon acceptance remain distinct gates.
 
+## GoreeCloud ChatGPT Enhancer
+
+The [Prompt Mark source candidate](products/chatgpt-enhancer/README.md) reuses the existing GoreeCloud UI prompt glyph. Founder approval, rendered browser acceptance and consumer packaging remain pending; it is not an official icon.
+
 ## GoreeCloud GitHub Access
 
 The first-party [GitHub Access icon and favicon](products/github-access/README.md) are original Ocean-token vectors. Founder visual review and consumer acceptance remain separate gates.

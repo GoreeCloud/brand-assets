@@ -6,6 +6,7 @@ import {readFileSync} from 'node:fs';
 import assert from 'node:assert/strict';
 
 const candidates=[
+  'products/chatgpt-enhancer/candidates/prompt-mark.svg',
   'products/notify/candidates/linux-app-icon.svg',
   'products/notify/candidates/web-favicon.svg',
   'products/photos/candidates/linux-app-icon.svg',
