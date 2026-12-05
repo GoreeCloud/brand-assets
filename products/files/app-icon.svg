@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-labelledby="title desc">
+  <title id="title">GoreeCloud Files — Folio Fold candidate</title>
+  <desc id="desc">A folded document tucked into a warm-toned folder. A proposed file-manager app icon.</desc>
+  <rect x="4" y="4" width="120" height="120" rx="28" fill="#76270F"/>
+  <path d="M12 42V32A20 20 0 0 1 32 12H96A20 20 0 0 1 116 32V42" fill="none" stroke="#A43F1D" stroke-width="2" stroke-linecap="round"/>
+  <path d="M24 43Q24 35 32 35H48Q53 35 57 40L62 46H94Q102 46 102 54V91Q102 99 94 99H32Q24 99 24 91Z" fill="#FFB79F"/>
+  <path d="M56 27Q56 23 60 23H84L100 39V72H56Z" fill="#FFFFFF"/>
+  <path d="M84 23V35Q84 39 88 39H100Z" fill="#FFB79F"/>
+  <path d="M27 60H105Q111 60 109 67L103 94Q102 101 95 101H33Q27 101 25 95L19 70Q17 60 27 60Z" fill="#FFE1D4"/>
+  <path d="M29 60H105Q109 60 109 64H29Q23 64 22 69L19 70Q17 60 29 60Z" fill="#FFFFFF"/>
+  <path d="M43 76H82A4 4 0 0 1 82 84H43A4 4 0 0 1 43 76Z" fill="#A43F1D"/>
+  <path d="M43 88H64A3 3 0 0 1 64 94H43A3 3 0 0 1 43 88Z" fill="#A43F1D"/>
+</svg>

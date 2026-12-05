@@ -1,0 +1,3 @@
+# GoreeCloud Files — Folio Fold
+
+**Official app icon.** Founder explicitly approved the presented icon on December 5, 2026 (“I approve it”). [Canonical SVG](app-icon.svg) is byte-identical to the [reviewed source](candidates/folio-fold/app-icon.svg), SHA-256 a3b78671721529317a844809027ff3a10bf4f31346b268e05102ba560a70fdaa, Git blob 0d25e72358ad7d413258f76094cc56ecd772cdec. Preserve approved geometry and historical SVG title/description. Existing provisional Ember UI palette is not separately approved as an exclusive product palette. Approval authorizes owner-local consumer adoption; no public artwork copyright or trademark license granted. Native packaging, desktop display, web integration, accessibility and other identity assets remain separate qualification work.

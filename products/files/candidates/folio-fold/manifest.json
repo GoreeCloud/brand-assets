@@ -2,10 +2,13 @@
   "schema_version": 1,
   "product": "files",
   "candidate": "folio-fold",
-  "approved": false,
-  "status": "candidate-awaiting-founder-review",
+  "approved": true,
+  "status": "founder-approved",
   "source": "hand-authored SVG; no image model or third-party artwork",
   "palette_authority": "GoreeCloud/gc-ui@31513cd3fd72c760b4540cd864fd0e0d87446d95",
   "palette_status": "provisional Ember",
-  "sha256": "a3b78671721529317a844809027ff3a10bf4f31346b268e05102ba560a70fdaa"
+  "sha256": "a3b78671721529317a844809027ff3a10bf4f31346b268e05102ba560a70fdaa",
+  "approval_date": "2026-12-05",
+  "approval_statement": "I approve it",
+  "approved_source_revision": "10b0e2f62f03d459ee8281629d4bd83d5cfdf5d7"
 }

@@ -5,9 +5,10 @@ import sharp from "sharp";
 const root="products/files/candidates/folio-fold";
 const bytes=readFileSync(root+"/app-icon.svg"), svg=bytes.toString("utf8");
 const m=JSON.parse(readFileSync(root+"/manifest.json","utf8"));
-assert.equal(m.approved,false);
+assert.equal(m.approved,true);
+assert.equal(m.approved_source_revision,"10b0e2f62f03d459ee8281629d4bd83d5cfdf5d7");
 assert.equal(m.sha256,createHash("sha256").update(bytes).digest("hex"));
-assert.equal(existsSync("products/files/app-icon.svg"),false,"candidate must not be promoted by this branch");
+assert.deepEqual(readFileSync("products/files/app-icon.svg"),bytes,"approved artwork must remain byte-identical");
 assert.match(svg,/viewBox="0 0 128 128"/);
 assert.match(svg,/<title id="title">/);
 assert.match(svg,/<desc id="desc">/);
@@ -38,4 +39,4 @@ for(const size of [16,24,32,48,64,128,256,512]){
  assert.ok(pale>size*size*.12&&dark>size*size*.12);
  console.log("PASS",size+"px", "transparent corners, opaque core, pale/dark silhouette");
 }
-console.log("PASS Folio Fold candidate source and eight raster sizes; human approval remains separate");
+console.log("PASS Folio Fold candidate source and eight raster sizes; founder approval recorded; consumer acceptance remains separate");
