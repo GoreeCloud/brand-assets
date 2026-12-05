@@ -24,6 +24,10 @@ available alongside it. Do not replace the umbrella G with the GoreeCloud UI
 mark or automatically recolor its official geometry. Consumer adoption and
 human visual/favicon acceptance remain distinct gates.
 
+## GoreeCloud Files
+
+The [official Folio Fold app icon](products/files/README.md) was explicitly approved December 5, 2026. The reviewed SVG is preserved exactly; owner-local consumer qualification and separate artwork rights review remain required.
+
 ## GoreeCloud Keyboard
 
 The [official Keyboard icon](products/keyboard/README.md) was explicitly approved by the founder December 5, 2026. The original Android vector is preserved byte-for-byte; the SVG derivative retains exact geometry and colors. Consumer debug APK installation and physical typing were verified; launcher rendering and release qualification remain separate.
