@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "scope": "All tracked raster/vector visual assets under brand/ and products/ at this revision; source integrity only, not a license grant",
-  "review_note": "The root Apache-2.0 license grants rights to original GoreeCloud code/docs, not automatically to these 185 visual assets. Graphic rights must be decided and recorded individually before external reuse; trademarks remain separate. Update this list if any visual file is added, renamed, removed or edited.",
+  "review_note": "The root Apache-2.0 license grants rights to original GoreeCloud code/docs, not automatically to these 186 visual assets. Graphic rights must be decided and recorded individually before external reuse; trademarks remain separate. Update this list if any visual file is added, renamed, removed or edited.",
   "assets": [
     {
       "path": "brand/goreecloud/app-icon.svg",
@@ -425,6 +425,13 @@
       "path": "products/dialer/app-icon.svg",
       "git_blob_sha1": "a7569453f2a30cc11fee5eb8f758e95f21ec98ef",
       "source_group": "dialer_approved_composite_material_icons_phone_apache_2_0",
+      "external_artwork_license": null,
+      "review_state": "copyright_and_trademark_review_required"
+    },
+    {
+      "path": "products/files/candidates/folio-fold/app-icon.svg",
+      "git_blob_sha1": "0d25e72358ad7d413258f76094cc56ecd772cdec",
+      "source_group": "original_product_identity_candidate",
       "external_artwork_license": null,
       "review_state": "copyright_and_trademark_review_required"
     },

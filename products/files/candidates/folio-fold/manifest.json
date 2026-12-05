@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "product": "files",
+  "candidate": "folio-fold",
+  "approved": false,
+  "status": "candidate-awaiting-founder-review",
+  "source": "hand-authored SVG; no image model or third-party artwork",
+  "palette_authority": "GoreeCloud/gc-ui@31513cd3fd72c760b4540cd864fd0e0d87446d95",
+  "palette_status": "provisional Ember",
+  "sha256": "a3b78671721529317a844809027ff3a10bf4f31346b268e05102ba560a70fdaa"
+}
