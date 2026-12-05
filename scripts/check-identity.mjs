@@ -2,6 +2,8 @@ import {readFileSync} from 'node:fs';
 import {createHash} from 'node:crypto';
 
 const expected={
+  'products/keyboard/app-icon.svg':'dea0623051a0f7d53258ec3c152a6a69693b9c60',
+  'products/keyboard/android/ic_keyboard.xml':'aa5ff7f9e7e5b232f64983f9717e287eefad0343',
   'products/system-manager/app-icon.svg':'83943d59f2884b2b3e9544bbb55b847ef8b530a2',
   'products/system-manager/candidates/pulse-frame.svg':'83943d59f2884b2b3e9544bbb55b847ef8b530a2',
   'products/gallery/app-icon.svg':'67e993571fffbe0044c3ff1339a5e0c6c1e0afe4',

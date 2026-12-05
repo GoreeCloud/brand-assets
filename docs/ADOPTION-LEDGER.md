@@ -22,7 +22,7 @@ As GoreeCloud's founder, I require official, correctly integrated icons, logos, 
 | [`GoreeCloud`](https://github.com/GoreeCloud/GoreeCloud) | Not assessed | No central product asset verification in this audit |
 | [`goreeshield`](https://github.com/GoreeCloud/goreeshield) | Not assessed | No central product asset verification in this audit |
 | [`identity`](https://github.com/GoreeCloud/identity) | Not assessed | No central product asset verification in this audit |
-| [`keyboard`](https://github.com/GoreeCloud/keyboard) | Not assessed | No central product asset verification in this audit |
+| [`keyboard`](https://github.com/GoreeCloud/keyboard) | Official icon; debug package verified | Founder approved exact vector December 5, 2026; native APK verified and installed on authorized device; [source record](../products/keyboard/README.md); launcher review and Stable release pending |
 | [`launcher`](https://github.com/GoreeCloud/launcher) | Not assessed | No central product asset verification in this audit |
 | [`markdown`](https://github.com/GoreeCloud/markdown) | Not assessed | No central product asset verification in this audit |
 | [`mesh`](https://github.com/GoreeCloud/mesh) | Not assessed | No central product asset verification in this audit |

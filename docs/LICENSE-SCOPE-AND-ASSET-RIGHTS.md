@@ -29,7 +29,7 @@ Separate trademark and false-endorsement restrictions apply to the GoreeCloud na
 | `brand/placeholders/` | Original first-party provisional preview vectors; source and pending approval documented in [GoreeCloud Placeholders](../brand/placeholders/README.md) | No public graphic copyright or trademark grant; review before external redistribution; not official product identity |
 | `package.json`, `package-lock.json` | Private developer package; `sharp@0.34.5` is an external development dependency and is installed by `npm ci`, not vendored | Governing root code license does not override Sharp or its transitive dependency licenses |
 
-The [per-file rights manifest](ASSET-RIGHTS-MANIFEST.json) provides a source-pinned inventory of 184 current vector, raster, ICO and WebP files across the brand and product trees, with an explicit pending copyright/trademark review status for each. It is updated when assets change, and the repository CI checks every listed Git blob and completeness. This enforces *visibility of the unlicensed art gap*, not permission to redistribute any image.
+The [per-file rights manifest](ASSET-RIGHTS-MANIFEST.json) provides a source-pinned inventory of 185 current vector, raster, ICO and WebP files across the brand and product trees, with an explicit pending copyright/trademark review status for each. It is updated when assets change, and the repository CI checks every listed Git blob and completeness. This enforces *visibility of the unlicensed art gap*, not permission to redistribute any image.
 
 This mapping is **group-level** and based on inspected current-source evidence. Before public art licensing, inventory each relevant source and generated derivative, confirm creator/rightsholder authority, check inherited licenses, font/image/stock provenance, attribution, and relevant existing consumer distribution terms. A root software license is insufficient proof that those checks are complete.
 
@@ -45,3 +45,5 @@ Dialer-specific provenance: see [approved launcher identity](../products/dialer/
 The active GoreeCloud licensing remediation task remains open until these graphic rights are verified and licensed appropriately.
 
 System Manager Pulse Frame: original product-specific candidate at `products/system-manager/candidates/pulse-frame.svg`, fingerprint recorded in the manifest. Explicit founder visual approval December 5, 2026 CST; byte-identical official app-icon.svg designated. No new public art license or trademark grant; consumer deployment gates remain separate.
+
+Keyboard: exact founder-approved Android vector preserved at `products/keyboard/android/ic_keyboard.xml`; SVG derivative uses unchanged path geometry and colors. No new public artwork copyright or trademark grant; source and consumer evidence in [Keyboard identity](../products/keyboard/README.md).

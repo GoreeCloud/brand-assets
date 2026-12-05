@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "scope": "All tracked raster/vector visual assets under brand/ and products/ at this revision; source integrity only, not a license grant",
-  "review_note": "The root Apache-2.0 license grants rights to original GoreeCloud code/docs, not automatically to these 184 visual assets. Graphic rights must be decided and recorded individually before external reuse; trademarks remain separate. Update this list if any visual file is added, renamed, removed or edited.",
+  "review_note": "The root Apache-2.0 license grants rights to original GoreeCloud code/docs, not automatically to these 185 visual assets. Graphic rights must be decided and recorded individually before external reuse; trademarks remain separate. Update this list if any visual file is added, renamed, removed or edited.",
   "assets": [
     {
       "path": "brand/goreecloud/app-icon.svg",
@@ -628,6 +628,13 @@
       "path": "products/github-access/favicon.svg",
       "git_blob_sha1": "85761dfc25ea4b3ced8562f90ca3419a99ed3f69",
       "source_group": "goreecloud_original_github_access_product_identity",
+      "external_artwork_license": null,
+      "review_state": "copyright_and_trademark_review_required"
+    },
+    {
+      "path": "products/keyboard/app-icon.svg",
+      "git_blob_sha1": "dea0623051a0f7d53258ec3c152a6a69693b9c60",
+      "source_group": "original_keyboard_founder_approved_android_vector_derivative",
       "external_artwork_license": null,
       "review_state": "copyright_and_trademark_review_required"
     },

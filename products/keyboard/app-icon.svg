@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" aria-labelledby="title desc">
+  <title id="title">GoreeCloud Keyboard</title>
+  <desc id="desc">Founder-approved charcoal keyboard icon.</desc>
+  <path fill="#303030" d="M10,3H38Q45,3 45,10V38Q45,45 38,45H10Q3,45 3,38V10Q3,3 10,3"/>
+  <path fill="#F7F7F7" d="M11,12H37Q40,12 40,15V33Q40,36 37,36H11Q8,36 8,33V15Q8,12 11,12"/>
+  <path fill="#303030" d="M12,17H17V22H12ZM21,17H26V22H21ZM30,17H35V22H30ZM12,25H17V30H12ZM21,25H35V30H21Z"/>
+</svg>
