@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-labelledby="title desc">
+  <title id="title">GoreeCloud ChatGPT Enhancer — Prompt Mark</title>
+  <desc id="desc">A rounded neutral tile with the existing GoreeCloud UI AI prompt glyph. Founder-approved official product icon.</desc>
+  <rect x="4" y="4" width="120" height="120" rx="32" fill="#202020"/>
+  <g transform="translate(16 16) scale(4)" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M5 4h14a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-8l-5 4v-4H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2zM7 8h10m-10 4h6"/>
+    <path d="M16 11v3m-1.5-1.5h3"/>
+  </g>
+</svg>
