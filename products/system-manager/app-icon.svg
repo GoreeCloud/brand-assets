@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <title>GoreeCloud System Manager — Pulse Frame candidate</title>
+  <desc>Neutral rounded tile containing a monitor outline, pulse trace and stand.</desc>
+  <rect x="4" y="4" width="120" height="120" rx="30" fill="#202020"/>
+  <g fill="none" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="25" y="27" width="78" height="62" rx="13"/>
+    <path d="M36 61h13l9-15 12 29 10-14h12"/>
+    <path d="M64 89v12m-15 0h30"/>
+  </g>
+</svg>
