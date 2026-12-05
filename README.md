@@ -26,7 +26,7 @@ human visual/favicon acceptance remain distinct gates.
 
 ## GoreeCloud ChatGPT Enhancer
 
-The [Prompt Mark source candidate](products/chatgpt-enhancer/README.md) reuses the existing GoreeCloud UI prompt glyph. Founder approval, rendered browser acceptance and consumer packaging remain pending; it is not an official icon.
+The [official Prompt Mark](products/chatgpt-enhancer/README.md) reuses the existing GoreeCloud UI prompt glyph. Founder approval was recorded December 5, 2026; rendered browser acceptance and consumer packaging remain separate gates.
 
 ## GoreeCloud GitHub Access
 

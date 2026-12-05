@@ -354,6 +354,13 @@
       "review_state": "copyright_and_trademark_review_required"
     },
     {
+      "path": "products/chatgpt-enhancer/app-icon.svg",
+      "git_blob_sha1": "5a84e7156d89c25c4ceb50d05e692310f64dab20",
+      "source_group": "first_party_gc_ui_glyph_derived_official",
+      "external_artwork_license": null,
+      "review_state": "copyright_and_trademark_review_required"
+    },
+    {
       "path": "products/chatgpt-enhancer/candidates/prompt-mark.svg",
       "git_blob_sha1": "10a24d298fc7e5111ad0485384a6b477c4477a18",
       "source_group": "first_party_gc_ui_glyph_derived_candidate",
