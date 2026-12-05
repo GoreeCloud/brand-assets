@@ -24,6 +24,10 @@ available alongside it. Do not replace the umbrella G with the GoreeCloud UI
 mark or automatically recolor its official geometry. Consumer adoption and
 human visual/favicon acceptance remain distinct gates.
 
+## GoreeCloud System Manager
+
+The [official Pulse Frame icon](products/system-manager/README.md) was explicitly approved by the founder December 5, 2026. The exact source is preserved; consumer deployment qualification remains separate.
+
 ## GoreeCloud ChatGPT Enhancer
 
 The [official Prompt Mark](products/chatgpt-enhancer/README.md) reuses the existing GoreeCloud UI prompt glyph. Founder approval was recorded December 5, 2026; rendered browser acceptance and consumer packaging remain separate gates.

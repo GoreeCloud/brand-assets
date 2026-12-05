@@ -1,0 +1,5 @@
+# GoreeCloud System Manager — Pulse Frame
+
+**Status: official product icon. Founder explicitly approved the presented Pulse Frame icon on December 5, 2026 CST ("I approve the icon. continue with advanced autonomy.").**
+
+Canonical [app-icon.svg](app-icon.svg) is byte-identical to the [reviewed candidate](candidates/pulse-frame.svg), original Git blob 83943d59f2884b2b3e9544bbb55b847ef8b530a2, SHA-256 3069fb4c7d7d70cf5e0c051a6ad295cf9de180af98290b8c72179e4a5f2e358c. Original monitor, waveform and stand geometry; verified neutral colors #202020 and #FFFFFF from GC UI token blob bb9a80f0bcf3c0718befdf12de72ab2702ecd045. No third-party marks, fonts or external resources. Preserve the approved source bytes (including the historical SVG title). This approval authorizes product identity and owner-local consumer adoption; no public artwork copyright or trademark grant is asserted. Consumer packaging, native-size rendering, dependency qualification and activation/rollback remain independent gates.
