@@ -1,0 +1,5 @@
+# GoreeCloud System Manager — Pulse Frame candidate
+
+**Status: original GoreeCloud Placeholder product identity, pending explicit founder visual approval. Not official. Installation/deployment remains blocked under the December 1 official-icon gate.**
+
+The rounded neutral tile uses #202020 and #FFFFFF from the reviewed GoreeCloud UI semantic token source, blob bb9a80f0bcf3c0718befdf12de72ab2702ecd045. Original monitor, waveform and stand geometry authored for System Manager, without third-party marks, fonts or network resources. It represents local resource observation. Source: [Pulse Frame](candidates/pulse-frame.svg). No official app-icon.svg is designated until approval. The root software license does not automatically license artwork; no new public artwork copyright or trademark grant is asserted. After approval, preserve the exact reviewed vector, record its fingerprint, qualify consumer integration and native-size rendering independently, and verify update/rollback before activation.
