@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="#326B42" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="title">
+  <title id="title">GoreeShield</title>
+  <!-- GoreeCloud UI 1.1.0 "shield" glyph (MIT) in the GoreeCloud UI moss accent. -->
+  <style>@media (prefers-color-scheme: dark) { path { stroke: #A9E0B3 } }</style>
+  <path d="M12 2 4 5v6c0 5 3.3 8.5 8 11 4.7-2.5 8-6 8-11V5z"/>
+  <path d="m8.5 12 2.5 2.5 4.5-5"/>
+</svg>
