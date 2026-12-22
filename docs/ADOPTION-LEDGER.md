@@ -20,7 +20,7 @@ As GoreeCloud's founder, I require official, correctly integrated icons, logos, 
 | [`gc-ui`](https://github.com/GoreeCloud/gc-ui) | Partially evidenced | Four source-matched official SVGs and PNG/ICO derivatives published; native packaging and consumer rendering still require verification |
 | [`github-dashboard`](https://github.com/GoreeCloud/github-dashboard) | Not assessed | No central product asset verification in this audit |
 | [`GoreeCloud`](https://github.com/GoreeCloud/GoreeCloud) | Not assessed | No central product asset verification in this audit |
-| [`goreeshield`](https://github.com/GoreeCloud/goreeshield) | Not assessed | No central product asset verification in this audit |
+| [`goreeshield`](https://github.com/GoreeCloud/goreeshield) | Partially evidenced | Founder-approved symbol and colors, December 22, 2026, used as the Privacy Center preview icon; app icon tile, wordmark and raster sizes not created |
 | [`identity`](https://github.com/GoreeCloud/identity) | Not assessed | No central product asset verification in this audit |
 | [`keyboard`](https://github.com/GoreeCloud/keyboard) | Official icon; debug package verified | Founder approved exact vector December 5, 2026; native APK verified and installed on authorized device; [source record](../products/keyboard/README.md); launcher review and Stable release pending |
 | [`launcher`](https://github.com/GoreeCloud/launcher) | Not assessed | No central product asset verification in this audit |
