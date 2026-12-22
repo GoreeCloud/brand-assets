@@ -46,5 +46,5 @@ for(const entry of readdirSync(products,{withFileTypes:true}).filter(item=>item.
   checked++;
 }
 lettering("tv-launcher/tv-banner.svg",1);
-assert.ok(checked>=10,"expected at least ten product wordmark pairs");
+assert.ok(checked>=9,"expected at least nine product wordmark pairs");
 console.log("Product wordmark pairs checked:",checked);

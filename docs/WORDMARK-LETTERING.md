@@ -30,8 +30,6 @@ Previous Git blobs, available in this repository's history:
 
 | Master | Previous blob |
 | --- | --- |
-| `products/ai-chatroom/logo.svg` | `59906d77a9c8c5192acea3e59ab4280687fd8068` |
-| `products/ai-chatroom/logo-dark.svg` | `b5338b6546927fae0936c7d1269124adf0ddf4b8` |
 | `products/browser/logo.svg` | `5380ea8aebdddc1415ad20742b0b94c5793d3755` |
 | `products/browser/logo-dark.svg` | `734348ecd3d7464d6254a6342a7e2c34fec4844e` |
 | `products/browser-mobile/logo.svg` | `f21054e801b5ed909004d69220418153e0367961` |
