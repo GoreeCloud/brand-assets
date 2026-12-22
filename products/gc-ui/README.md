@@ -19,7 +19,7 @@ unchanged. The original founder-owned GoreeCloud umbrella circular-G remains
 completely separate; continue tracking approval in
 [new identity issue #18](https://github.com/GoreeCloud/brand-assets/issues/18).
 
-The founder reviewed the rendered Aperture Weave icon, light/dark wordmark, and interface artwork and explicitly approved the design. These four canonical GC UI SVG masters are byte-for-byte identical to the original candidate sources, protected by their SHA-256 manifest.
+The founder reviewed the rendered Aperture Weave icon, light/dark wordmark, and interface artwork and explicitly approved the design. The app icon and symbol masters are byte-for-byte identical to the original candidate sources, protected by their SHA-256 manifest. The two wordmarks are outlined from those sources; see [wordmark lettering](#wordmark-lettering--december-22-2026).
 
 | Canonical master | Approved original source | Usage |
 | --- | --- | --- |
@@ -29,6 +29,17 @@ The founder reviewed the rendered Aperture Weave icon, light/dark wordmark, and 
 | [gc-ui-logo-dark.svg](gc-ui-logo-dark.svg) | [aperture-logo-dark.svg](candidates/aperture-logo-dark.svg) | Dark wordmark |
 
 The approved fifth asset is now published under [artwork/interface-constellation.svg](artwork/interface-constellation.svg) as the **official GC UI visual artwork master**, copied byte-for-byte from the founder-approved November 6 candidate [aperture-interface-artwork.svg](candidates/aperture-interface-artwork.svg). It illustrates Canvas, Surface and Lens as a conceptual composition; it is not an application screenshot or active interface. The source SHA-256 is `50661cf8d84818240ac7ac5e273123e041f9471ef4aa953d2be05019e4aef6aa`. Consumers must verify a pinned copy and meaningful use. A central artwork file does not by itself certify favicon/consumer rollout or product release. Assets use original standalone SVG source, no external images or scripts.
+
+## Wordmark lettering — December 22, 2026
+
+The approved wordmarks used live text in each device's system font, so the subtitle was cut off at the canvas edge on most devices. With founder approval on December 22, 2026, the lettering in both masters is now vector outlines.
+
+- **Typeface:** Inter Bold 4.001, SIL Open Font License 1.1. This matches how the approved source renders in Chromium on Linux with Inter as the system font.
+- **One spacing change:** subtitle letter spacing is 6 instead of 8. At 8, the subtitle passes the 710-unit canvas even in Inter.
+- **Unchanged:** symbol, canvas, colors, type sizes and baselines. "GoreeCloud" keeps its approved spacing.
+- **Rebuild:** `python3 scripts/build-gc-ui-wordmarks.py <folder with Inter-Bold.ttf>`. No font file is stored here.
+- **Check:** `scripts/verify-gc-ui-wordmarks.mjs` rejects live text, lettering outside the canvas and any change to the symbol or colors.
+- **Rollback:** the original approved sources remain in [candidates](candidates/README.md). Previous master Git blobs: light `6522c7955a227490408e453fd23845af2bbeffc1`, dark `46ce79ed0d6200dd6a49f1f2f02c2fa57c8adb89`.
 
 ## Historical source integrity
 
