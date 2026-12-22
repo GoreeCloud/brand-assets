@@ -549,14 +549,14 @@
     },
     {
       "path": "products/gc-ui/gc-ui-logo-dark.svg",
-      "git_blob_sha1": "46ce79ed0d6200dd6a49f1f2f02c2fa57c8adb89",
+      "git_blob_sha1": "f59f6ad3100efb18a8974c8e04e6981437a43c7b",
       "source_group": "product_identity_master_or_derivative",
       "external_artwork_license": null,
       "review_state": "copyright_and_trademark_review_required"
     },
     {
       "path": "products/gc-ui/gc-ui-logo.svg",
-      "git_blob_sha1": "6522c7955a227490408e453fd23845af2bbeffc1",
+      "git_blob_sha1": "3eff7595a6cfd96ffae2d4497227485696e20e05",
       "source_group": "product_identity_master_or_derivative",
       "external_artwork_license": null,
       "review_state": "copyright_and_trademark_review_required"
