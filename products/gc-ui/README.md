@@ -37,7 +37,7 @@ The approved wordmarks used live text in each device's system font, so the subti
 - **Typeface:** Inter Bold 4.001, SIL Open Font License 1.1. This matches how the approved source renders in Chromium on Linux with Inter as the system font.
 - **One spacing change:** subtitle letter spacing is 6 instead of 8. At 8, the subtitle passes the 710-unit canvas even in Inter.
 - **Unchanged:** symbol, canvas, colors, type sizes and baselines. "GoreeCloud" keeps its approved spacing.
-- **Rebuild:** `python3 scripts/build-gc-ui-wordmarks.py <folder with Inter-Bold.ttf>`. No font file is stored here.
+- **Rebuild:** `python3 scripts/build-gc-ui-wordmarks.py`. No font file is stored here.
 - **Check:** `scripts/verify-gc-ui-wordmarks.mjs` rejects live text, lettering outside the canvas and any change to the symbol or colors.
 - **Rollback:** the original approved sources remain in [candidates](candidates/README.md). Previous master Git blobs: light `6522c7955a227490408e453fd23845af2bbeffc1`, dark `46ce79ed0d6200dd6a49f1f2f02c2fa57c8adb89`.
 

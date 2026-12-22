@@ -219,7 +219,7 @@ def svg_assets():
 <circle cx="190" cy="120" r="11" fill="#6defdf"/>'''
     def document(body, view):
         return f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="{view}" role="img" aria-label="GoreeCloud TV">{body}</svg>\n'
-    # This vector source is the authoritative product mark; typography uses named system family.
+    # This vector source is the authoritative product mark; typography is outlined below.
     (ROOT/"app-icon.svg").write_text(document(mark,'0 0 264 184'))
     text='''<text x="276" y="117" font-family="DejaVu Sans, sans-serif" font-weight="bold" font-size="62" fill="#f8faff">GoreeCloud</text>
 <text x="780" y="117" font-family="DejaVu Sans, sans-serif" font-size="55" fill="#d8daee">TV</text>'''
@@ -230,7 +230,10 @@ def svg_assets():
 <path d="M0 390Q290 310 460 390T800 330V450H0Z" fill="#15364f"/>
 <circle cx="628" cy="118" r="77" fill="#df9ac9" opacity=".65"/>
 <g transform="translate(40 103) scale(1.08)">'''+mark+'''</g>
-<text x="330" y="238" font-family="DejaVu Sans, sans-serif" font-weight="bold" font-size="61" fill="white">GoreeCloud TV</text>''','0 0 800 450'))
+<text x="330" y="234" font-family="DejaVu Sans, sans-serif" font-weight="bold" font-size="51" fill="white">GoreeCloud TV</text>''','0 0 800 450'))
+    from outline_wordmarks import outline_file
+    for name in ("logo.svg", "logo-dark.svg", "tv-banner.svg"):
+        outline_file(ROOT/name)
     # Raster derivatives are drawn from the same geometric master.
     def icon_canvas(size):
         im=Image.new("RGBA",(size,size),(0,0,0,0))
