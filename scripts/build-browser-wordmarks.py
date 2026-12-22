@@ -1,12 +1,15 @@
 #!/usr/bin/env python3
 """Generate coordinated Browser family wordmark SVG files from the approved Prism Tabs source.
 
+The lettering is outlined by outline_wordmarks.py, so the result needs no fonts.
 No external resources, font files, images, scripts, or network operations.
 The icon symbol is read from the approved products/browser-mobile/symbol.svg.
 """
 from copy import deepcopy
 from pathlib import Path
 import xml.etree.ElementTree as ET
+
+from outline_wordmarks import outline_file
 
 ROOT = Path(__file__).resolve().parents[1]
 SVG = "http://www.w3.org/2000/svg"
@@ -62,3 +65,7 @@ mono = """<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="im
 """
 (ROOT / "products/browser-mobile/monochrome.svg").write_text(mono,encoding="utf-8")
 print("GENERATED products/browser-mobile/monochrome.svg")
+
+for folder in ("browser-mobile", "browser"):
+    for name in ("logo.svg", "logo-dark.svg"):
+        outline_file(ROOT / "products" / folder / name)

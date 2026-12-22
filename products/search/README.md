@@ -5,8 +5,8 @@ Founder approval, December 4, 2026: “I see now. The new icon is perfect.” Ap
 Canonical source files are exact copies of the preserved Focus Lens candidate. The original overlapping diamond/lens identity remains available in Git history at ae8a5df158809c9635bcb5846df0b6ba2fb719f1. No new artwork license or trademark grant. The earlier icon was explicitly rejected.
 
 - [app-icon.svg](app-icon.svg) — SHA-256 98f3b651d20a7368f91ce8d3e1a0ef3b1c78cb5b48c83e14d49220abef2fd59e
-- [logo.svg](logo.svg) — SHA-256 9e9c81d3863eb61d4f1fa546945856be077a3ec2841c6ae1786942909ce0a43f
-- [logo-dark.svg](logo-dark.svg) — SHA-256 c24e5e7c2524f19466a5ed587697344ddbd34d734f81fea488c6f23234f257d1
+- [logo.svg](logo.svg) — SHA-256 10661e887fb3a1665d313fc1f65547a895db898f85d432991f77291c9df7f104
+- [logo-dark.svg](logo-dark.svg) — SHA-256 733766cb7191e332d5c94ce4d3e2235b64abdc899cf82dcfe5b96e6f29bdc883
 - [monochrome.svg](monochrome.svg) — SHA-256 eb9cbb1413b91eb13b45a8617e6375b3d9ff4390ee5a70af0799c76a43dade2a
 
 Eight-size PNG and ICO derivatives are regenerated with the existing pinned sharp pipeline. Actual phone preview favicon delivery, 16–512 px raster checks, 16.05:1 solid icon contrast and 17 browser captures were verified. Production deployment and independent visual fidelity acceptance remain separate gates. See PR #53 and GoreeCloud/search#11.
