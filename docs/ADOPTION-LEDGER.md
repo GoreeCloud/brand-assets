@@ -25,7 +25,7 @@ As GoreeCloud's founder, I require official, correctly integrated icons, logos, 
 | [`gc-ui`](https://github.com/GoreeCloud/gc-ui) | Partially evidenced | Four source-matched official SVGs and PNG/ICO derivatives published; native packaging and consumer rendering still require verification |
 | [`github-dashboard`](https://github.com/GoreeCloud/github-dashboard) | Not assessed | No central product asset verification in this audit |
 | [`GoreeCloud`](https://github.com/GoreeCloud/GoreeCloud) | Not assessed | No central product asset verification in this audit |
-| [`goreeshield`](https://github.com/GoreeCloud/goreeshield) | Partially evidenced | Founder-approved symbol and colors, December 22, 2026, used as the Privacy Center preview icon; app icon tile, wordmark and raster sizes not created |
+| [`goreeshield`](https://github.com/GoreeCloud/goreeshield) | Icon approved; not installed anywhere yet | Founder choice of December 23, 2026: [GoreeShield icon](../products/goreeshield/README.md). The green symbol and colors were approved on December 22. There is no wordmark |
 | [`identity`](https://github.com/GoreeCloud/identity) | Icon approved; page and browser-tab change in progress | Founder choice of December 23, 2026: [Identity icon](../products/identity/README.md) |
 | [`keyboard`](https://github.com/GoreeCloud/keyboard) | Official icon; debug package verified | Founder approved exact vector December 5, 2026; native APK verified and installed on authorized device; [source record](../products/keyboard/README.md); launcher review and Stable release pending |
 | [`launcher`](https://github.com/GoreeCloud/launcher) | Not assessed | No central product asset verification in this audit |
