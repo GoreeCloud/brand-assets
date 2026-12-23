@@ -8,7 +8,7 @@ import {createHash} from 'node:crypto';
 
 const ICON_SIZES=[16,32,48,64,128,192,256,512];
 const ICO_SIZES=[16,32,48,256];
-const PRODUCTS=['gc-ui','search','music','notify','photos','messenger','browser-mobile','notes','drive','context','ai'];
+const PRODUCTS=['gc-ui','search','music','notify','photos','messenger','browser-mobile','notes','drive','context','ai','identity'];
 const requested=process.argv.slice(2);
 if(requested.some(slug=>!PRODUCTS.includes(slug))) {
   throw new Error('Unknown or unapproved product slug: '+requested.join(', '));
