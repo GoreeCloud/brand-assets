@@ -78,6 +78,8 @@ const expected={
   'products/mobile-commander/android/drawable/commander_launcher_monochrome.xml':'bc908ac2ad741c748500fea41465c256becbe540',
   'products/mobile-commander/android/mipmap-anydpi-v26/ic_launcher.xml':'0350d68fedb18c4b4fca76681a68e6fbdba37ad9',
   'products/mobile-commander/android/values/commander_launcher_colors.xml':'3be943023a6e50630904d5e052522f55b121a435',
+  'products/goreemark/app-icon.svg':'0f7f2f069f02be8e46d10240710632d4dfdc5068',
+  'products/goreemark/monochrome.svg':'2cd7533f9a97ff389ffde201344cf4d928fb88e9',
   'products/viewer/app-icon.svg':'f92bdc2902f47628b3a0e77bbdbe2f35efff0dbe',
   'products/viewer/android/drawable/viewer_launcher_foreground.xml':'926f9ba3d1492afc19fe26a2cce53b22c5656b14',
   'products/viewer/android/drawable/viewer_launcher_monochrome.xml':'fd58d7f34eaea6b34c441fb887b4c6e695ec802e',

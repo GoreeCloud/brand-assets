@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-labelledby="title desc">
+  <title id="title">GoreeMark — Living Page</title>
+  <desc id="desc">A white page on a red tile, with a heading, a rising chart and a ticked line.</desc>
+  <rect x="4" y="4" width="120" height="120" rx="28" fill="#C8321F"/>
+  <path d="M34 16H74L100 42V102Q100 112 90 112H34Q24 112 24 102V26Q24 16 34 16Z" fill="#FFFFFF"/>
+  <path d="M74 16V32Q74 42 84 42H100Z" fill="#F3C9C0"/>
+  <rect x="36" y="30" width="28" height="9" rx="4.5" fill="#2A1512"/>
+  <rect x="36" y="67" width="14" height="14" rx="3.5" fill="#2A1512"/>
+  <rect x="55" y="59" width="14" height="22" rx="3.5" fill="#2A1512"/>
+  <rect x="74" y="51" width="14" height="30" rx="3.5" fill="#C8321F"/>
+  <path d="M38 96 43 101 52 91" fill="none" stroke="#C8321F" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="60" y="92" width="28" height="8" rx="4" fill="#F3C9C0"/>
+</svg>
