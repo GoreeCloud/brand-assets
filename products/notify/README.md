@@ -11,7 +11,7 @@ An alert pops out of a phone, wider than the phone itself. It says what Notify d
 | [monochrome.svg](monochrome.svg) | One color with no tile, for print | `281a45e5e645587e52e02f6b1286b9202f72416386c4f729e13b7ee18b355cd1` |
 | [notify_launcher_foreground.xml](android/drawable/notify_launcher_foreground.xml) | Android adaptive foreground | `71eb125afd577ce100a8891ea284188963f26179350c930ad3b155b450ffd01c` |
 | [notify_launcher_monochrome.xml](android/drawable/notify_launcher_monochrome.xml) | Android themed icon | `32dd779e6a8c115a2cd4a4a48f3a70cda30e6aeeddfcac226edc66a9540757c4` |
-| [notify_status.xml](android/drawable/notify_status.xml) | Android status bar | `df3bfdf23baf572fea7e9d423a3e971cb65230e7d77b8375e611159f90bf50c1` |
+| [notify_status.xml](android/drawable/notify_status.xml) | Android status bar | `1423af14dda857201a277b603213bc6cc6b05dbe57a5f2f259d0da1ef090ec0e` |
 | [ic_launcher.xml](android/mipmap-anydpi-v26/ic_launcher.xml) | Android adaptive icon | `9e81c7d13e0b500d262f1eb23911b982211fc4ee2d2a3777efd46f07ee1766ee` |
 | [notify_launcher_colors.xml](android/values/notify_launcher_colors.xml) | Android background color | `22a7a8c5c3c43313196f6745e2b2fe6ee3254c631e9ac07ee9a64616befe3799` |
 | [raster/](raster/asset-index.json) | PNG from 16 to 512 pixels, and `favicon.ico` | In the index |
@@ -27,7 +27,7 @@ An alert pops out of a phone, wider than the phone itself. It says what Notify d
 
 - The label for screen readers is “GoreeCloud Notify”. The file draws the same pixels as the design that the founder saw.
 - The Android layers hold the same shapes, a little smaller, so that a round icon does not cut off the alert.
-- The one-color versions have real holes, so any background shows through. In two of them the phone is longer than in the color icon, because a short outline looked like a printer. The founder had not seen the one-color versions when he chose B.
+- The one-color versions have real holes, so any background shows through. The one for print shows a longer phone than the color icon, because a short outline looked like a printer. The one for the status bar is redrawn for 24 dp: thicker lines, one line of text and no camera, because the full drawing was too busy there. The founder had not seen the one-color versions when he chose B.
 - The shapes are original and written by hand. No outside artwork, font or image generator was used.
 - Not chosen: A (ringing out), C (loud by day, quiet by night), D (front desk bell), E (delivered) and F (the flag is up). They are not in this repository.
 - There is no wordmark. A new design needs the founder's approval.
@@ -46,4 +46,4 @@ Do not use these again. Git history keeps every file.
 
 They came from earlier Notify apps, whose repository was deleted on November 18, 2026.
 
-Internal document revision: rev.2. Last edited: 2026-12-23T17:22:22Z.
+Internal document revision: rev.3. Last edited: 2026-12-23T18:16:47Z.

@@ -4,7 +4,7 @@ import {createHash} from 'node:crypto';
 const expected={
   'products/notify/android/drawable/notify_launcher_foreground.xml':'73eb328f1661e710075d466ee92769ed0e30953c',
   'products/notify/android/drawable/notify_launcher_monochrome.xml':'1e4057cdc28edfc0b12ee7ac4a94554a85692f49',
-  'products/notify/android/drawable/notify_status.xml':'7915e2a6bbe0636901727ab2d18f4b7c0be0c23a',
+  'products/notify/android/drawable/notify_status.xml':'7867501be804b2e5b592f505a2978eb5f9a04c0f',
   'products/notify/android/mipmap-anydpi-v26/ic_launcher.xml':'a99f7c9e5a337ab55b8cf059d163f40a3699c665',
   'products/notify/android/values/notify_launcher_colors.xml':'1b92f3ae2b5c84b4cb35f8c394ed2cc3aee91efb',
   'products/notify/app-icon.svg':'3285c44dd8be9d2853711ca5c86464d83d9ec031',
