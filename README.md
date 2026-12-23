@@ -60,6 +60,10 @@ The [official Backup icon](products/backup/README.md), A second disk, checked, w
 
 The [official Vault icon](products/vault/README.md), Locked and bolted, was approved by the founder on December 23, 2026. Its shapes and colors are preserved exactly, with a one-color version, Android layers and rasters. Vault has no app or site that uses it yet, and external artwork rights remain separate.
 
+## InteractiveUI
+
+The [official InteractiveUI icon](products/interactive-ui/README.md), Building blocks, was approved by the founder on December 23, 2026. Its shapes and colors are preserved exactly, with a one-color version, Android layers and rasters. The example Android app is the first to use it, and external artwork rights remain separate.
+
 ## GoreeCloud Commander
 
 The [official Commander icon](products/commander/README.md), "One screen, another machine", was approved by the founder on December 23, 2026. Its shapes and colors are preserved exactly, with a one-color version and rasters. The desktop app does not use it yet, and external artwork rights remain separate.
