@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "scope": "All tracked raster/vector visual assets under brand/ and products/ at this revision; source integrity only, not a license grant",
-  "review_note": "The root Apache-2.0 license grants rights to original GoreeCloud code/docs, not automatically to these 333 visual assets. Graphic rights must be decided and recorded individually before external reuse; trademarks remain separate. Update this list if any visual file is added, renamed, removed or edited.",
+  "review_note": "The root Apache-2.0 license grants rights to original GoreeCloud code/docs, not automatically to these 332 visual assets. Graphic rights must be decided and recorded individually before external reuse; trademarks remain separate. Update this list if any visual file is added, renamed, removed or edited.",
   "assets": [
     {
       "path": "brand/goreecloud/app-icon.svg",
@@ -2272,13 +2272,6 @@
     {
       "path": "products/dav/favicon.svg",
       "git_blob_sha1": "83b53227dbaf5f5fbe476f98c63d67dd5abe6b36",
-      "source_group": "founder_approved_product_identity_derivative",
-      "external_artwork_license": null,
-      "review_state": "copyright_and_trademark_review_required"
-    },
-    {
-      "path": "products/dav/monochrome.svg",
-      "git_blob_sha1": "f7b43bb4ccec09fd0fb036fc7f2b0d946d66a502",
       "source_group": "founder_approved_product_identity_derivative",
       "external_artwork_license": null,
       "review_state": "copyright_and_trademark_review_required"
