@@ -22,6 +22,7 @@ As GoreeCloud's founder, I require real, traceable, officially branded app icons
 | GoreeCloud Notify | [Notify app icon](../products/notify/app-icon.svg) | [Notify rasters](../products/notify/raster/asset-index.json) |
 | GoreeCloud Photos | [Photos app icon](../products/photos/app-icon.svg) | [Photos rasters](../products/photos/raster/asset-index.json) |
 | GoreeCloud Messenger | [Messenger app icon](../products/messenger/app-icon.svg) | [Messenger rasters](../products/messenger/raster/asset-index.json) |
+| GoreeCloud Drive | [Drive app icon](../products/drive/app-icon.svg) | [Drive rasters](../products/drive/raster/asset-index.json) |
 
 Each delivery directory contains eight square PNGs, with widths and heights of **16, 32, 48, 64, 128, 192, 256, and 512 pixels**, plus `favicon.ico` embedding **16, 32, 48, and 256-pixel PNG entries**, and a machine-readable `asset-index.json` containing the canonical source Git blob ID, SHA-256 checksums, byte sizes, format and dimensions.
 
