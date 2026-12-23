@@ -28,6 +28,10 @@ human visual/favicon acceptance remain distinct gates.
 
 The [official Folio Fold app icon](products/files/README.md) was explicitly approved December 5, 2026. The reviewed SVG is preserved exactly; owner-local consumer qualification and separate artwork rights review remain required.
 
+## GoreeMark
+
+The [official GoreeMark icon](products/goreemark/README.md), Living Page, was approved by the founder on December 23, 2026. The approved shapes and colors are preserved exactly, with a one-color version. Nothing uses it yet, and external artwork rights remain separate.
+
 ## GoreeCloud Viewer
 
 The [official Reading Page icon](products/viewer/README.md) was approved by the founder on December 23, 2026. The approved SVG is preserved exactly, with Android adaptive and themed versions. App integration, launcher checks and external artwork rights remain separate.
