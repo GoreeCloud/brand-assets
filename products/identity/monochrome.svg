@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="GoreeCloud Identity, one color">
+  <defs><clipPath id="a"><rect x="0" y="0" width="128" height="68"/></clipPath><clipPath id="b"><rect x="0" y="74" width="128" height="54"/></clipPath></defs>
+  <g clip-path="url(#a)">
+  <g fill="none" stroke="#1B1F20" stroke-width="9" stroke-linecap="round">
+    <path d="M24.5 110V60A39.5 39.5 0 0 1 103.5 60V110"/>
+    <path d="M40 110V60A24 24 0 0 1 88 60V110"/>
+    <path d="M64 60V110"/>
+  </g>
+  </g>
+  <g clip-path="url(#b)">
+  <g fill="none" stroke="#1B1F20" stroke-width="9" stroke-linecap="round">
+    <path d="M24.5 84V60A39.5 39.5 0 0 1 103.5 60V92"/>
+    <path d="M40 104V60A24 24 0 0 1 88 60V98"/>
+    <path d="M64 60V106"/>
+  </g>
+  </g>
+</svg>
