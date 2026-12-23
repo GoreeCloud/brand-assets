@@ -2,6 +2,9 @@ import {readFileSync} from 'node:fs';
 import {createHash} from 'node:crypto';
 
 const expected={
+  'products/context/app-icon.svg':'ed60c722a1bb232012716c09d64941dd1687dd37',
+  'products/context/favicon.svg':'ed60c722a1bb232012716c09d64941dd1687dd37',
+  'products/context/monochrome.svg':'412867660c2d2af3b612f38ee7b3018a759e962f',
   'products/drive/app-icon.svg':'7fb35ea8dc1666c8e61ad51a3196097cdcf775ed',
   'products/drive/favicon.svg':'7fb35ea8dc1666c8e61ad51a3196097cdcf775ed',
   'products/drive/monochrome.svg':'72b48ae576a481ee33d0b3aa3336a37552ff2dd7',
