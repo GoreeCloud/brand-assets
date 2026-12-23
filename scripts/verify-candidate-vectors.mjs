@@ -11,6 +11,8 @@ const candidates=[
   'products/notify/candidates/web-favicon.svg',
   'products/photos/candidates/linux-app-icon.svg',
   'products/gallery/candidates/mosaic-stack.svg',
+  'products/viewer/candidates/page-eye.svg',
+  'products/viewer/candidates/page-in-view.svg',
   'products/search/candidates/focus-lens/app-icon.svg',
   'products/search/candidates/focus-lens/monochrome.svg',
   'products/search/candidates/focus-lens/logo.svg',
