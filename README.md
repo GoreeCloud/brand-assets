@@ -52,6 +52,10 @@ The [official Plugged-in shell icon](products/android-access/README.md) was appr
 
 The [official Open Sync icon](products/open-sync/README.md), Same Switch, was approved by the founder on December 23, 2026. Its shapes and colors are preserved exactly, with a one-color version and rasters. Open Sync has no app or site that uses it yet, and external artwork rights remain separate.
 
+## GoreeCloud Backup
+
+The [official Backup icon](products/backup/README.md), A second disk, checked, was approved by the founder on December 23, 2026. Its shapes and colors are preserved exactly, with a one-color version and rasters. Backup has no app or site that uses it yet, and external artwork rights remain separate.
+
 ## GoreeCloud Vault
 
 The [official Vault icon](products/vault/README.md), Locked and bolted, was approved by the founder on December 23, 2026. Its shapes and colors are preserved exactly, with a one-color version, Android layers and rasters. Vault has no app or site that uses it yet, and external artwork rights remain separate.
