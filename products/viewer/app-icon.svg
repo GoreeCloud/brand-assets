@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-labelledby="title desc">
+  <title id="title">GoreeCloud Viewer — Reading Page</title>
+  <desc id="desc">A blue page of text with a turning corner. One line stands out as the line being read.</desc>
+  <rect x="4" y="4" width="120" height="120" rx="28" fill="#5367AC"/>
+  <rect x="26" y="25" width="42" height="8" rx="4" fill="#C9D2F2"/>
+  <rect x="14" y="42" width="100" height="24" rx="12" fill="#F6F7FA"/>
+  <rect x="26" y="50" width="70" height="8" rx="4" fill="#22242B"/>
+  <rect x="26" y="75" width="40" height="8" rx="4" fill="#C9D2F2"/>
+  <rect x="26" y="92" width="32" height="8" rx="4" fill="#C9D2F2"/>
+  <path d="M124 78V96A28 28 0 0 1 96 124H78Z" fill="#2E3B70"/>
+  <path d="M124 78H94Q78 78 78 94V124Z" fill="#C9D2F2"/>
+</svg>

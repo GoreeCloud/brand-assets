@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Same geometry as app-icon.svg. The visible 72dp area is the 120-unit tile. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="108dp" android:height="108dp" android:viewportWidth="180" android:viewportHeight="180">
+    <group android:translateX="26" android:translateY="26">
+        <path android:fillColor="#C9D2F2" android:pathData="M30,25H64A4,4 0 0 1 64,33H30A4,4 0 0 1 30,25Z"/>
+        <path android:fillColor="#F6F7FA" android:pathData="M26,42H102A12,12 0 0 1 102,66H26A12,12 0 0 1 26,42Z"/>
+        <path android:fillColor="#22242B" android:pathData="M30,50H92A4,4 0 0 1 92,58H30A4,4 0 0 1 30,50Z"/>
+        <path android:fillColor="#C9D2F2" android:pathData="M30,75H62A4,4 0 0 1 62,83H30A4,4 0 0 1 30,75Z"/>
+        <path android:fillColor="#C9D2F2" android:pathData="M30,92H54A4,4 0 0 1 54,100H30A4,4 0 0 1 30,92Z"/>
+        <path android:fillColor="#2E3B70" android:pathData="M154,48V154H48Z"/>
+        <path android:fillColor="#C9D2F2" android:pathData="M124,78H94Q78,78 78,94V124Z"/>
+    </group>
+</vector>
