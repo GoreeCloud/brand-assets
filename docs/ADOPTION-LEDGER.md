@@ -7,7 +7,7 @@ As GoreeCloud's founder, I require official, correctly integrated icons, logos, 
 | Public repository | Evidence status | Verified basis or remaining scope |
 | --- | --- | --- |
 | [`.github`](https://github.com/GoreeCloud/.github) | Classification pending | Organization configuration; determine whether any user-facing identity surfaces apply |
-| [`android-access`](https://github.com/GoreeCloud/android-access) | Icon in use on `main`; launcher check pending | Founder choice of December 23, 2026: [Android Access icon](../products/android-access/README.md). The app uses exact copies, pinned by a test, since [PR 1](https://github.com/GoreeCloud/android-access/pull/1). Not yet seen in a real phone launcher |
+| [`android-access`](https://github.com/GoreeCloud/android-access) | Icon in use on `main`; seen in one phone launcher | Founder choice of December 23, 2026: [Android Access icon](../products/android-access/README.md). The app uses exact copies, pinned by a test, since [PR 1](https://github.com/GoreeCloud/android-access/pull/1). Checked on December 23, 2026 in GoreeCloud Launcher on a OnePlus Nord N200 with Android 17, round shape only |
 | [`android-toolkit`](https://github.com/GoreeCloud/android-toolkit) | Not assessed | No central product asset verification in this audit |
 | [`app-store`](https://github.com/GoreeCloud/app-store) | Not assessed | No central product asset verification in this audit |
 | [`ai`](https://github.com/GoreeCloud/ai) | Icon approved; in use in the Android development app | Founder confirmation of December 23, 2026: [GoreeCloud AI icon](../products/ai/README.md) |
