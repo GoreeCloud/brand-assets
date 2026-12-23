@@ -29,6 +29,7 @@ As GoreeCloud's founder, I require real, traceable, officially branded app icons
 | GoreeCloud Open Sync | [Open Sync app icon](../products/open-sync/app-icon.svg) | [Open Sync rasters](../products/open-sync/raster/asset-index.json) |
 | GoreeCloud Vault | [Vault app icon](../products/vault/app-icon.svg) | [Vault rasters](../products/vault/raster/asset-index.json) |
 | GoreeCloud Codi | [Codi app icon](../products/codi/app-icon.svg) | [Codi rasters](../products/codi/raster/asset-index.json) |
+| GoreeCloud Backup | [Backup app icon](../products/backup/app-icon.svg) | [Backup rasters](../products/backup/raster/asset-index.json) |
 | GoreeCloud Context | [Context app icon](../products/context/app-icon.svg) | [Context rasters](../products/context/raster/asset-index.json) |
 
 Each delivery directory contains eight square PNGs, with widths and heights of **16, 32, 48, 64, 128, 192, 256, and 512 pixels**, plus `favicon.ico` embedding **16, 32, 48, and 256-pixel PNG entries**, and a machine-readable `asset-index.json` containing the canonical source Git blob ID, SHA-256 checksums, byte sizes, format and dimensions.
