@@ -32,6 +32,10 @@ The [official Folio Fold app icon](products/files/README.md) was explicitly appr
 
 The [official Reading Page icon](products/viewer/README.md) was approved by the founder on December 23, 2026. The approved SVG is preserved exactly, with Android adaptive and themed versions. App integration, launcher checks and external artwork rights remain separate.
 
+## GoreeCloud AI
+
+The [official GoreeCloud AI icon](products/ai/README.md) was approved by the founder on December 23, 2026. The Android original is preserved byte for byte, with matching SVG, one-color and raster versions. The Android app uses it. External artwork rights remain separate.
+
 ## GoreeCloud Context
 
 The [official Context icon](products/context/README.md), The Missing Piece, was approved by the founder on December 23, 2026. The approved SVG is preserved exactly, with a one-color version and rasters. Context has no app or site that uses it yet, and external artwork rights remain separate.

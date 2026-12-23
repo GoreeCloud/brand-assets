@@ -2,6 +2,12 @@ import {readFileSync} from 'node:fs';
 import {createHash} from 'node:crypto';
 
 const expected={
+  'products/ai/app-icon.svg':'2cb925941cbca0060b8f9ff63fcbb03c27f93194',
+  'products/ai/favicon.svg':'2cb925941cbca0060b8f9ff63fcbb03c27f93194',
+  'products/ai/monochrome.svg':'ff9eb5c8147116af8ac203469f08bcf71c4a48b6',
+  'products/ai/android/drawable/ic_ai_mark.xml':'8c037529ef9c787536f5d13186c4371ba42d0bf2',
+  'products/ai/android/drawable/ic_ai.xml':'c0cc0901a99d5f4b735c1ce01172494cecdd20c1',
+  'products/ai/android/drawable-v33/ic_ai.xml':'74fe9adbbcb871fd627672222fd490c062b7adf2',
   'products/android-access/app-icon.svg':'b7dcf756071f85e23e3d915273dfa8b93a68f8e0',
   'products/android-access/android/drawable/access_launcher_foreground.xml':'13ddb4abfe98fde09022372fd4f33095e74df71a',
   'products/android-access/android/drawable/access_launcher_monochrome.xml':'2b629f45d4622074873c3bcaa0863a76ce52a0f9',
