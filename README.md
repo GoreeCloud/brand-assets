@@ -28,6 +28,10 @@ human visual/favicon acceptance remain distinct gates.
 
 The [official Folio Fold app icon](products/files/README.md) was explicitly approved December 5, 2026. The reviewed SVG is preserved exactly; owner-local consumer qualification and separate artwork rights review remain required.
 
+## GoreeCloud Viewer
+
+The [official Reading Page icon](products/viewer/README.md) was approved by the founder on December 23, 2026. The approved SVG is preserved exactly, with Android adaptive and themed versions. App integration, launcher checks and external artwork rights remain separate.
+
 ## GoreeCloud Keyboard
 
 The [official Keyboard icon](products/keyboard/README.md) was explicitly approved by the founder December 5, 2026. The original Android vector is preserved byte-for-byte; the SVG derivative retains exact geometry and colors. Consumer debug APK installation and physical typing were verified; launcher rendering and release qualification remain separate.
