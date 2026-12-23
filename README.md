@@ -52,6 +52,10 @@ The [official Plugged-in shell icon](products/android-access/README.md) was appr
 
 The [official Commander icon](products/commander/README.md), "One screen, another machine", was approved by the founder on December 23, 2026. Its shapes and colors are preserved exactly, with a one-color version and rasters. The desktop app does not use it yet, and external artwork rights remain separate.
 
+## GoreeCloud Codi
+
+The [official Codi icon](products/codi/README.md), "Opens with code, ends with go", was approved by the founder on December 23, 2026. Its shapes and colors are preserved exactly, with a one-color version and rasters. Nothing uses it yet, and external artwork rights remain separate.
+
 ## GoreeCloud Mobile Commander
 
 The [official "Command, approved" icon](products/mobile-commander/README.md) was approved by the founder on December 23, 2026. The approved SVG is preserved exactly, with Android adaptive and themed versions. Launcher checks and external artwork rights remain separate.
