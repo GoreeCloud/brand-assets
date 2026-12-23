@@ -2,6 +2,11 @@ import {readFileSync} from 'node:fs';
 import {createHash} from 'node:crypto';
 
 const expected={
+  'products/android-access/app-icon.svg':'b7dcf756071f85e23e3d915273dfa8b93a68f8e0',
+  'products/android-access/android/drawable/access_launcher_foreground.xml':'13ddb4abfe98fde09022372fd4f33095e74df71a',
+  'products/android-access/android/drawable/access_launcher_monochrome.xml':'2b629f45d4622074873c3bcaa0863a76ce52a0f9',
+  'products/android-access/android/mipmap-anydpi-v26/ic_launcher.xml':'1e3a83bf45690d1c847cd31f4cfb8188b36a8487',
+  'products/android-access/android/values/access_launcher_colors.xml':'4d3aaa26d05e5c6bd2ca293c91208aa1f531429d',
   'products/context/app-icon.svg':'ed60c722a1bb232012716c09d64941dd1687dd37',
   'products/context/favicon.svg':'ed60c722a1bb232012716c09d64941dd1687dd37',
   'products/context/monochrome.svg':'412867660c2d2af3b612f38ee7b3018a759e962f',

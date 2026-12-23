@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-label="GoreeCloud Android Access">
+  <rect width="64" height="64" rx="16" fill="#152724"/>
+  <path d="M32 55v9" stroke="#F0B75E" stroke-width="4.8"/>
+  <rect x="24" y="47" width="16" height="10.5" rx="3.2" fill="#F0B75E"/>
+  <path d="M27.8 43h8.4v5h-8.4Z" fill="#F0B75E"/>
+  <rect x="18" y="5.5" width="28" height="39.5" rx="7" fill="#A7DEC6"/>
+  <path d="m24.2 17.5 7.3 7-7.3 7" fill="none" stroke="#152724" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M34.2 33h5" stroke="#152724" stroke-width="4.6" stroke-linecap="round"/>
+</svg>
