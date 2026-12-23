@@ -2,6 +2,14 @@ import {readFileSync} from 'node:fs';
 import {createHash} from 'node:crypto';
 
 const expected={
+  'products/notify/android/drawable/notify_launcher_foreground.xml':'73eb328f1661e710075d466ee92769ed0e30953c',
+  'products/notify/android/drawable/notify_launcher_monochrome.xml':'1e4057cdc28edfc0b12ee7ac4a94554a85692f49',
+  'products/notify/android/drawable/notify_status.xml':'7915e2a6bbe0636901727ab2d18f4b7c0be0c23a',
+  'products/notify/android/mipmap-anydpi-v26/ic_launcher.xml':'a99f7c9e5a337ab55b8cf059d163f40a3699c665',
+  'products/notify/android/values/notify_launcher_colors.xml':'1b92f3ae2b5c84b4cb35f8c394ed2cc3aee91efb',
+  'products/notify/app-icon.svg':'3285c44dd8be9d2853711ca5c86464d83d9ec031',
+  'products/notify/favicon.svg':'3285c44dd8be9d2853711ca5c86464d83d9ec031',
+  'products/notify/monochrome.svg':'31a9b6440f235e1ab1fc5f400d73fe5350cf5030',
   'products/open-sync/app-icon.svg':'2244197f59324061d9f62b3af0069cce0b12f85f',
   'products/open-sync/favicon.svg':'2244197f59324061d9f62b3af0069cce0b12f85f',
   'products/open-sync/monochrome.svg':'96ee1407fe7e27106e71aca581ae67eed356da24',
@@ -85,9 +93,6 @@ const expected={
   'products/music/logo.svg':'477151a7860d90259e0a6f787a0547250d52bf31',
   'products/music/logo-dark.svg':'2b0f87624bc01a681fc6c61d57cad724a08a9845',
   'products/music/artwork/library-hero.svg':'26e23e471b8ed2acf44389205e620fac02784755',
-  'products/notify/app-icon.svg':'cd95f8f3e578b70691e738f63646ff9c06e2d7f3',
-  'products/notify/logo.svg':'bb879c5491a103a2e80f6549a8a951955e711e70',
-  'products/notify/logo-dark.svg':'823587ab5c8bee6433c61c4989fb47287bef34ef',
   'products/photos/app-icon.svg':'3231d720b1ae17a2c49f4d58e98c60acd331118a',
   'products/photos/logo.svg':'194e19d163cfebc8a36de098cdd1aa5aca61de90',
   'products/photos/logo-dark.svg':'44a840214e437d6671eb1c6709bf43b4cc6eebdb',

@@ -1,31 +1,49 @@
-# GoreeCloud Notify — existing identity source recovery
+# GoreeCloud Notify icon — It just arrived
 
-**Status (October 29, 2026):** The existing native bell icon is selected as the canonical source, with original light/dark wordmarks and PNG/ICO derivatives; native/web consumer source unification has now merged with CI; additional artwork and rendered/deployment verification remain pending.
+An alert pops out of a phone, wider than the phone itself. It says what Notify does: it brings an important event to your phone, where you see it at once.
 
-As GoreeCloud's founder, I require one coherent, official GoreeCloud Notify identity across the native Linux application, web companion and any future client. Source files already used by my applications must be inspected and preserved before I change their visual identity.
+**Approval:** on December 23, 2026 the founder rejected the earlier bell: “I don't like it”. He was then shown six new designs, A to F, large and small, and asked which one he liked. The answer was: “I like B”. B is this icon. Any change to its shapes or colors needs new approval.
 
-## Verified existing sources
-
-| Existing consumer source | Source-matched central preservation copy | Git blob SHA |
+| File | Use | SHA-256 |
 | --- | --- | --- |
-| [Linux app icon](https://github.com/GoreeCloud/notify/blob/main/packaging/linux/com.goreecloud.Notify.svg) | [candidates/linux-app-icon.svg](candidates/linux-app-icon.svg) | `cd95f8f3e578b70691e738f63646ff9c06e2d7f3` |
-| [Pre-migration web favicon](https://github.com/GoreeCloud/notify/blob/bd4ccdae0028e9fb118431a481be53a5d5747f08/web/favicon.svg) | [candidates/web-favicon.svg](candidates/web-favicon.svg) | `296eb78deb3eddff5a45b076c5cbb3b896e7c3ea` |
+| [app-icon.svg](app-icon.svg) | The approved drawing | `eba3e8bf5fd29da6025c6c025c51821007cafb24133b729595fd7bc611ee9cdd` |
+| [favicon.svg](favicon.svg) | The same file, for browsers | `eba3e8bf5fd29da6025c6c025c51821007cafb24133b729595fd7bc611ee9cdd` |
+| [monochrome.svg](monochrome.svg) | One color with no tile, for print | `281a45e5e645587e52e02f6b1286b9202f72416386c4f729e13b7ee18b355cd1` |
+| [notify_launcher_foreground.xml](android/drawable/notify_launcher_foreground.xml) | Android adaptive foreground | `71eb125afd577ce100a8891ea284188963f26179350c930ad3b155b450ffd01c` |
+| [notify_launcher_monochrome.xml](android/drawable/notify_launcher_monochrome.xml) | Android themed icon | `32dd779e6a8c115a2cd4a4a48f3a70cda30e6aeeddfcac226edc66a9540757c4` |
+| [notify_status.xml](android/drawable/notify_status.xml) | Android status bar | `df3bfdf23baf572fea7e9d423a3e971cb65230e7d77b8375e611159f90bf50c1` |
+| [ic_launcher.xml](android/mipmap-anydpi-v26/ic_launcher.xml) | Android adaptive icon | `9e81c7d13e0b500d262f1eb23911b982211fc4ee2d2a3777efd46f07ee1766ee` |
+| [notify_launcher_colors.xml](android/values/notify_launcher_colors.xml) | Android background color | `22a7a8c5c3c43313196f6745e2b2fe6ee3254c631e9ac07ee9a64616befe3799` |
+| [raster/](raster/asset-index.json) | PNG from 16 to 512 pixels, and `favicon.ico` | In the index |
 
-Both copies were made byte-for-byte from existing first-party sources and retain exact original Git blob identities. The Linux SVG is a purple rounded tile with a white bell and mint notification dot. The web favicon is a dark rounded tile with a violet-teal outlined bell. They are **different products of the existing implementation**, not confirmed interchangeable variants of the same master.
+| Color | Value |
+| --- | --- |
+| Tile | `#FFB72B` |
+| Phone and outline | `#2A1A4A` |
+| Screen | `#7A5BC7` |
+| Alert | `#FFFFFF` |
+| Alert's dot | `#E2432F` |
+| Alert's second line | `#B9A9DD` |
 
-## Canonical identity
+- The label for screen readers is “GoreeCloud Notify”. The file draws the same pixels as the design that the founder saw.
+- The Android layers hold the same shapes, a little smaller, so that a round icon does not cut off the alert.
+- The one-color versions have real holes, so any background shows through. In two of them the phone is longer than in the color icon, because a short outline looked like a printer. The founder had not seen the one-color versions when he chose B.
+- The shapes are original and written by hand. No outside artwork, font or image generator was used.
+- Not chosen: A (ringing out), C (loud by day, quiet by night), D (front desk bell), E (delivered) and F (the flag is up). They are not in this repository.
+- There is no wordmark. A new design needs the founder's approval.
+- Trademark clearance was not checked. This file grants no artwork or trademark license.
 
-- [app-icon.svg](app-icon.svg) is an exact copy of the existing official Linux bell icon with Git blob `cd95f8f3e578b70691e738f63646ff9c06e2d7f3`.
-- [logo.svg](logo.svg) and [logo-dark.svg](logo-dark.svg) are newly authored lockups based on this same bell source; run `npm run logos:build` to regenerate them.
-- [raster/asset-index.json](raster/asset-index.json) records eight PNG exports and an ICO favicon with source and derivative checksums.
-- The previous web favicon remains under `candidates/` for history; it is **not** a second master.
+## Retired on December 23, 2026
 
-## Required reconciliation
+Do not use these again. Git history keeps every file.
 
-1. Preserve both historical consumer sources and their provenance. The native bell is designated the current master; the archived web favicon is not a separate official identity.
-2. Integrate the official bell and wordmark consistently across native and web, with the mandatory default Light and optional Dark, high-contrast and appropriate platform launcher surfaces. Existing notification functionality must not change.
-3. Complete any missing application-specific artwork and platform adaptive derivatives, and verify the published raster icons and source manifest in actual consuming applications.
-4. The [Notify PR #19](https://github.com/GoreeCloud/notify/pull/19) updated the local web favicon and sidebar from the native source, passed 21 web and 2 packaging tests locally, passed GitHub CI, and merged as [46dce41d](https://github.com/GoreeCloud/notify/commit/46dce41de25191182630c8f21d629effdb2c2fdd). Native/web icons now share Git blob `cd95f8f3e578b70691e738f63646ff9c06e2d7f3`. Real rendered desktop/browser acceptance and deployment remain outstanding.
-5. Only then change the [adoption ledger](../../docs/ADOPTION-LEDGER.md) from candidate evidence to verified product-level implementation.
+| Artwork | Git blob |
+| --- | --- |
+| Violet bell, the earlier app icon. A copy is in [candidates/linux-app-icon.svg](candidates/linux-app-icon.svg) | `cd95f8f3e578b70691e738f63646ff9c06e2d7f3` |
+| Outlined bell, an earlier web icon. A copy is in [candidates/web-favicon.svg](candidates/web-favicon.svg) | `296eb78deb3eddff5a45b076c5cbb3b896e7c3ea` |
+| Light wordmark with the violet bell | `bb879c5491a103a2e80f6549a8a951955e711e70` |
+| Dark wordmark with the violet bell | `823587ab5c8bee6433c61c4989fb47287bef34ef` |
 
-The candidates directory is a preservation archive for source audit, **not** a rival official brand directory. The governing requirement remains [official brand assets for every application and service](../../docs/ASSET-REQUIREMENT.md).
+They came from earlier Notify apps, whose repository was deleted on November 18, 2026.
+
+Internal document revision: rev.2. Last edited: 2026-12-23T17:22:22Z.
