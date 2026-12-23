@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="GoreeCloud Context, one color">
+  <defs><mask id="m"><rect width="128" height="128" fill="#fff"/><path d="M43 38h17" stroke="#000" stroke-width="7" stroke-linecap="round"/><path d="M62 62H75a7.5 7.5 0 1 1 10 0H98V99a7 7 0 0 1-7 7H62V90a7.5 7.5 0 1 1 0-10Z" stroke="#000" stroke-width="6" stroke-linejoin="round"/><path d="M74 14v23a7 7 0 0 0 7 7h23" fill="none" stroke="#000" stroke-width="5"/></mask><mask id="k"><path d="M62 62H75a7.5 7.5 0 1 1 10 0H98V99a7 7 0 0 1-7 7H62V90a7.5 7.5 0 1 1 0-10Z" fill="#fff" stroke="#000" stroke-width="6" stroke-linejoin="round"/></mask></defs>
+  <path d="M37 20h37l24 24v55a7 7 0 0 1-7 7H37a7 7 0 0 1-7-7V27a7 7 0 0 1 7-7Z" fill="#1B1F20" mask="url(#m)"/>
+  <path d="M62 62H75a7.5 7.5 0 1 1 10 0H98V99a7 7 0 0 1-7 7H62V90a7.5 7.5 0 1 1 0-10Z" fill="#1B1F20" mask="url(#k)"/>
+</svg>

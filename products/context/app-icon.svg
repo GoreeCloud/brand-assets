@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="GoreeCloud Context">
+  <rect x="4" y="4" width="120" height="120" rx="30" fill="#7A1F4B"/>
+  <path d="M37 20h37l24 24v55a7 7 0 0 1-7 7H37a7 7 0 0 1-7-7V27a7 7 0 0 1 7-7Z" fill="#FFFFFF"/>
+  <path d="M74 20l24 24H81a7 7 0 0 1-7-7Z" fill="#E9B3CB"/>
+  <path d="M43 38h17" stroke="#7A1F4B" stroke-width="7" stroke-linecap="round"/>
+  <path d="M62 62H75a7.5 7.5 0 1 1 10 0H98V99a7 7 0 0 1-7 7H62V90a7.5 7.5 0 1 1 0-10Z" fill="#FFB238" stroke="#7A1F4B" stroke-width="6" stroke-linejoin="round"/>
+</svg>
