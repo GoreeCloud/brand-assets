@@ -124,7 +124,7 @@ A new original [GoreeCloud Music icon](products/music/app-icon.svg), [light word
 
 ### GoreeCloud Notify
 
-The existing native Notify bell icon is now the [central official source](products/notify/app-icon.svg), with [light](products/notify/logo.svg) and [dark](products/notify/logo-dark.svg) wordmarks and [raster derivatives](products/notify/raster/asset-index.json). The original divergent web favicon is retained as a candidate for provenance. Historical native/web source unification passed CI in former Notify PR #19 (repository deleted November 18, 2026); actual rendered checks remain unverified.
+The [official Notify icon](products/notify/README.md), It just arrived, was approved by the founder on December 23, 2026. Its shapes and colors are preserved exactly, with a one-color version, Android layers and rasters. The earlier bell and its wordmarks were rejected the same day and are retired. The new Android app is the first to use the icon, and external artwork rights remain separate.
 
 ### GoreeCloud Photos
 
@@ -144,7 +144,7 @@ An original first-party cloud-and-screen identity and four offline 1920×1080 Go
 
 ## Identity candidate preservation — awaiting reconciliation
 
-- [GoreeCloud Notify historical source candidates](products/notify/README.md) preserve the formerly divergent native/web designs; the native bell is now the single official master.
+- [GoreeCloud Notify historical source candidates](products/notify/README.md) keep the two retired bells for the record only. Do not use them.
 - [GoreeCloud Photos original icon](products/photos/README.md) remains archived as a source candidate; the geometry-preserving accessible canonical master and derivatives are published.
 
 These candidate files are historical implementation evidence, not a shortcut around [official asset acceptance](docs/ASSET-REQUIREMENT.md).

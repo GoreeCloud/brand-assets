@@ -40,8 +40,8 @@ Previous Git blobs, available in this repository's history:
 | `products/music/logo-dark.svg` | `2e5b625d95e7db214257cf8c5b1d1834abef447b` |
 | `products/notes/logo.svg` | `15b4a9ef877505ed4f9d2f54bfb4f5a8d406b854` |
 | `products/notes/logo-dark.svg` | `c9c4fbb36bbcda36468c07e72971eba84b69042b` |
-| `products/notify/logo.svg` | `3b292de275815b855e06010b3cd83fccc146063e` |
-| `products/notify/logo-dark.svg` | `ff09790832571536c5db62f08df3fd52678a9e0d` |
+| `products/notify/logo.svg` | `3b292de275815b855e06010b3cd83fccc146063e` (retired December 23, 2026) |
+| `products/notify/logo-dark.svg` | `ff09790832571536c5db62f08df3fd52678a9e0d` (retired December 23, 2026) |
 | `products/photos/logo.svg` | `88091928819ba91539240fc024d3d0dc54eab1fb` |
 | `products/photos/logo-dark.svg` | `9195bb3dfcdd545c8beae0e9a8d8d61452a07b5f` |
 | `products/search/logo.svg` | `226c223f4880a313eebc0cf3c5a960b9b2dc45fd` |
