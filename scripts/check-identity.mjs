@@ -2,6 +2,13 @@ import {readFileSync} from 'node:fs';
 import {createHash} from 'node:crypto';
 
 const expected={
+  'products/spaces/android/drawable/spaces_launcher_foreground.xml':'362b9c5410102bb0feb9fd62eabf72380720badf',
+  'products/spaces/android/drawable/spaces_launcher_monochrome.xml':'62fdb296ffd1fb43b7338a02513ba234975a6fab',
+  'products/spaces/android/mipmap-anydpi-v26/ic_launcher.xml':'5ae6c1e4acc904412bdd1c9d600165f861e2d96c',
+  'products/spaces/android/values/spaces_launcher_colors.xml':'7168a3fc9cadbb43ae2c89e1981a4c5c42023838',
+  'products/spaces/app-icon.svg':'324feac9cb36508fed53189c34600c4fa0c72405',
+  'products/spaces/favicon.svg':'324feac9cb36508fed53189c34600c4fa0c72405',
+  'products/spaces/monochrome.svg':'21e516f18ce34d2de486265a7c29e9733a21c4f0',
   'products/notify/android/drawable/notify_launcher_foreground.xml':'73eb328f1661e710075d466ee92769ed0e30953c',
   'products/notify/android/drawable/notify_launcher_monochrome.xml':'1e4057cdc28edfc0b12ee7ac4a94554a85692f49',
   'products/notify/android/drawable/notify_status.xml':'7867501be804b2e5b592f505a2978eb5f9a04c0f',
