@@ -27,6 +27,7 @@ As GoreeCloud's founder, I require real, traceable, officially branded app icons
 | GoreeCloud Identity | [Identity app icon](../products/identity/app-icon.svg) | [Identity rasters](../products/identity/raster/asset-index.json) |
 | GoreeCloud Commander | [Commander app icon](../products/commander/app-icon.svg) | [Commander rasters](../products/commander/raster/asset-index.json) |
 | GoreeCloud Open Sync | [Open Sync app icon](../products/open-sync/app-icon.svg) | [Open Sync rasters](../products/open-sync/raster/asset-index.json) |
+| GoreeCloud Vault | [Vault app icon](../products/vault/app-icon.svg) | [Vault rasters](../products/vault/raster/asset-index.json) |
 | GoreeCloud Codi | [Codi app icon](../products/codi/app-icon.svg) | [Codi rasters](../products/codi/raster/asset-index.json) |
 | GoreeCloud Context | [Context app icon](../products/context/app-icon.svg) | [Context rasters](../products/context/raster/asset-index.json) |
 
