@@ -129,6 +129,9 @@ const expected={
   'products/browser-mobile/logo-dark.svg':'8fd76d152f0599c3ce2d59c508bb0663251694de',
   'products/browser-mobile/symbol.svg':'d5f96e5dfac25588f4c4a95ac3277adc33d3cafa',
   'products/browser-mobile/monochrome.svg':'56fd59404c83ac8c26416c3a824f8511cf2191d2',
+  'products/browser/app-icon.svg':'40de990f52acdfdabb6613ddfaad822c924094a0',
+  'products/browser/favicon.svg':'40de990f52acdfdabb6613ddfaad822c924094a0',
+  'products/browser/monochrome.svg':'b71e2dc388ee9e94eb2c002d46a3159ac8438861',
   'products/browser/logo.svg':'ab80f9b794834a79cb13430d70f6b23cb1725df7',
   'products/browser/logo-dark.svg':'a021704c2225c962d07968ddc5294e2d9d89b0b0'
 };
