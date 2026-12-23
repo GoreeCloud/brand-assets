@@ -48,6 +48,10 @@ The [official Context icon](products/context/README.md), The Missing Piece, was 
 
 The [official Plugged-in shell icon](products/android-access/README.md) was approved by the founder on December 23, 2026. The approved shapes and colors are preserved, with Android adaptive and themed versions. Launcher checks and external artwork rights remain separate.
 
+## GoreeCloud Open Sync
+
+The [official Open Sync icon](products/open-sync/README.md), Same Switch, was approved by the founder on December 23, 2026. Its shapes and colors are preserved exactly, with a one-color version and rasters. Open Sync has no app or site that uses it yet, and external artwork rights remain separate.
+
 ## GoreeCloud Commander
 
 The [official Commander icon](products/commander/README.md), "One screen, another machine", was approved by the founder on December 23, 2026. Its shapes and colors are preserved exactly, with a one-color version and rasters. The desktop app does not use it yet, and external artwork rights remain separate.
