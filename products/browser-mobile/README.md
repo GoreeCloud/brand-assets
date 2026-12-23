@@ -1,5 +1,7 @@
 # GoreeCloud Browser family — approved Prism Tabs v5 identity
 
+**Historical since December 23, 2026.** The founder approved a new icon for GoreeCloud Browser on Android and Linux: [Click the world](../browser/README.md). Keep these files as a record. Do not use them in new work.
+
 **Owner design approval:** November 6, 2026. The founder explicitly approved **Prism Tabs v5** after rejecting the former miniature-window, ring-and-arrow and literal-window alternatives. This document distinguishes approval of the selected *color icon* from technical verification of derived assets and application releases.
 
 **Canonical color icon:** [app-icon.svg](app-icon.svg), copied byte-for-byte from the founder-approved [Prism Tabs v5 design candidate](https://github.com/GoreeCloud/brand-assets/blob/a1cfabcd352536a6038eff563746ee1b0d22f0d4/products/browser-mobile/candidates/prism-tabs-v5.svg). This source is **shared by both** [GoreeCloud/browser-mobile](https://github.com/GoreeCloud/browser-mobile) (Android) and [GoreeCloud/browser](https://github.com/GoreeCloud/browser) (Linux first; Windows/macOS later). It is the one authoritative master for their *icon geometry*.

@@ -26,6 +26,7 @@ As GoreeCloud's founder, I require official, correctly integrated icons, logos, 
 | [`github-dashboard`](https://github.com/GoreeCloud/github-dashboard) | Not assessed | No central product asset verification in this audit |
 | [`GoreeCloud`](https://github.com/GoreeCloud/GoreeCloud) | Not assessed | No central product asset verification in this audit |
 | [`goreeshield`](https://github.com/GoreeCloud/goreeshield) | Icon approved; not installed anywhere yet | Founder choice of December 23, 2026: [GoreeShield icon](../products/goreeshield/README.md). The green symbol and colors were approved on December 22. There is no wordmark |
+| [`browser`](https://github.com/GoreeCloud/browser) | Icon approved; no app yet | Founder choice of December 23, 2026: [Browser icon](../products/browser/README.md). It replaces Prism Tabs v5. There is no new wordmark |
 | [`identity`](https://github.com/GoreeCloud/identity) | Icon approved; page and browser-tab change in progress | Founder choice of December 23, 2026: [Identity icon](../products/identity/README.md) |
 | [`keyboard`](https://github.com/GoreeCloud/keyboard) | Official icon; debug package verified | Founder approved exact vector December 5, 2026; native APK verified and installed on authorized device; [source record](../products/keyboard/README.md); launcher review and Stable release pending |
 | [`launcher`](https://github.com/GoreeCloud/launcher) | Not assessed | No central product asset verification in this audit |
