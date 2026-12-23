@@ -158,7 +158,13 @@ The existing first-party Photos icon artwork is preserved as the central [access
 
 An original [Messenger app icon](products/messenger/app-icon.svg), [light](products/messenger/logo.svg) and [dark](products/messenger/logo-dark.svg) wordmarks and [PNG/ICO exports](products/messenger/raster/asset-index.json) are published for first-party Messenger identity. Native platform packaging remains separately gated.
 
-### GoreeCloud Browser family — Prism Tabs v5
+### GoreeCloud Browser
+
+The [official Browser icon](products/browser/README.md), Click the world, was approved by the founder on December 23, 2026, for Android and Linux. Its shapes and colors are preserved exactly, with a one-color version and rasters. Browser has no app that uses it yet, and external artwork rights remain separate.
+
+### GoreeCloud Browser family — Prism Tabs v5 (historical)
+
+Replaced on December 23, 2026 by the icon above.
 
 The founder approved **Prism Tabs v5** on November 6, 2026. Its [canonical color icon](products/browser-mobile/app-icon.svg), [transparent foreground](products/browser-mobile/symbol.svg), [monochrome Android derivative](products/browser-mobile/monochrome.svg), [Browser Mobile light/dark wordmarks](products/browser-mobile/README.md) and [desktop Browser wordmarks](products/browser/README.md) remain centrally published here for the formerly separate Android Browser Mobile and Linux-first Browser products (both source repositories deleted November 18, 2026). The selected original source, older alternatives and design evolution remain preserved in the historical draft. Full-color identity approval does not independently certify themed-icon rendering, a completed platform installation, release readiness or Stable status. PNG/ICO exports include pinned source/derivative manifests. No image-generation service was used.
 
