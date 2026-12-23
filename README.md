@@ -36,6 +36,10 @@ The [official Reading Page icon](products/viewer/README.md) was approved by the 
 
 The [official Context icon](products/context/README.md), The Missing Piece, was approved by the founder on December 23, 2026. The approved SVG is preserved exactly, with a one-color version and rasters. Context has no app or site that uses it yet, and external artwork rights remain separate.
 
+## GoreeCloud Android Access
+
+The [official Plugged-in shell icon](products/android-access/README.md) was approved by the founder on December 23, 2026. The approved shapes and colors are preserved, with Android adaptive and themed versions. Launcher checks and external artwork rights remain separate.
+
 ## GoreeCloud Keyboard
 
 The [official Keyboard icon](products/keyboard/README.md) was explicitly approved by the founder December 5, 2026. The original Android vector is preserved byte-for-byte; the SVG derivative retains exact geometry and colors. Consumer debug APK installation and physical typing were verified; launcher rendering and release qualification remain separate.

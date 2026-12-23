@@ -7,6 +7,7 @@ As GoreeCloud's founder, I require official, correctly integrated icons, logos, 
 | Public repository | Evidence status | Verified basis or remaining scope |
 | --- | --- | --- |
 | [`.github`](https://github.com/GoreeCloud/.github) | Classification pending | Organization configuration; determine whether any user-facing identity surfaces apply |
+| [`android-access`](https://github.com/GoreeCloud/android-access) | Icon approved; app change in progress | Founder choice of December 23, 2026: [Android Access icon](../products/android-access/README.md) |
 | [`android-toolkit`](https://github.com/GoreeCloud/android-toolkit) | Not assessed | No central product asset verification in this audit |
 | [`app-store`](https://github.com/GoreeCloud/app-store) | Not assessed | No central product asset verification in this audit |
 | [`brand-assets`](https://github.com/GoreeCloud/brand-assets) | Repository authority | Official visual asset library; not a product-conformance assertion |
