@@ -72,6 +72,10 @@ The [official GoreeShield icon](products/goreeshield/README.md), Cover the lens,
 
 The [official Vault icon](products/vault/README.md), Locked and bolted, was approved by the founder on December 23, 2026. Its shapes and colors are preserved exactly, with a one-color version, Android layers and rasters. Vault has no app or site that uses it yet, and external artwork rights remain separate.
 
+## GoreeCloud Vault Passkey
+
+The [official Vault Passkey icon](products/vault-passkey/README.md), The fingertip key, was approved by the founder on December 24, 2026. Its shapes and its navy, white and gold colors are preserved exactly, with a one-color version, Android layers and rasters. The app is planned and does not exist yet.
+
 ## GoreeCloud Spaces
 
 The [official Spaces icon](products/spaces/README.md), Copy an app, was approved by the founder on December 23, 2026. Its shapes and colors are preserved exactly, with a one-color version, Android layers and rasters. Launcher checks on a phone and external artwork rights remain separate.
