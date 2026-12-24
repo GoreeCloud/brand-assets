@@ -106,7 +106,7 @@ The [official Prompt Mark](products/chatgpt-enhancer/README.md) reuses the exist
 
 ## GoreeCloud GitHub Access
 
-The [official GitHub Access icon](products/github-access/README.md), Access pass, was approved by the founder on December 24, 2026, for Android and web. Its shapes and colors are preserved exactly, with a one-color version and rasters. It replaces the branch symbol. No app uses it yet.
+The [official GitHub Access icon](products/github-access/README.md), Access pass, was approved by the founder on December 24, 2026, for Android and web. Its shapes and its blue and yellow colors are preserved exactly, with a one-color version and rasters. It replaces the branch symbol. No app uses it yet.
 
 ## GoreeCloud Gallery
 
