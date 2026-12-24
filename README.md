@@ -114,7 +114,7 @@ The [Mosaic Stack icon](products/gallery/README.md) was visually approved by the
 
 ## GoreeCloud Launcher
 
-The [Focus Grid identity](products/launcher/README.md) is the official founder-approved adaptive Android icon (December 2, 2026).
+The [official GoreeCloud Launcher icon](products/launcher/README.md), a home with Personal and Work windows, was approved by the founder on December 24, 2026. It replaces Focus Grid (December 2, 2026).
 
 ## GoreeCloud Contacts
 

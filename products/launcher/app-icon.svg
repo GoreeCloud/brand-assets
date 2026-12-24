@@ -1,7 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="108" height="108" viewBox="0 0 108 108" role="img" aria-label="GoreeCloud Launcher">
-  <rect width="108" height="108" rx="26" fill="#1E3A8A"/>
-  <path fill="#FFFFFF" fill-rule="evenodd" d="M31,35Q31,31 35,31H47Q51,31 51,35V47Q51,51 47,51H35Q31,51 31,47Z"/>
-  <path fill="#DBEAFE" fill-rule="evenodd" d="M60,31H73Q77,31 77,35V47Q77,51 73,51H60Q56,51 56,47V35Q56,31 60,31ZM61,36V46H72V36Z"/>
-  <path fill="#FFFFFF" fill-rule="evenodd" d="M31,60Q31,56 35,56H47Q51,56 51,60V73Q51,77 47,77H35Q31,77 31,73Z"/>
-  <path fill="#FFFFFF" fill-rule="evenodd" d="M56,60Q56,56 60,56H73Q77,56 77,60V73Q77,77 73,77H60Q56,77 56,73Z"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="18 18 72 72" width="512" height="512" role="img" aria-label="GoreeCloud Launcher">
+  <defs><linearGradient id="b" gradientUnits="userSpaceOnUse" x1="18" y1="18" x2="90" y2="90"><stop offset="0" stop-color="#17305E"/><stop offset="0.55" stop-color="#123A57"/><stop offset="1" stop-color="#0B4A52"/></linearGradient><linearGradient id="g0" gradientUnits="userSpaceOnUse" x1="54" y1="29.2" x2="54" y2="76.7"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#DCE9F2"/></linearGradient><linearGradient id="g1" gradientUnits="userSpaceOnUse" x1="54" y1="47.3" x2="54" y2="57.8"><stop offset="0" stop-color="#FFC27A"/><stop offset="1" stop-color="#F0725C"/></linearGradient><linearGradient id="g2" gradientUnits="userSpaceOnUse" x1="54" y1="60.7" x2="54" y2="71.2"><stop offset="0" stop-color="#FFC27A"/><stop offset="1" stop-color="#F0725C"/></linearGradient><linearGradient id="g3" gradientUnits="userSpaceOnUse" x1="54" y1="47.3" x2="54" y2="57.8"><stop offset="0" stop-color="#7BE3EC"/><stop offset="1" stop-color="#2F8FE0"/></linearGradient><linearGradient id="g4" gradientUnits="userSpaceOnUse" x1="54" y1="60.7" x2="54" y2="71.2"><stop offset="0" stop-color="#7BE3EC"/><stop offset="1" stop-color="#2F8FE0"/></linearGradient></defs>
+  <rect x="18" y="18" width="72" height="72" rx="16" fill="url(#b)"/>
+  <path d="M 54.00 29.22Q 55.68 29.22 57.11 30.48L 75.50 46.61Q 77.52 48.46 77.52 51.14V 70.80Q 77.52 76.68 71.64 76.68H 36.36Q 30.48 76.68 30.48 70.80V 51.14Q 30.48 48.46 32.50 46.61L 50.89 30.48Q 52.32 29.22 54.00 29.22Z" fill="url(#g0)"/>
+  <path d="M 43.08 47.28H 48.54Q 51.90 47.28 51.90 50.64V 54.42Q 51.90 57.78 48.54 57.78H 43.08Q 39.72 57.78 39.72 54.42V 50.64Q 39.72 47.28 43.08 47.28Z" fill="url(#g1)"/>
+  <path d="M 43.08 60.72H 48.54Q 51.90 60.72 51.90 64.08V 67.86Q 51.90 71.22 48.54 71.22H 43.08Q 39.72 71.22 39.72 67.86V 64.08Q 39.72 60.72 43.08 60.72Z" fill="url(#g2)"/>
+  <path d="M 59.46 47.28H 64.92Q 68.28 47.28 68.28 50.64V 54.42Q 68.28 57.78 64.92 57.78H 59.46Q 56.10 57.78 56.10 54.42V 50.64Q 56.10 47.28 59.46 47.28Z" fill="url(#g3)"/>
+  <path d="M 59.46 60.72H 64.92Q 68.28 60.72 68.28 64.08V 67.86Q 68.28 71.22 64.92 71.22H 59.46Q 56.10 71.22 56.10 67.86V 64.08Q 56.10 60.72 59.46 60.72Z" fill="url(#g4)"/>
 </svg>
