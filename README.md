@@ -118,7 +118,7 @@ The [Mosaic Stack icon](products/gallery/README.md) was visually approved by the
 
 ## GoreeCloud Launcher
 
-The [official GoreeCloud Launcher icon](products/launcher/README.md), a home with Personal and Work windows, was approved by the founder on December 24, 2026. It replaces Focus Grid (December 2, 2026).
+The [official GoreeCloud Launcher icon](products/launcher/README.md), a home that opens onto a sunset with three apps on the water, was approved by the founder on December 24, 2026 in standard, dark, light and one color. It replaces the home with Personal and Work windows, which was never released, and Focus Grid (December 2, 2026).
 
 ## GoreeCloud Contacts
 
