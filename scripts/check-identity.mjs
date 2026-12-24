@@ -96,8 +96,9 @@ const expected={
   'products/viewer/android/mipmap-anydpi-v26/ic_launcher.xml':'a195d464320d2966ed55f221c202adc22c180453',
   'products/viewer/android/values/viewer_launcher_colors.xml':'ec88aee5c2b78a88879a63f7c046ce7457b842a7',
   'products/dialer/app-icon.svg':'a7569453f2a30cc11fee5eb8f758e95f21ec98ef',
-  'products/github-access/app-icon.svg':'85761dfc25ea4b3ced8562f90ca3419a99ed3f69',
-  'products/github-access/favicon.svg':'85761dfc25ea4b3ced8562f90ca3419a99ed3f69',
+  'products/github-access/app-icon.svg':'27d422a7cc7466e55b64ea74ef6f2c8d2e2054e7',
+  'products/github-access/favicon.svg':'27d422a7cc7466e55b64ea74ef6f2c8d2e2054e7',
+  'products/github-access/monochrome.svg':'3dd62fed917b20979af8039ca80f7f0156af9821',
 
   'products/contacts/app-icon.svg':'2281264bda184023bb4586bc6ea590a4833aa9b4',
   'products/contacts/favicon.svg':'2281264bda184023bb4586bc6ea590a4833aa9b4',
