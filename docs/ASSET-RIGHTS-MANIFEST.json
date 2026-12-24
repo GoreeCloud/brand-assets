@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "scope": "All tracked raster/vector visual assets under brand/ and products/ at this revision; source integrity only, not a license grant",
-  "review_note": "The root Apache-2.0 license grants rights to original GoreeCloud code/docs, not automatically to these 418 visual assets. Graphic rights must be decided and recorded individually before external reuse; trademarks remain separate. Update this list if any visual file is added, renamed, removed or edited.",
+  "review_note": "The root Apache-2.0 license grants rights to original GoreeCloud code/docs, not automatically to these 436 visual assets. Graphic rights must be decided and recorded individually before external reuse; trademarks remain separate. Update this list if any visual file is added, renamed, removed or edited.",
   "assets": [
     {
       "path": "brand/goreecloud/app-icon.svg",
@@ -2858,6 +2858,20 @@
       "review_state": "copyright_and_trademark_review_required"
     },
     {
+      "path": "products/mail/app-icon-dark.svg",
+      "git_blob_sha1": "dc6eb88bf415028a1392fc6b77a82b3960d5512c",
+      "source_group": "founder_approved_product_identity_derivative",
+      "external_artwork_license": null,
+      "review_state": "copyright_and_trademark_review_required"
+    },
+    {
+      "path": "products/mail/app-icon-light.svg",
+      "git_blob_sha1": "6a611c0ab28dae7af85ac82d5347b1a5e43c64c6",
+      "source_group": "founder_approved_product_identity_derivative",
+      "external_artwork_license": null,
+      "review_state": "copyright_and_trademark_review_required"
+    },
+    {
       "path": "products/mail/app-icon.svg",
       "git_blob_sha1": "6c8bed85e69ea49576261dd253cab750c181366d",
       "source_group": "founder_approved_product_identity_derivative",
@@ -2937,6 +2951,118 @@
     {
       "path": "products/mail/raster/icon-64.png",
       "git_blob_sha1": "614a31c135cc9c33e4652a853483944c38f67a83",
+      "source_group": "founder_approved_product_identity_derivative",
+      "external_artwork_license": null,
+      "review_state": "copyright_and_trademark_review_required"
+    },
+    {
+      "path": "products/mail/raster/icon-dark-128.png",
+      "git_blob_sha1": "7a1dc974c60e0a28e1f4cb7ec0b4805100f8e88b",
+      "source_group": "founder_approved_product_identity_derivative",
+      "external_artwork_license": null,
+      "review_state": "copyright_and_trademark_review_required"
+    },
+    {
+      "path": "products/mail/raster/icon-dark-16.png",
+      "git_blob_sha1": "1edd17de76fe72573a27b4e4f56706b617c19f9a",
+      "source_group": "founder_approved_product_identity_derivative",
+      "external_artwork_license": null,
+      "review_state": "copyright_and_trademark_review_required"
+    },
+    {
+      "path": "products/mail/raster/icon-dark-192.png",
+      "git_blob_sha1": "7f5dae9a62d49d5fa07cfb281d7094fd6bdd919b",
+      "source_group": "founder_approved_product_identity_derivative",
+      "external_artwork_license": null,
+      "review_state": "copyright_and_trademark_review_required"
+    },
+    {
+      "path": "products/mail/raster/icon-dark-256.png",
+      "git_blob_sha1": "af8d6ca64fc83e64e1c1177718163746e78fa27a",
+      "source_group": "founder_approved_product_identity_derivative",
+      "external_artwork_license": null,
+      "review_state": "copyright_and_trademark_review_required"
+    },
+    {
+      "path": "products/mail/raster/icon-dark-32.png",
+      "git_blob_sha1": "da3db697e4e1dba086ba6fa77df0f2f165fd8340",
+      "source_group": "founder_approved_product_identity_derivative",
+      "external_artwork_license": null,
+      "review_state": "copyright_and_trademark_review_required"
+    },
+    {
+      "path": "products/mail/raster/icon-dark-48.png",
+      "git_blob_sha1": "6fa36c6d149323c198a42b6568adac48fbb64d7d",
+      "source_group": "founder_approved_product_identity_derivative",
+      "external_artwork_license": null,
+      "review_state": "copyright_and_trademark_review_required"
+    },
+    {
+      "path": "products/mail/raster/icon-dark-512.png",
+      "git_blob_sha1": "88e7df18fef80fc4c4add98c4c930656eae349fc",
+      "source_group": "founder_approved_product_identity_derivative",
+      "external_artwork_license": null,
+      "review_state": "copyright_and_trademark_review_required"
+    },
+    {
+      "path": "products/mail/raster/icon-dark-64.png",
+      "git_blob_sha1": "1a996e692e79d7dbb76ea80450db1fd61053f403",
+      "source_group": "founder_approved_product_identity_derivative",
+      "external_artwork_license": null,
+      "review_state": "copyright_and_trademark_review_required"
+    },
+    {
+      "path": "products/mail/raster/icon-light-128.png",
+      "git_blob_sha1": "8825d4fbe63299e7469231798d54192142ffe02c",
+      "source_group": "founder_approved_product_identity_derivative",
+      "external_artwork_license": null,
+      "review_state": "copyright_and_trademark_review_required"
+    },
+    {
+      "path": "products/mail/raster/icon-light-16.png",
+      "git_blob_sha1": "b4f6f567d2789c2c97c07191df5af85a2c40fcd9",
+      "source_group": "founder_approved_product_identity_derivative",
+      "external_artwork_license": null,
+      "review_state": "copyright_and_trademark_review_required"
+    },
+    {
+      "path": "products/mail/raster/icon-light-192.png",
+      "git_blob_sha1": "ddbfded49fe6096c5be3bb3487ea9deda0a61695",
+      "source_group": "founder_approved_product_identity_derivative",
+      "external_artwork_license": null,
+      "review_state": "copyright_and_trademark_review_required"
+    },
+    {
+      "path": "products/mail/raster/icon-light-256.png",
+      "git_blob_sha1": "cbdaf6d2f5958f3b2f8efd15170efc9f92272e2d",
+      "source_group": "founder_approved_product_identity_derivative",
+      "external_artwork_license": null,
+      "review_state": "copyright_and_trademark_review_required"
+    },
+    {
+      "path": "products/mail/raster/icon-light-32.png",
+      "git_blob_sha1": "f2d397a298203a422f127f6c3e492ce01812f620",
+      "source_group": "founder_approved_product_identity_derivative",
+      "external_artwork_license": null,
+      "review_state": "copyright_and_trademark_review_required"
+    },
+    {
+      "path": "products/mail/raster/icon-light-48.png",
+      "git_blob_sha1": "ca87f0624532319e0fab0d720b9b024dececb229",
+      "source_group": "founder_approved_product_identity_derivative",
+      "external_artwork_license": null,
+      "review_state": "copyright_and_trademark_review_required"
+    },
+    {
+      "path": "products/mail/raster/icon-light-512.png",
+      "git_blob_sha1": "505e5950f1937abeabb454296f3b823d8d90b816",
+      "source_group": "founder_approved_product_identity_derivative",
+      "external_artwork_license": null,
+      "review_state": "copyright_and_trademark_review_required"
+    },
+    {
+      "path": "products/mail/raster/icon-light-64.png",
+      "git_blob_sha1": "38c3be9ea61ef240cf5902d6b05d276c0f50017e",
       "source_group": "founder_approved_product_identity_derivative",
       "external_artwork_license": null,
       "review_state": "copyright_and_trademark_review_required"
