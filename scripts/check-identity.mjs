@@ -115,6 +115,9 @@ const expected={
   'products/github-access/app-icon.svg':'20ba89f87a593256be40395f043c5c99f9fe78d3',
   'products/github-access/favicon.svg':'20ba89f87a593256be40395f043c5c99f9fe78d3',
   'products/github-access/monochrome.svg':'3dd62fed917b20979af8039ca80f7f0156af9821',
+  'products/mail/app-icon.svg':'6c8bed85e69ea49576261dd253cab750c181366d',
+  'products/mail/favicon.svg':'6c8bed85e69ea49576261dd253cab750c181366d',
+  'products/mail/monochrome.svg':'417f05cc2ed7c8bfd54ff9dda34a4379854fd0f5',
 
   'products/contacts/app-icon.svg':'2281264bda184023bb4586bc6ea590a4833aa9b4',
   'products/contacts/favicon.svg':'2281264bda184023bb4586bc6ea590a4833aa9b4',
