@@ -46,7 +46,7 @@ The [official Identity icon](products/identity/README.md), Being Recognized, was
 
 ## GoreeCloud Context
 
-The [official Context icon](products/context/README.md), The Missing Piece, was approved by the founder on December 23, 2026. The approved SVG is preserved exactly, with a one-color version and rasters. Context has no app or site that uses it yet, and external artwork rights remain separate.
+The [official Context icon](products/context/README.md), The Missing Piece, was approved by the founder on December 23, 2026. The approved SVG is preserved exactly, with a dark, a light and a one-color version and rasters. Context has no app or site that uses it yet, and external artwork rights remain separate.
 
 ## GoreeCloud Android Access
 
