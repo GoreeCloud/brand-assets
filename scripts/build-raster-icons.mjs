@@ -9,9 +9,6 @@ import {createHash} from 'node:crypto';
 const ICON_SIZES=[16,32,48,64,128,192,256,512];
 const ICO_SIZES=[16,32,48,256];
 const PRODUCTS=['gc-ui','search','music','notify','photos','messenger','browser-mobile','notes','drive','context','ai','identity','commander','open-sync','vault','vault-passkey','codi','interactive-ui','backup','dav','goreeshield','spaces','browser','github-access'];
-// These have a simpler drawing for sizes at which the lines of the real one run together.
-const SMALL_SOURCE={'vault-passkey':'favicon.svg'};
-const SMALL_SIZES=[16,32];
 const requested=process.argv.slice(2);
 if(requested.some(slug=>!PRODUCTS.includes(slug))) {
   throw new Error('Unknown or unapproved product slug: '+requested.join(', '));
@@ -42,13 +39,11 @@ function makeIco(rasters){
 for(const slug of selected){
  const folder=new URL('../products/'+slug+'/',import.meta.url);
  const source=await readFile(new URL('app-icon.svg',folder));
- const small=SMALL_SOURCE[slug];
- const smallSource=small&&await readFile(new URL(small,folder));
  const rasters=new Map();
  const files={};
  await mkdir(new URL('raster/',folder),{recursive:true});
  for(const size of ICON_SIZES){
-   const png=await sharp(small&&SMALL_SIZES.includes(size)?smallSource:source,{density:384})
+   const png=await sharp(source,{density:384})
      .resize(size,size,{fit:'contain'})
      .png({compressionLevel:9})
      .toBuffer();
@@ -85,7 +80,6 @@ for(const slug of selected){
    product:slug,
    source:'../app-icon.svg',
    source_git_blob_sha:gitBlobId(source),
-   ...(small&&{small_source:'../'+small,small_source_git_blob_sha:gitBlobId(smallSource),small_sizes:SMALL_SIZES}),
    generator:'npm run icons:build (sharp 0.34.5)',
    files
  };

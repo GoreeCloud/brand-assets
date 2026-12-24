@@ -20,11 +20,6 @@ for(const product of ['gc-ui','search','music','notify','photos','messenger','br
  assert.equal(manifest.product,product);
  const source=await readFile(new URL('app-icon.svg',folder));
  assert.equal(manifest.source_git_blob_sha,gitBlobId(source));
- if(product==='vault-passkey'){
-   assert.equal(manifest.small_source,'../favicon.svg');
-   assert.deepEqual(manifest.small_sizes,[16,32]);
-   assert.equal(manifest.small_source_git_blob_sha,gitBlobId(await readFile(new URL('favicon.svg',folder))));
- }
  assert.equal(Object.keys(manifest.files).length,product==='browser-mobile'?11:9);
  const pngs=new Map();
  for(const size of SIZES){

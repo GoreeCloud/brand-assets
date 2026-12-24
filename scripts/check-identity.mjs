@@ -48,7 +48,7 @@ const expected={
   'products/vault-passkey/android/mipmap-anydpi-v26/ic_launcher.xml':'5d1f377c8a4b1775c15460771f045e8ec8a78b43',
   'products/vault-passkey/android/values/vault_passkey_launcher_colors.xml':'2e00f4426024ca55e57b7be5aa0e22ec6f700348',
   'products/vault-passkey/app-icon.svg':'175a4629bf1cf64152a0d2ee8575f1508c849f18',
-  'products/vault-passkey/favicon.svg':'0094a865ef658c8781a36bf10dd51483104a8bf8',
+  'products/vault-passkey/favicon.svg':'175a4629bf1cf64152a0d2ee8575f1508c849f18',
   'products/vault-passkey/monochrome.svg':'92c759943cfddb2dab0931288ae6cec259a9b369',
   'products/codi/app-icon.svg':'411b6fd85f504286b3bbf3dd1af0cb847a11a9a3',
   'products/codi/favicon.svg':'411b6fd85f504286b3bbf3dd1af0cb847a11a9a3',
