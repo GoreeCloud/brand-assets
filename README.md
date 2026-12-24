@@ -42,7 +42,7 @@ The [official GoreeCloud AI icon](products/ai/README.md) was approved by the fou
 
 ## GoreeCloud Identity
 
-The [official Identity icon](products/identity/README.md), Being Recognized, was approved by the founder on December 23, 2026. The approved SVG is preserved exactly, with a one-color version and rasters. Identity is not deployed yet, and external artwork rights remain separate.
+The [official Identity icon](products/identity/README.md), Being Recognized, was approved by the founder on December 23, 2026. The approved SVG is preserved exactly, with a dark, a light and a one-color version and rasters. Identity runs on GoreeCloud's own server, and external artwork rights remain separate.
 
 ## GoreeCloud Context
 
