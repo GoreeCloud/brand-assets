@@ -12,7 +12,7 @@ const PNG_SIGNATURE=Buffer.from('89504e470d0a1a0a','hex');
 const hash=buffer=>createHash('sha256').update(buffer).digest('hex');
 const gitBlobId=bytes=>createHash('sha1').update('blob '+bytes.length).update(Buffer.from([0])).update(bytes).digest('hex');
 let checked=0;
-for(const product of ['gc-ui','search','music','notify','photos','messenger','browser-mobile','notes','drive','context','ai','identity','commander','open-sync','vault','codi','interactive-ui','backup','dav','goreeshield','spaces','browser','github-access']){
+for(const product of ['gc-ui','search','music','notify','photos','messenger','browser-mobile','notes','drive','context','ai','identity','commander','open-sync','vault','vault-passkey','codi','interactive-ui','backup','dav','goreeshield','spaces','browser','github-access']){
  const folder=new URL('../products/'+product+'/',import.meta.url);
  const raster=new URL('raster/',folder);
  const manifest=JSON.parse(await readFile(new URL('asset-index.json',raster),'utf8'));
@@ -20,6 +20,11 @@ for(const product of ['gc-ui','search','music','notify','photos','messenger','br
  assert.equal(manifest.product,product);
  const source=await readFile(new URL('app-icon.svg',folder));
  assert.equal(manifest.source_git_blob_sha,gitBlobId(source));
+ if(product==='vault-passkey'){
+   assert.equal(manifest.small_source,'../favicon.svg');
+   assert.deepEqual(manifest.small_sizes,[16,32]);
+   assert.equal(manifest.small_source_git_blob_sha,gitBlobId(await readFile(new URL('favicon.svg',folder))));
+ }
  assert.equal(Object.keys(manifest.files).length,product==='browser-mobile'?11:9);
  const pngs=new Map();
  for(const size of SIZES){
