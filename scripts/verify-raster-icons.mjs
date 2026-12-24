@@ -11,6 +11,7 @@ const ICO_SIZES=[16,32,48,256];
 const PNG_SIGNATURE=Buffer.from('89504e470d0a1a0a','hex');
 const hash=buffer=>createHash('sha256').update(buffer).digest('hex');
 const gitBlobId=bytes=>createHash('sha1').update('blob '+bytes.length).update(Buffer.from([0])).update(bytes).digest('hex');
+const VERSIONS={'vault-passkey':['dark','light']};
 let checked=0;
 for(const product of ['gc-ui','search','music','notify','photos','messenger','browser-mobile','notes','drive','context','ai','identity','commander','open-sync','vault','vault-passkey','codi','interactive-ui','backup','dav','goreeshield','spaces','browser','github-access']){
  const folder=new URL('../products/'+product+'/',import.meta.url);
@@ -20,7 +21,7 @@ for(const product of ['gc-ui','search','music','notify','photos','messenger','br
  assert.equal(manifest.product,product);
  const source=await readFile(new URL('app-icon.svg',folder));
  assert.equal(manifest.source_git_blob_sha,gitBlobId(source));
- assert.equal(Object.keys(manifest.files).length,product==='browser-mobile'?11:9);
+ assert.equal(Object.keys(manifest.files).length,(product==='browser-mobile'?11:9)+(VERSIONS[product]??[]).length*SIZES.length);
  const pngs=new Map();
  for(const size of SIZES){
    const name='icon-'+size+'.png';
@@ -53,6 +54,26 @@ for(const product of ['gc-ui','search','music','notify','photos','messenger','br
      assert.equal(spec.bytes,bytes.length);
      assert.equal(spec.sha256,hash(bytes));
      assert.equal(spec.mime,'image/png');
+     checked++;
+   }
+ }
+ for(const version of VERSIONS[product]??[]){
+   const drawing=await readFile(new URL('app-icon-'+version+'.svg',folder));
+   assert.equal(manifest.versions[version].source_git_blob_sha,gitBlobId(drawing));
+   for(const size of SIZES){
+     const name='icon-'+version+'-'+size+'.png';
+     const bytes=await readFile(new URL(name,raster));
+     const spec=manifest.files[name];
+     const meta=await sharp(bytes).metadata();
+     assert.equal(meta.format,'png');
+     assert.equal(meta.width,size);
+     assert.equal(meta.height,size);
+     assert.equal(spec.width,size);
+     assert.equal(spec.height,size);
+     assert.equal(spec.mime,'image/png');
+     assert.equal(spec.bytes,bytes.length);
+     assert.equal(spec.sha256,hash(bytes));
+     assert.ok(!bytes.equals(pngs.get(size)),name+' is the standard icon');
      checked++;
    }
  }

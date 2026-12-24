@@ -74,7 +74,7 @@ The [official Vault icon](products/vault/README.md), Locked and bolted, was appr
 
 ## GoreeCloud Vault Passkey
 
-The [official Vault Passkey icon](products/vault-passkey/README.md), The fingertip key, was approved by the founder on December 24, 2026. Its shapes and its navy, white and gold colors are preserved exactly, with a one-color version, Android layers and rasters. The app is planned and does not exist yet.
+The [official Vault Passkey icon](products/vault-passkey/README.md), The fingertip key, was approved by the founder on December 24, 2026. Its shapes and its navy, white and gold colors are preserved exactly, with a dark, a light and a one-color version, Android layers and rasters. The app is planned and does not exist yet.
 
 ## GoreeCloud Spaces
 

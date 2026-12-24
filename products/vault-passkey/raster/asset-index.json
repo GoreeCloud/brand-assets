@@ -3,6 +3,16 @@
   "product": "vault-passkey",
   "source": "../app-icon.svg",
   "source_git_blob_sha": "175a4629bf1cf64152a0d2ee8575f1508c849f18",
+  "versions": {
+    "dark": {
+      "source": "../app-icon-dark.svg",
+      "source_git_blob_sha": "4c7008317e43fc57cb83910bdbfa6ee78cb93130"
+    },
+    "light": {
+      "source": "../app-icon-light.svg",
+      "source_git_blob_sha": "a052b0465f51fe9967fa885bec54ed69213ee7b1"
+    }
+  },
   "generator": "npm run icons:build (sharp 0.34.5)",
   "files": {
     "icon-16.png": {
@@ -71,6 +81,118 @@
         "256x256"
       ],
       "bytes": 9964
+    },
+    "icon-dark-16.png": {
+      "sha256": "5da9eaa5d8569eedd7b6ec67438ae1e6ca9e9577ea7b16b1f9742840f915eb9a",
+      "mime": "image/png",
+      "width": 16,
+      "height": 16,
+      "bytes": 505
+    },
+    "icon-dark-32.png": {
+      "sha256": "b80d75a9451a54118962533c07d59d304ed35f74cdbc5e7980eb66bbcf3260c2",
+      "mime": "image/png",
+      "width": 32,
+      "height": 32,
+      "bytes": 984
+    },
+    "icon-dark-48.png": {
+      "sha256": "370e3fd25999fe4f2cbb60dfbdf77124ca6cae74f6253120018bf2524a41e4ba",
+      "mime": "image/png",
+      "width": 48,
+      "height": 48,
+      "bytes": 1469
+    },
+    "icon-dark-64.png": {
+      "sha256": "58168005abedb97b4e11c4f2ae8c92edbf886d478d69e4f07f3561302c8eae70",
+      "mime": "image/png",
+      "width": 64,
+      "height": 64,
+      "bytes": 1824
+    },
+    "icon-dark-128.png": {
+      "sha256": "6b203658bf1d827ebdcfcf89807240778ca7df5785c0afcbff2deb5cf26c3031",
+      "mime": "image/png",
+      "width": 128,
+      "height": 128,
+      "bytes": 3317
+    },
+    "icon-dark-192.png": {
+      "sha256": "8b713163ad1bce94b90eb95f55335c23ae2a53ef18c46cd7c208eccc5781b8b6",
+      "mime": "image/png",
+      "width": 192,
+      "height": 192,
+      "bytes": 5357
+    },
+    "icon-dark-256.png": {
+      "sha256": "4510035a3fe7161bf0e4f22377ad3cf8d8a4174d6418cd99553b0f72e5d9a642",
+      "mime": "image/png",
+      "width": 256,
+      "height": 256,
+      "bytes": 6974
+    },
+    "icon-dark-512.png": {
+      "sha256": "4df6c7e03de08142aa1ab5d3fbd5ee7e8a4c21224b653d64bb5a093ca1b5ad12",
+      "mime": "image/png",
+      "width": 512,
+      "height": 512,
+      "bytes": 16644
+    },
+    "icon-light-16.png": {
+      "sha256": "48f54fe1024a368efd83372ef7ad1730a6a25a1334f58cba57f8c1753afd4a25",
+      "mime": "image/png",
+      "width": 16,
+      "height": 16,
+      "bytes": 541
+    },
+    "icon-light-32.png": {
+      "sha256": "d825530d92b441adbf335ea169294751e8c59ea0ff14f519ff099c5b266518fe",
+      "mime": "image/png",
+      "width": 32,
+      "height": 32,
+      "bytes": 1003
+    },
+    "icon-light-48.png": {
+      "sha256": "27424918ed697afcfc81efd49615a9f836916f22e1369d8f10b028bf9544eb97",
+      "mime": "image/png",
+      "width": 48,
+      "height": 48,
+      "bytes": 1480
+    },
+    "icon-light-64.png": {
+      "sha256": "71678e88720c7acf71e2e6d3dccbabd5e8fe3798ac043ebdd959b9247fedb0d8",
+      "mime": "image/png",
+      "width": 64,
+      "height": 64,
+      "bytes": 1857
+    },
+    "icon-light-128.png": {
+      "sha256": "09dd22b20e07da445781997950c5af9e4e932169567dba5c12b2fae3dcb521cc",
+      "mime": "image/png",
+      "width": 128,
+      "height": 128,
+      "bytes": 3348
+    },
+    "icon-light-192.png": {
+      "sha256": "df4a30d520c13717fffae170e9e65320b7c53f5deefba7a0d8374be2376c9a73",
+      "mime": "image/png",
+      "width": 192,
+      "height": 192,
+      "bytes": 5402
+    },
+    "icon-light-256.png": {
+      "sha256": "2fb3d06695e2a6689c345ae994944687137d09833aaa6872316617509c5a37a8",
+      "mime": "image/png",
+      "width": 256,
+      "height": 256,
+      "bytes": 7111
+    },
+    "icon-light-512.png": {
+      "sha256": "02e63a4d82feae152d94c665d1c332f0de2e6d52c0ca91eaa872dd90fdbb3f3b",
+      "mime": "image/png",
+      "width": 512,
+      "height": 512,
+      "bytes": 16837
     }
   }
 }

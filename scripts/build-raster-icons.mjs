@@ -9,6 +9,8 @@ import {createHash} from 'node:crypto';
 const ICON_SIZES=[16,32,48,64,128,192,256,512];
 const ICO_SIZES=[16,32,48,256];
 const PRODUCTS=['gc-ui','search','music','notify','photos','messenger','browser-mobile','notes','drive','context','ai','identity','commander','open-sync','vault','vault-passkey','codi','interactive-ui','backup','dav','goreeshield','spaces','browser','github-access'];
+// Products with a dark and a light version of the approved icon.
+const VERSIONS={'vault-passkey':['dark','light']};
 const requested=process.argv.slice(2);
 if(requested.some(slug=>!PRODUCTS.includes(slug))) {
   throw new Error('Unknown or unapproved product slug: '+requested.join(', '));
@@ -75,11 +77,26 @@ for(const slug of selected){
      console.log('GENERATED '+slug+'/raster/'+filename);
    }
  }
+ const versions={};
+ for(const version of VERSIONS[slug]??[]){
+   const drawing=await readFile(new URL('app-icon-'+version+'.svg',folder));
+   versions[version]={source:'../app-icon-'+version+'.svg',source_git_blob_sha:gitBlobId(drawing)};
+   for(const size of ICON_SIZES){
+     const png=await sharp(drawing,{density:384})
+       .resize(size,size,{fit:'contain'})
+       .png({compressionLevel:9}).toBuffer();
+     const file='icon-'+version+'-'+size+'.png';
+     await writeFile(new URL('raster/'+file,folder),png);
+     files[file]={sha256:sha256(png),mime:'image/png',width:size,height:size,bytes:png.length};
+     console.log('GENERATED '+slug+'/raster/'+file);
+   }
+ }
  const manifest={
    schema_version:1,
    product:slug,
    source:'../app-icon.svg',
    source_git_blob_sha:gitBlobId(source),
+   ...(VERSIONS[slug]&&{versions}),
    generator:'npm run icons:build (sharp 0.34.5)',
    files
  };
