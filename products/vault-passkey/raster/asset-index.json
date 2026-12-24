@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "product": "vault-passkey",
+  "source": "../app-icon.svg",
+  "source_git_blob_sha": "175a4629bf1cf64152a0d2ee8575f1508c849f18",
+  "small_source": "../favicon.svg",
+  "small_source_git_blob_sha": "0094a865ef658c8781a36bf10dd51483104a8bf8",
+  "small_sizes": [
+    16,
+    32
+  ],
+  "generator": "npm run icons:build (sharp 0.34.5)",
+  "files": {
+    "icon-16.png": {
+      "sha256": "bd4298c163e765c11e4227758b6c25a6107f136205672bd051ac98410cc265ba",
+      "mime": "image/png",
+      "width": 16,
+      "height": 16,
+      "bytes": 491
+    },
+    "icon-32.png": {
+      "sha256": "3c5dfd466f5105446480c40f7c8d34c945cd621c9f716608c0ddef96052a4072",
+      "mime": "image/png",
+      "width": 32,
+      "height": 32,
+      "bytes": 882
+    },
+    "icon-48.png": {
+      "sha256": "3be5f77e28dcd05301fe92b9745a304e6afd205aa03c11e2212b74da7f3ad41c",
+      "mime": "image/png",
+      "width": 48,
+      "height": 48,
+      "bytes": 1443
+    },
+    "icon-64.png": {
+      "sha256": "9e41e0140d18d3749a9c8b05c0169df6fe5ef8dd215fb8c6d3fc4863775c1608",
+      "mime": "image/png",
+      "width": 64,
+      "height": 64,
+      "bytes": 1811
+    },
+    "icon-128.png": {
+      "sha256": "f73dcc80f6ab936786e3079b6d9a1e729f12aed4de9caacec64d97770595e98a",
+      "mime": "image/png",
+      "width": 128,
+      "height": 128,
+      "bytes": 3271
+    },
+    "icon-192.png": {
+      "sha256": "78565ca6d219d9bf2cf04a6baa92567385823c9b21ecd0e174ff0cc45cba03aa",
+      "mime": "image/png",
+      "width": 192,
+      "height": 192,
+      "bytes": 5272
+    },
+    "icon-256.png": {
+      "sha256": "a59d9524c45e2c971f33c1e788f343b2247b82afb9f7584c5bf90fdd798df4b2",
+      "mime": "image/png",
+      "width": 256,
+      "height": 256,
+      "bytes": 6928
+    },
+    "icon-512.png": {
+      "sha256": "bd7668fe319144afea96febd0acc10ceee74c57027cc8fa3741693bb2311611f",
+      "mime": "image/png",
+      "width": 512,
+      "height": 512,
+      "bytes": 16516
+    },
+    "favicon.ico": {
+      "sha256": "0f55bef87838446ca464c19c0f1898b180e649c9daab28697ed23d9bf38d4ae8",
+      "mime": "image/x-icon",
+      "sizes": [
+        "16x16",
+        "32x32",
+        "48x48",
+        "256x256"
+      ],
+      "bytes": 9814
+    }
+  }
+}
