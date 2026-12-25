@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="GoreeCloud Identity Admin">
+  <defs><clipPath id="a"><path clip-rule="evenodd" d="M0 0H128V128H0zM49.5 57.5a14.5 14.5 0 1 0 29 0a14.5 14.5 0 1 0-29 0z"/></clipPath><clipPath id="b"><path clip-rule="evenodd" d="M0 0H128V128H0zM43.5 104V85.86a20.5 17.86 0 0 1 41 0V104z"/></clipPath></defs>
+  <rect x="4" y="4" width="120" height="120" rx="30" fill="#5EF2C0"/>
+  <g clip-path="url(#a)"><g clip-path="url(#b)">
+    <circle cx="42.5" cy="69.6" r="7.6" fill="#0B7A5C"/>
+    <path d="M30.0 98V91.7A12.5 10.5 0 0 1 55.0 91.7V98A5 5 0 0 1 50.0 103H35.0A5 5 0 0 1 30.0 98z" fill="#0B7A5C"/>
+    <circle cx="85.5" cy="69.6" r="7.6" fill="#0B7A5C"/>
+    <path d="M73.0 98V91.7A12.5 10.5 0 0 1 98.0 91.7V98A5 5 0 0 1 93.0 103H78.0A5 5 0 0 1 73.0 98z" fill="#0B7A5C"/>
+  </g></g>
+  <circle cx="64" cy="57.5" r="10.5" fill="#0C1222"/>
+  <path d="M47.5 98V85.86A16.5 13.86 0 0 1 80.5 85.86V98A5 5 0 0 1 75.5 103H52.5A5 5 0 0 1 47.5 98z" fill="#0C1222"/>
+  <path d="M23 103V62A41 41 0 0 1 105 62V103" fill="none" stroke="#0C1222" stroke-width="9" stroke-linecap="round"/>
+</svg>
