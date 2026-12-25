@@ -10,7 +10,7 @@ const ICON_SIZES=[16,32,48,64,128,192,256,512];
 const ICO_SIZES=[16,32,48,256];
 const PRODUCTS=['gc-ui','search','music','notify','photos','messenger','browser-mobile','notes','drive','context','ai','identity','commander','open-sync','vault','vault-passkey','codi','interactive-ui','backup','dav','goreeshield','spaces','browser','github-access','mail'];
 // Products with a dark and a light version of the approved icon.
-const VERSIONS={'vault-passkey':['dark','light'],'mail':['dark','light'],'context':['dark','light']};
+const VERSIONS={'vault-passkey':['dark','light'],'mail':['dark','light'],'context':['dark','light'],'identity':['dark','light']};
 const requested=process.argv.slice(2);
 if(requested.some(slug=>!PRODUCTS.includes(slug))) {
   throw new Error('Unknown or unapproved product slug: '+requested.join(', '));
