@@ -1,10 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="GoreeCloud Gallery Mosaic Stack icon candidate">
-  <title>GoreeCloud Gallery — Mosaic Stack candidate</title>
-  <rect width="128" height="128" rx="30" fill="#5146C8"/>
-  <rect x="41" y="24" width="61" height="74" rx="13" fill="#BFB8FF"/>
-  <rect x="26" y="35" width="69" height="69" rx="14" fill="#FFFFFF"/>
-  <rect x="35" y="44" width="23" height="34" rx="6" fill="#5146C8"/>
-  <rect x="64" y="44" width="22" height="20" rx="6" fill="#30266F"/>
-  <rect x="35" y="84" width="23" height="11" rx="5" fill="#30266F"/>
-  <rect x="64" y="70" width="22" height="25" rx="6" fill="#5146C8"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="GoreeCloud Gallery">
+  <defs><clipPath id="p"><rect x="19" y="35" width="27" height="58" rx="8"/><rect x="50.5" y="26" width="27" height="76" rx="8"/><rect x="82" y="35" width="27" height="58" rx="8"/></clipPath></defs>
+  <rect width="128" height="128" rx="30" fill="#2A2163"/>
+  <g clip-path="url(#p)">
+    <rect width="128" height="128" fill="#FF9468"/>
+    <circle cx="84" cy="54" r="15" fill="#FFE08A"/>
+    <path d="M0 104L46 48L74 82L88 68L128 108V120H0Z" fill="#FFFFFF"/>
+    <path d="M0 104Q40 78 70 92T128 88V120H0Z" fill="#8F86F2"/>
+  </g>
 </svg>

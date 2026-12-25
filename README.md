@@ -128,7 +128,7 @@ The [official GitHub Access icon](products/github-access/README.md), Access pass
 
 ## GoreeCloud Gallery
 
-The [Mosaic Stack icon](products/gallery/README.md) was visually approved by the founder on December 4, 2026. The exact vector is preserved as the official source; Android adaptive packaging, rendered launcher acceptance and external artwork rights remain separate gates.
+The [official Gallery icon](products/gallery/README.md), Panorama, was chosen by the founder on December 25, 2026, with a dark, a light and a one-color version and rasters. It replaces Mosaic Stack, which is kept as history. The app is not built yet, and external artwork rights remain separate.
 
 ## GoreeCloud Launcher
 

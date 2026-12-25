@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="GoreeCloud Gallery, one color">
+  <defs><clipPath id="p"><rect x="19" y="35" width="27" height="58" rx="8"/><rect x="50.5" y="26" width="27" height="76" rx="8"/><rect x="82" y="35" width="27" height="58" rx="8"/></clipPath></defs>
+  <g clip-path="url(#p)" fill="#202020">
+    <path fill-rule="evenodd" d="M5.30 97.77L45.92 48.60L74.17 80.88L87.91 67.14L118.38 95.44V0H0V97.77ZM75 53a11 11 0 1 0 22 0a11 11 0 1 0-22 0Z"/>
+    <path d="M10.70 102.23L46.08 59.40L73.83 91.12L88.09 76.86L113.62 100.56V128H0V102.23Z"/>
+  </g>
+</svg>
