@@ -11,9 +11,9 @@ const ICO_SIZES=[16,32,48,256];
 const PNG_SIGNATURE=Buffer.from('89504e470d0a1a0a','hex');
 const hash=buffer=>createHash('sha256').update(buffer).digest('hex');
 const gitBlobId=bytes=>createHash('sha1').update('blob '+bytes.length).update(Buffer.from([0])).update(bytes).digest('hex');
-const VERSIONS={'vault-passkey':['dark','light'],'mail':['dark','light'],'context':['dark','light'],'identity':['dark','light'],'identity-admin':['dark','light'],'apk-installer':['dark','light'],'memos':['dark','light']};
+const VERSIONS={'vault-passkey':['dark','light'],'mail':['dark','light'],'context':['dark','light'],'identity':['dark','light'],'identity-admin':['dark','light'],'apk-installer':['dark','light'],'memos':['dark','light'],'gallery':['dark','light']};
 let checked=0;
-for(const product of ['gc-ui','search','music','notify','photos','messenger','browser-mobile','notes','drive','context','ai','identity','identity-admin','commander','open-sync','vault','vault-passkey','codi','interactive-ui','backup','dav','dav-connect','goreeshield','spaces','browser','github-access','mail','apk-installer','memos']){
+for(const product of ['gc-ui','search','music','notify','photos','messenger','browser-mobile','notes','drive','context','ai','identity','identity-admin','commander','open-sync','vault','vault-passkey','codi','interactive-ui','backup','dav','dav-connect','goreeshield','spaces','browser','github-access','mail','apk-installer','memos','gallery']){
  const folder=new URL('../products/'+product+'/',import.meta.url);
  const raster=new URL('raster/',folder);
  const manifest=JSON.parse(await readFile(new URL('asset-index.json',raster),'utf8'));

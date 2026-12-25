@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="GoreeCloud Gallery">
+  <defs><clipPath id="p"><rect x="19" y="35" width="27" height="58" rx="8"/><rect x="50.5" y="26" width="27" height="76" rx="8"/><rect x="82" y="35" width="27" height="58" rx="8"/></clipPath></defs>
+  <rect width="128" height="128" rx="30" fill="#EDEAFF"/>
+  <g clip-path="url(#p)">
+    <rect width="128" height="128" fill="#FF9468"/>
+    <circle cx="84" cy="54" r="15" fill="#FFE08A"/>
+    <path d="M0 104L46 48L74 82L88 68L128 108V120H0Z" fill="#FFFFFF"/>
+    <path d="M0 104Q40 78 70 92T128 88V120H0Z" fill="#5146C8"/>
+  </g>
+</svg>
