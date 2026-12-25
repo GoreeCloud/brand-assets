@@ -25,6 +25,7 @@ As GoreeCloud's founder, I require real, traceable, officially branded app icons
 | GoreeCloud Drive | [Drive app icon](../products/drive/app-icon.svg) | [Drive rasters](../products/drive/raster/asset-index.json) |
 | GoreeCloud AI | [GoreeCloud AI app icon](../products/ai/app-icon.svg) | [GoreeCloud AI rasters](../products/ai/raster/asset-index.json) |
 | GoreeCloud Identity | [Identity app icon](../products/identity/app-icon.svg) | [Identity rasters](../products/identity/raster/asset-index.json) |
+| GoreeCloud Identity Admin | [Identity Admin app icon](../products/identity-admin/app-icon.svg) | [Identity Admin rasters](../products/identity-admin/raster/asset-index.json) |
 | GoreeCloud Commander | [Commander app icon](../products/commander/app-icon.svg) | [Commander rasters](../products/commander/raster/asset-index.json) |
 | GoreeCloud Open Sync | [Open Sync app icon](../products/open-sync/app-icon.svg) | [Open Sync rasters](../products/open-sync/raster/asset-index.json) |
 | GoreeCloud Vault | [Vault app icon](../products/vault/app-icon.svg) | [Vault rasters](../products/vault/raster/asset-index.json) |
