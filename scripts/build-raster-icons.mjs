@@ -8,7 +8,7 @@ import {createHash} from 'node:crypto';
 
 const ICON_SIZES=[16,32,48,64,128,192,256,512];
 const ICO_SIZES=[16,32,48,256];
-const PRODUCTS=['gc-ui','search','music','notify','photos','messenger','browser-mobile','notes','drive','context','ai','identity','commander','open-sync','vault','vault-passkey','codi','interactive-ui','backup','dav','dav-connect','goreeshield','spaces','browser','github-access','mail','apk-installer'];
+const PRODUCTS=['gc-ui','search','music','notify','photos','messenger','browser-mobile','notes','drive','context','ai','identity','commander','open-sync','vault','vault-passkey','codi','interactive-ui','backup','dav','dav-connect','goreeshield','spaces','browser','github-access','mail','apk-installer','memos'];
 // Products with a dark and a light version of the approved icon.
 const VERSIONS={'vault-passkey':['dark','light'],'mail':['dark','light'],'context':['dark','light'],'identity':['dark','light'],'apk-installer':['dark','light']};
 const requested=process.argv.slice(2);

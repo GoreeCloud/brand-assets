@@ -54,6 +54,8 @@ const expected={
   'products/vault-passkey/app-icon.svg':'175a4629bf1cf64152a0d2ee8575f1508c849f18',
   'products/vault-passkey/favicon.svg':'175a4629bf1cf64152a0d2ee8575f1508c849f18',
   'products/vault-passkey/monochrome.svg':'92c759943cfddb2dab0931288ae6cec259a9b369',
+  'products/memos/app-icon.svg':'a7bc75433581eecfe84c138316c987fa969f3316',
+  'products/memos/favicon.svg':'a7bc75433581eecfe84c138316c987fa969f3316',
   'products/codi/app-icon.svg':'411b6fd85f504286b3bbf3dd1af0cb847a11a9a3',
   'products/codi/favicon.svg':'411b6fd85f504286b3bbf3dd1af0cb847a11a9a3',
   'products/codi/monochrome.svg':'9142b2186e6883736a5e6adc47c08374c2509162',
