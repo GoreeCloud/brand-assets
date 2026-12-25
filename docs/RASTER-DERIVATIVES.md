@@ -38,6 +38,7 @@ As GoreeCloud's founder, I require real, traceable, officially branded app icons
 | Browser | [Browser app icon](../products/browser/app-icon.svg) | [Browser rasters](../products/browser/raster/asset-index.json) |
 | GitHub Access | [GitHub Access app icon](../products/github-access/app-icon.svg) | [GitHub Access rasters](../products/github-access/raster/asset-index.json) |
 | GoreeCloud Mail | [Mail app icon](../products/mail/app-icon.svg) | [Mail rasters](../products/mail/raster/asset-index.json) |
+| GoreeCloud APK Installer | [APK Installer app icon](../products/apk-installer/app-icon.svg) | [APK Installer rasters](../products/apk-installer/raster/asset-index.json) |
 | GoreeCloud Context | [Context app icon](../products/context/app-icon.svg) | [Context rasters](../products/context/raster/asset-index.json) |
 
 Each delivery directory contains eight square PNGs, with widths and heights of **16, 32, 48, 64, 128, 192, 256, and 512 pixels**, plus `favicon.ico` embedding **16, 32, 48, and 256-pixel PNG entries**, and a machine-readable `asset-index.json` containing the canonical source Git blob ID, SHA-256 checksums, byte sizes, format and dimensions.

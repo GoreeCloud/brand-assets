@@ -80,6 +80,10 @@ The [official Vault Passkey icon](products/vault-passkey/README.md), The fingert
 
 The [official Spaces icon](products/spaces/README.md), Copy an app, was approved by the founder on December 23, 2026. Its shapes and colors are preserved exactly, with a one-color version, Android layers and rasters. Launcher checks on a phone and external artwork rights remain separate.
 
+## GoreeCloud APK Installer
+
+The [official APK Installer icon](products/apk-installer/README.md), See through the parcel, was approved by the founder on December 24, 2026. Its shapes and its green colors are preserved exactly, with a dark, a light and a one-color version, Android layers and rasters. Launcher checks on a phone and external artwork rights remain separate.
+
 ## InteractiveUI
 
 The [official InteractiveUI icon](products/interactive-ui/README.md), Building blocks, was approved by the founder on December 23, 2026. Its shapes and colors are preserved exactly, with a one-color version, Android layers and rasters. The example Android app is the first to use it, and external artwork rights remain separate.
