@@ -32,6 +32,7 @@ As GoreeCloud's founder, I require real, traceable, officially branded app icons
 | GoreeCloud Codi | [Codi app icon](../products/codi/app-icon.svg) | [Codi rasters](../products/codi/raster/asset-index.json) |
 | GoreeCloud Backup | [Backup app icon](../products/backup/app-icon.svg) | [Backup rasters](../products/backup/raster/asset-index.json) |
 | GoreeCloud DAV | [DAV app icon](../products/dav/app-icon.svg) | [DAV rasters](../products/dav/raster/asset-index.json) |
+| GoreeCloud DAV Connect | [DAV Connect app icon](../products/dav-connect/app-icon.svg) | [DAV Connect rasters](../products/dav-connect/raster/asset-index.json) |
 | InteractiveUI | [InteractiveUI app icon](../products/interactive-ui/app-icon.svg) | [InteractiveUI rasters](../products/interactive-ui/raster/asset-index.json) |
 | GoreeCloud Spaces | [Spaces app icon](../products/spaces/app-icon.svg) | [Spaces rasters](../products/spaces/raster/asset-index.json) |
 | GoreeShield | [GoreeShield app icon](../products/goreeshield/app-icon.svg) | [GoreeShield rasters](../products/goreeshield/raster/asset-index.json) |

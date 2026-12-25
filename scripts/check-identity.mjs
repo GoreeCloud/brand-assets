@@ -37,6 +37,8 @@ const expected={
   'products/dav/app-icon.svg':'83b53227dbaf5f5fbe476f98c63d67dd5abe6b36',
   'products/dav/favicon.svg':'83b53227dbaf5f5fbe476f98c63d67dd5abe6b36',
   'products/dav/monochrome.svg':'097ad396aa1463cba5ea72ee53a4a0f07dfd77c7',
+  'products/dav-connect/app-icon.svg':'336395a9fbbca82414c46c6f9c78cddb43086cd7',
+  'products/dav-connect/favicon.svg':'336395a9fbbca82414c46c6f9c78cddb43086cd7',
   'products/backup/app-icon.svg':'c1dcde39dbf2a80609fd74c339be05fd98724aa9',
   'products/backup/favicon.svg':'c1dcde39dbf2a80609fd74c339be05fd98724aa9',
   'products/backup/monochrome.svg':'d15846914827793329b74c789d0854b226c7fcca',
