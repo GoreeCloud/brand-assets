@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "scope": "All tracked raster/vector visual assets under brand/ and products/ at this revision; source integrity only, not a license grant",
-  "review_note": "The root Apache-2.0 license grants rights to original GoreeCloud code/docs, not automatically to these 454 visual assets. Graphic rights must be decided and recorded individually before external reuse; trademarks remain separate. Update this list if any visual file is added, renamed, removed or edited.",
+  "review_note": "The root Apache-2.0 license grants rights to original GoreeCloud code/docs, not automatically to these 484 visual assets. Graphic rights must be decided and recorded individually before external reuse; trademarks remain separate. Update this list if any visual file is added, renamed, removed or edited.",
   "assets": [
     {
       "path": "brand/goreecloud/app-icon.svg",
@@ -3189,6 +3189,216 @@
     {
       "path": "products/mail/raster/icon-light-64.png",
       "git_blob_sha1": "38c3be9ea61ef240cf5902d6b05d276c0f50017e",
+      "source_group": "founder_approved_product_identity_derivative",
+      "external_artwork_license": null,
+      "review_state": "copyright_and_trademark_review_required"
+    },
+    {
+      "path": "products/apk-installer/app-icon-dark.svg",
+      "git_blob_sha1": "15347d9dfa1f58c9d855d7a9d9827dd0ba11ecc2",
+      "source_group": "founder_approved_product_identity_derivative",
+      "external_artwork_license": null,
+      "review_state": "copyright_and_trademark_review_required"
+    },
+    {
+      "path": "products/apk-installer/app-icon-light.svg",
+      "git_blob_sha1": "ccf8280f6af7c7b1f00611c52630ade0f4723aa4",
+      "source_group": "founder_approved_product_identity_derivative",
+      "external_artwork_license": null,
+      "review_state": "copyright_and_trademark_review_required"
+    },
+    {
+      "path": "products/apk-installer/app-icon.svg",
+      "git_blob_sha1": "72654ea300d2788df98623b9e3ecd7e2971a1027",
+      "source_group": "founder_approved_product_identity_derivative",
+      "external_artwork_license": null,
+      "review_state": "copyright_and_trademark_review_required"
+    },
+    {
+      "path": "products/apk-installer/favicon.svg",
+      "git_blob_sha1": "72654ea300d2788df98623b9e3ecd7e2971a1027",
+      "source_group": "founder_approved_product_identity_derivative",
+      "external_artwork_license": null,
+      "review_state": "copyright_and_trademark_review_required"
+    },
+    {
+      "path": "products/apk-installer/monochrome.svg",
+      "git_blob_sha1": "51fb8c6dd93b8fb4a6776d6b77c47ae0b4a122bc",
+      "source_group": "founder_approved_product_identity_derivative",
+      "external_artwork_license": null,
+      "review_state": "copyright_and_trademark_review_required"
+    },
+    {
+      "path": "products/apk-installer/raster/favicon.ico",
+      "git_blob_sha1": "8f4d588c744b325794cfe158bfca0d4e331aab37",
+      "source_group": "founder_approved_product_identity_derivative",
+      "external_artwork_license": null,
+      "review_state": "copyright_and_trademark_review_required"
+    },
+    {
+      "path": "products/apk-installer/raster/icon-128.png",
+      "git_blob_sha1": "a0bce2c340bfa9ba0429481bd36301a4c62e469d",
+      "source_group": "founder_approved_product_identity_derivative",
+      "external_artwork_license": null,
+      "review_state": "copyright_and_trademark_review_required"
+    },
+    {
+      "path": "products/apk-installer/raster/icon-16.png",
+      "git_blob_sha1": "b958c491c1abf3e1e29b94adb880dd2844cd13f5",
+      "source_group": "founder_approved_product_identity_derivative",
+      "external_artwork_license": null,
+      "review_state": "copyright_and_trademark_review_required"
+    },
+    {
+      "path": "products/apk-installer/raster/icon-192.png",
+      "git_blob_sha1": "5a2a0394a133b862f7ff60e6705b174f1f9f5c62",
+      "source_group": "founder_approved_product_identity_derivative",
+      "external_artwork_license": null,
+      "review_state": "copyright_and_trademark_review_required"
+    },
+    {
+      "path": "products/apk-installer/raster/icon-256.png",
+      "git_blob_sha1": "884dd1201578ebe6fc0e68ea47862a54ec85c623",
+      "source_group": "founder_approved_product_identity_derivative",
+      "external_artwork_license": null,
+      "review_state": "copyright_and_trademark_review_required"
+    },
+    {
+      "path": "products/apk-installer/raster/icon-32.png",
+      "git_blob_sha1": "d228b76c6c586f1ab7eb7e0a3d34b94cfc3deb9b",
+      "source_group": "founder_approved_product_identity_derivative",
+      "external_artwork_license": null,
+      "review_state": "copyright_and_trademark_review_required"
+    },
+    {
+      "path": "products/apk-installer/raster/icon-48.png",
+      "git_blob_sha1": "859257b3daf126b15bb09b87e76600a5654a422b",
+      "source_group": "founder_approved_product_identity_derivative",
+      "external_artwork_license": null,
+      "review_state": "copyright_and_trademark_review_required"
+    },
+    {
+      "path": "products/apk-installer/raster/icon-512.png",
+      "git_blob_sha1": "3b283bc917de6dd54496547ce13a11611d4f49da",
+      "source_group": "founder_approved_product_identity_derivative",
+      "external_artwork_license": null,
+      "review_state": "copyright_and_trademark_review_required"
+    },
+    {
+      "path": "products/apk-installer/raster/icon-64.png",
+      "git_blob_sha1": "56ef5e2718ee0ec3de0886538212153910217bfa",
+      "source_group": "founder_approved_product_identity_derivative",
+      "external_artwork_license": null,
+      "review_state": "copyright_and_trademark_review_required"
+    },
+    {
+      "path": "products/apk-installer/raster/icon-dark-128.png",
+      "git_blob_sha1": "1f464a487959dcfbbcade6975ac915b40bc2e9a9",
+      "source_group": "founder_approved_product_identity_derivative",
+      "external_artwork_license": null,
+      "review_state": "copyright_and_trademark_review_required"
+    },
+    {
+      "path": "products/apk-installer/raster/icon-dark-16.png",
+      "git_blob_sha1": "f007e1f103d088daf48f6d465ad9d33e2c0169a3",
+      "source_group": "founder_approved_product_identity_derivative",
+      "external_artwork_license": null,
+      "review_state": "copyright_and_trademark_review_required"
+    },
+    {
+      "path": "products/apk-installer/raster/icon-dark-192.png",
+      "git_blob_sha1": "a0c30bc8288060f66055f6429d8a09509f048841",
+      "source_group": "founder_approved_product_identity_derivative",
+      "external_artwork_license": null,
+      "review_state": "copyright_and_trademark_review_required"
+    },
+    {
+      "path": "products/apk-installer/raster/icon-dark-256.png",
+      "git_blob_sha1": "61dc9b88539c6c29894d2fedb4c0755212cac307",
+      "source_group": "founder_approved_product_identity_derivative",
+      "external_artwork_license": null,
+      "review_state": "copyright_and_trademark_review_required"
+    },
+    {
+      "path": "products/apk-installer/raster/icon-dark-32.png",
+      "git_blob_sha1": "5e317412fa5a6f023c041c7aa8d251449bb93387",
+      "source_group": "founder_approved_product_identity_derivative",
+      "external_artwork_license": null,
+      "review_state": "copyright_and_trademark_review_required"
+    },
+    {
+      "path": "products/apk-installer/raster/icon-dark-48.png",
+      "git_blob_sha1": "76ffec946ea0e9ddd18cecb4a347351ec3f690c4",
+      "source_group": "founder_approved_product_identity_derivative",
+      "external_artwork_license": null,
+      "review_state": "copyright_and_trademark_review_required"
+    },
+    {
+      "path": "products/apk-installer/raster/icon-dark-512.png",
+      "git_blob_sha1": "2b6310399ca9bb72df9802244149e883a213402d",
+      "source_group": "founder_approved_product_identity_derivative",
+      "external_artwork_license": null,
+      "review_state": "copyright_and_trademark_review_required"
+    },
+    {
+      "path": "products/apk-installer/raster/icon-dark-64.png",
+      "git_blob_sha1": "70f6c5107f4fa262218734daa7e764ee8809b152",
+      "source_group": "founder_approved_product_identity_derivative",
+      "external_artwork_license": null,
+      "review_state": "copyright_and_trademark_review_required"
+    },
+    {
+      "path": "products/apk-installer/raster/icon-light-128.png",
+      "git_blob_sha1": "49e2f478a38800eb77a85ccb23dc5cc33caab355",
+      "source_group": "founder_approved_product_identity_derivative",
+      "external_artwork_license": null,
+      "review_state": "copyright_and_trademark_review_required"
+    },
+    {
+      "path": "products/apk-installer/raster/icon-light-16.png",
+      "git_blob_sha1": "0669cdb7e9139c31b35d5d59d48f063bd2b83fa4",
+      "source_group": "founder_approved_product_identity_derivative",
+      "external_artwork_license": null,
+      "review_state": "copyright_and_trademark_review_required"
+    },
+    {
+      "path": "products/apk-installer/raster/icon-light-192.png",
+      "git_blob_sha1": "b6abdaa7b0e2cba45798d8f96939d56fc56fc491",
+      "source_group": "founder_approved_product_identity_derivative",
+      "external_artwork_license": null,
+      "review_state": "copyright_and_trademark_review_required"
+    },
+    {
+      "path": "products/apk-installer/raster/icon-light-256.png",
+      "git_blob_sha1": "9b6a2c4fd334aa8f328faa1c1f69b94dd360e876",
+      "source_group": "founder_approved_product_identity_derivative",
+      "external_artwork_license": null,
+      "review_state": "copyright_and_trademark_review_required"
+    },
+    {
+      "path": "products/apk-installer/raster/icon-light-32.png",
+      "git_blob_sha1": "69f7901f5e5e480b45a93c7194f81c44a2d20e01",
+      "source_group": "founder_approved_product_identity_derivative",
+      "external_artwork_license": null,
+      "review_state": "copyright_and_trademark_review_required"
+    },
+    {
+      "path": "products/apk-installer/raster/icon-light-48.png",
+      "git_blob_sha1": "5b1df49087282aa2a3841f3ca37f707dbd3f835b",
+      "source_group": "founder_approved_product_identity_derivative",
+      "external_artwork_license": null,
+      "review_state": "copyright_and_trademark_review_required"
+    },
+    {
+      "path": "products/apk-installer/raster/icon-light-512.png",
+      "git_blob_sha1": "1f0bec25a3026637e1e8aafbca89b0243c38bb88",
+      "source_group": "founder_approved_product_identity_derivative",
+      "external_artwork_license": null,
+      "review_state": "copyright_and_trademark_review_required"
+    },
+    {
+      "path": "products/apk-installer/raster/icon-light-64.png",
+      "git_blob_sha1": "064d0e820a378c4958e508f689d5b5020c712268",
       "source_group": "founder_approved_product_identity_derivative",
       "external_artwork_license": null,
       "review_state": "copyright_and_trademark_review_required"
