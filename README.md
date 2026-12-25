@@ -48,6 +48,10 @@ The [official Identity icon](products/identity/README.md), Being Recognized, was
 
 The [official Identity Admin icon](products/identity-admin/README.md), Everyone Behind Your Door, was chosen by the founder on December 25, 2026, with a dark, a light and a one-color version and rasters. The app is not built yet, and external artwork rights remain separate.
 
+## GoreeCloud Support
+
+Three icons of one family were approved by the founder on December 25, 2026: [Support](products/support/README.md), a headset around a ticket, [Support Desk](products/support-desk/README.md), a helper at a ticket desk, and [Report a bug](products/support-report/README.md), a ticket with a bug, for the shortcut inside every app. Each has a dark, a light and a one-color version and rasters. No app uses them yet, and external artwork rights remain separate.
+
 ## GoreeCloud Context
 
 The [official Context icon](products/context/README.md), The Missing Piece, was approved by the founder on December 23, 2026. The approved SVG is preserved exactly, with a dark, a light and a one-color version and rasters. Context has no app or site that uses it yet, and external artwork rights remain separate.

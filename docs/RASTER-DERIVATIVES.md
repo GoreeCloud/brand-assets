@@ -43,6 +43,9 @@ As GoreeCloud's founder, I require real, traceable, officially branded app icons
 | GoreeCloud Mail | [Mail app icon](../products/mail/app-icon.svg) | [Mail rasters](../products/mail/raster/asset-index.json) |
 | GoreeCloud Memos | [Memos app icon](../products/memos/app-icon.svg) | [Memos rasters](../products/memos/raster/asset-index.json) |
 | GoreeCloud APK Installer | [APK Installer app icon](../products/apk-installer/app-icon.svg) | [APK Installer rasters](../products/apk-installer/raster/asset-index.json) |
+| GoreeCloud Support | [Support app icon](../products/support/app-icon.svg) | [Support app rasters](../products/support/raster/asset-index.json) |
+| GoreeCloud Support Desk | [Support Desk app icon](../products/support-desk/app-icon.svg) | [Support Desk app rasters](../products/support-desk/raster/asset-index.json) |
+| Report a bug | [Report a bug icon](../products/support-report/app-icon.svg) | [Report a bug rasters](../products/support-report/raster/asset-index.json) |
 | GoreeCloud Context | [Context app icon](../products/context/app-icon.svg) | [Context rasters](../products/context/raster/asset-index.json) |
 
 Each delivery directory contains eight square PNGs, with widths and heights of **16, 32, 48, 64, 128, 192, 256, and 512 pixels**, plus `favicon.ico` embedding **16, 32, 48, and 256-pixel PNG entries**, and a machine-readable `asset-index.json` containing the canonical source Git blob ID, SHA-256 checksums, byte sizes, format and dimensions.

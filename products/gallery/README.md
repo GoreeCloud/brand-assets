@@ -31,4 +31,4 @@ The one-color version is `#202020` and may take any color.
 - There is no wordmark and no Android layer. No app uses this icon yet.
 - Trademark clearance was not checked. This file grants no artwork or trademark license.
 
-Internal document revision: rev.2. Last edited: 2026-12-25T16:02:59Z
+Internal document revision: rev.2. Last edited: 2026-12-25T16:20:34Z
