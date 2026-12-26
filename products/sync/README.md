@@ -11,7 +11,7 @@ A smiling phone and a smiling laptop, with a file hopping from one to the other.
 | [app-icon-light.svg](app-icon-light.svg) | For light pages and print | `945d59c810f1fbfad09a79ae16bbe3b7c92657069797db8cdc31ce2d15d47a2f` |
 | [favicon.svg](favicon.svg) | A simplified drawing for browser tabs | `2cfbf42649253001f4ae6a10395ad57b4d7ef14805f12f57da1a2b9a8a06b6e1` |
 | [monochrome.svg](monochrome.svg) | One color with no tile. The screens and the lines on the file are real holes | `c84528a0305833597d6c564c448335e0a03cbe0c6b7be7670a6dd38f89a7cdce` |
-| [raster/](raster/asset-index.json) | PNG from 16 to 512 pixels of the standard, the dark and the light version, and `favicon.ico` of the standard one | In the index |
+| [raster/](raster/asset-index.json) | PNG from 16 to 512 pixels of the standard, the dark and the light version, and the browser tab drawing in 16, 32, 48 and 256 pixels and as `favicon.ico` | In the index |
 
 | Color | Standard | Dark | Light |
 | --- | --- | --- | --- |
@@ -29,4 +29,4 @@ The one-color version is `#1B1B1F` and may take any color.
 - There is no wordmark and no Android layer. The app is not built yet, and the icon was not tried on a real phone.
 - Trademark clearance was not checked. This file grants no artwork or trademark license.
 
-Internal document revision: rev.1. Last edited: 2026-12-26T17:17:54Z
+Internal document revision: rev.1. Last edited: 2026-12-26T18:07:39Z

@@ -208,7 +208,7 @@ const expected={
   'products/vpn/app-icon-dark.svg':'96c54014c54adb35c7b89b117a5188a5a600e081',
   'products/vpn/app-icon-light.svg':'17d7c239af698bf58e65ab5e21281dc4fd7d9c30',
   'products/vpn/app-icon.svg':'a76f2989b436326abed0a2f953d47e68692590cc',
-  'products/vpn/favicon.svg':'a76f2989b436326abed0a2f953d47e68692590cc',
+  'products/vpn/favicon.svg':'7eb987f28a2f773fa5251d614f1a54e6d1f504ac',
   'products/vpn/monochrome.svg':'25246e391a3265d79fe179671dd9552d9d0e31e1',
   'products/contacts/app-icon.svg':'2281264bda184023bb4586bc6ea590a4833aa9b4',
   'products/contacts/favicon.svg':'2281264bda184023bb4586bc6ea590a4833aa9b4',

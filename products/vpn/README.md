@@ -9,9 +9,9 @@ A computer, a phone and a server, joined over a globe through a shield that hold
 | [app-icon.svg](app-icon.svg) | The standard icon | `35b15730d8440144f89e0dc9bab4e91abdf570be2248dd10f95b51efe943396c` |
 | [app-icon-dark.svg](app-icon-dark.svg) | For dark home screens and pages | `6acbd432b2ba49ab7ef59eb10bf07aa54bb7c908e67e0e5ee060d7e1739ab820` |
 | [app-icon-light.svg](app-icon-light.svg) | For light pages and print | `1708ba9b7aefca2a481313f6cf270895d36465c04f23852c80ca950b515f3602` |
-| [favicon.svg](favicon.svg) | The same file as the standard icon, for browsers | `35b15730d8440144f89e0dc9bab4e91abdf570be2248dd10f95b51efe943396c` |
+| [favicon.svg](favicon.svg) | For browser tabs: only the shield and the key | `e9472a53c4a55f729377ff854ba012f04ff2c69738728d63e7ce08f98c42d07f` |
 | [monochrome.svg](monochrome.svg) | One color with no tile. The screens, the lights and the key are real holes | `93019f7d52e454e9b620ecaaa97b0aa581736595a61384d56b9824ae09a42977` |
-| [raster/](raster/asset-index.json) | PNG from 16 to 512 pixels of the standard, the dark and the light version, and `favicon.ico` of the standard one | In the index |
+| [raster/](raster/asset-index.json) | PNG from 16 to 512 pixels of the standard, the dark and the light version, and `favicon-*.png` and `favicon.ico` of the favicon | In the index |
 
 | Color | Standard | Dark | Light |
 | --- | --- | --- | --- |
@@ -29,7 +29,7 @@ A computer, a phone and a server, joined over a globe through a shield that hold
 The one-color version is `#12295C` and may take any color.
 
 - The founder saw it large and at 64, 40, 24 and 16 pixels, on light and dark.
-- At 16 pixels the key cannot be read, only the shield. A simpler favicon with the shield and the key will be drawn for the founder's approval. Until then the favicon is the standard icon.
+- At 16 pixels the key in the full icon cannot be read. So browser tabs get a simpler drawing with only the shield and the key, in the same colors. The founder was asked “Do you approve the shield-and-key icon for browser tabs?” and answered “Yes” on December 26, 2026.
 - Two things were added after the approval, without changing the picture: the label for screen readers, and names inside the files that do not clash when two icons are on one page. The pictures before and after were compared pixel by pixel.
 - It was compared with the app icons of all 52 product folders in this repository on December 26, 2026, and side by side with the closest ones: Work, GitHub Access, Files, Browser, Mail, Vault Passkey and GoreeShield.
 - The designs that were not chosen are not in this repository.
@@ -37,4 +37,4 @@ The one-color version is `#12295C` and may take any color.
 - There is no wordmark and no Android layer. No app uses this icon yet, and it was not tried on a real phone.
 - Trademark clearance was not checked. This file grants no artwork or trademark license.
 
-Internal document revision: rev.1. Last edited: 2026-12-26T16:58:08Z
+Internal document revision: rev.2. Last edited: 2026-12-26T17:34:51Z
