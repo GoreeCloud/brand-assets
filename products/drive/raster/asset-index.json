@@ -122,19 +122,40 @@
       ],
       "bytes": 52351
     },
-    "android-foreground-512.png": {
-      "sha256": "0cfa3c440c1173f3ab0d7be5023b532be7ea8d0785371b6e67e42e3401af91d6",
+    "android-background-512.png": {
+      "sha256": "41a1929352bc78f248880b6c67160906c05923ffaa270ac3c7608272a8e6065d",
       "mime": "image/png",
       "width": 512,
       "height": 512,
-      "bytes": 48823
+      "bytes": 58013
+    },
+    "android-foreground-512.png": {
+      "sha256": "c7f670521294fba6148637a24fef038227bb8e32f4259290d31655e951c42d62",
+      "mime": "image/png",
+      "width": 512,
+      "height": 512,
+      "bytes": 42469
     },
     "android-monochrome-512.png": {
-      "sha256": "bd51eb5ad16c049e1b93b36ac88f8ab9b63651fb9f41eaa913269c76df7db113",
+      "sha256": "207d3d63b317f9f9becdf70e1ce7df05ef55bc5f79957ed7bb6f26741ece9d51",
       "mime": "image/png",
       "width": 512,
       "height": 512,
-      "bytes": 11636
+      "bytes": 10579
+    },
+    "maskable-192.png": {
+      "sha256": "de43fd627130e2a428f4ba401fa2b2b70028914edf94dfb3877008ade65aea1d",
+      "mime": "image/png",
+      "width": 192,
+      "height": 192,
+      "bytes": 29387
+    },
+    "maskable-512.png": {
+      "sha256": "e2b33a9945bcb4c370a383143da32c36f1dbd5f1d5ac0e04441ec13b226a16b5",
+      "mime": "image/png",
+      "width": 512,
+      "height": 512,
+      "bytes": 99785
     },
     "icon-dark-16.png": {
       "sha256": "01e3d8b0e4fa590824006fd86e2684c1b4464dea95d2ec22f04264a8382d47b3",

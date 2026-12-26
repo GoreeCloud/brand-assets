@@ -25,7 +25,7 @@ for(const product of ['gc-ui','search','music','notify','photos','messenger','br
  assert.equal(manifest.product,product);
  const source=await readFile(new URL('app-icon.svg',folder));
  assert.equal(manifest.source_git_blob_sha,gitBlobId(source));
- assert.equal(Object.keys(manifest.files).length,(ANDROID.includes(product)?11:9)+(VERSIONS[product]??[]).length*SIZES.length+(OWN_FAVICON.includes(product)?ICO_SIZES.length:0));
+ assert.equal(Object.keys(manifest.files).length,((ANDROID.includes(product)?11:9)+(product==='drive'?3:0))+(VERSIONS[product]??[]).length*SIZES.length+(OWN_FAVICON.includes(product)?ICO_SIZES.length:0));
  const pngs=new Map();
  for(const size of SIZES){
    const name='icon-'+size+'.png';
@@ -46,6 +46,14 @@ for(const product of ['gc-ui','search','music','notify','photos','messenger','br
  }
  assert.equal(Boolean(manifest.small_sizes),product==='drive');
  for(const [name,blob] of Object.entries(manifest.small_sizes?.sources??{})) assert.equal(blob,gitBlobId(await readFile(new URL(name,raster))));
+ if(product==='drive') for(const [name,size] of [['android-background-512.png',512],['maskable-192.png',192],['maskable-512.png',512]]){
+   const bytes=await readFile(new URL(name,raster)),spec=manifest.files[name];
+   const {data,info}=await sharp(bytes).ensureAlpha().raw().toBuffer({resolveWithObject:true});
+   assert.deepEqual([info.width,info.height,spec.width,spec.height],[size,size,size,size]);
+   assert.deepEqual([spec.mime,spec.bytes,spec.sha256],['image/png',bytes.length,hash(bytes)]);
+   for(let at=3;at<data.length;at+=4) if(data[at]!==255) assert.fail(name+' must cover the whole surface');
+   checked++;
+ }
  if(ANDROID.includes(product)){
    for(const name of ['android-foreground-512.png','android-monochrome-512.png']){
      const bytes=await readFile(new URL(name,raster));

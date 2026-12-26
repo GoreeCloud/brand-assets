@@ -807,15 +807,22 @@
       "review_state": "copyright_and_trademark_review_required"
     },
     {
+      "path": "products/drive/android-background.svg",
+      "git_blob_sha1": "a8aabe12a06b73811c3a009345b35d2729c553af",
+      "source_group": "founder_approved_product_identity_derivative",
+      "external_artwork_license": null,
+      "review_state": "copyright_and_trademark_review_required"
+    },
+    {
       "path": "products/drive/android-foreground.svg",
-      "git_blob_sha1": "229c9c0a0a766af4df374035012fa348b6023c07",
+      "git_blob_sha1": "75f2306778473d519f176f181526317095518de9",
       "source_group": "founder_approved_product_identity_derivative",
       "external_artwork_license": null,
       "review_state": "copyright_and_trademark_review_required"
     },
     {
       "path": "products/drive/android-monochrome.svg",
-      "git_blob_sha1": "f12b505fc3b876f788d76a653b61ab9bdf305bbe",
+      "git_blob_sha1": "154453f6dbec9eea3723417d7109336ae4a3485b",
       "source_group": "founder_approved_product_identity_derivative",
       "external_artwork_license": null,
       "review_state": "copyright_and_trademark_review_required"
@@ -870,6 +877,13 @@
       "review_state": "copyright_and_trademark_review_required"
     },
     {
+      "path": "products/drive/maskable.svg",
+      "git_blob_sha1": "97a7f3835fd2cefb37bb28140dcf1c6442a565ce",
+      "source_group": "founder_approved_product_identity_derivative",
+      "external_artwork_license": null,
+      "review_state": "copyright_and_trademark_review_required"
+    },
+    {
       "path": "products/drive/monochrome.svg",
       "git_blob_sha1": "1df8516f5d8eb4576060f4d8d6604b52e581f1c0",
       "source_group": "founder_approved_product_identity_derivative",
@@ -877,15 +891,22 @@
       "review_state": "copyright_and_trademark_review_required"
     },
     {
+      "path": "products/drive/raster/android-background-512.png",
+      "git_blob_sha1": "04c983f7ed284afdcac4df92d344c43c4764259e",
+      "source_group": "founder_approved_product_identity_derivative",
+      "external_artwork_license": null,
+      "review_state": "copyright_and_trademark_review_required"
+    },
+    {
       "path": "products/drive/raster/android-foreground-512.png",
-      "git_blob_sha1": "a2faf8e5d168848700b928314bbc0d1ae9d0d351",
+      "git_blob_sha1": "3ce63e70a4b2109dcf4359a64ee80af2a70f196e",
       "source_group": "founder_approved_product_identity_derivative",
       "external_artwork_license": null,
       "review_state": "copyright_and_trademark_review_required"
     },
     {
       "path": "products/drive/raster/android-monochrome-512.png",
-      "git_blob_sha1": "08181bdd1e0d4e7bf48e615d021ba4a11ee75424",
+      "git_blob_sha1": "edd192e509ff84d4973f70ff2fa40e15068a8401",
       "source_group": "founder_approved_product_identity_derivative",
       "external_artwork_license": null,
       "review_state": "copyright_and_trademark_review_required"
@@ -1089,6 +1110,20 @@
     {
       "path": "products/drive/raster/icon-light-64.png",
       "git_blob_sha1": "cc0374fc3fc9e5a4d8cd643d26dd18c21d0dcc45",
+      "source_group": "founder_approved_product_identity_derivative",
+      "external_artwork_license": null,
+      "review_state": "copyright_and_trademark_review_required"
+    },
+    {
+      "path": "products/drive/raster/maskable-192.png",
+      "git_blob_sha1": "7057ff69b2063905a9215eb210fab295bba62c4d",
+      "source_group": "founder_approved_product_identity_derivative",
+      "external_artwork_license": null,
+      "review_state": "copyright_and_trademark_review_required"
+    },
+    {
+      "path": "products/drive/raster/maskable-512.png",
+      "git_blob_sha1": "c5a6e0e24104b340b999c93ac995bb7f67c0cf83",
       "source_group": "founder_approved_product_identity_derivative",
       "external_artwork_license": null,
       "review_state": "copyright_and_trademark_review_required"

@@ -103,13 +103,13 @@ for(const slug of selected){
      console.log('GENERATED '+slug+'/raster/'+filename);
    }
  }
- // Drive's Android layers already have their margin.
- if(slug==='drive') for(const layer of ['foreground','monochrome']){
-   const png=await sharp(await readFile(new URL('android-'+layer+'.svg',folder)),{density:384})
-     .resize(512,512,{fit:'contain'}).png({compressionLevel:9}).toBuffer();
-   const file='android-'+layer+'-512.png';
+ // Drive's layers for places that cut the shape themselves already have their margin.
+ if(slug==='drive') for(const [layer,size] of [['android-background',512],['android-foreground',512],['android-monochrome',512],['maskable',192],['maskable',512]]){
+   const png=await sharp(await readFile(new URL(layer+'.svg',folder)),{density:384})
+     .resize(size,size,{fit:'contain'}).png({compressionLevel:9}).toBuffer();
+   const file=layer+'-'+size+'.png';
    await writeFile(new URL('raster/'+file,folder),png);
-   files[file]={sha256:sha256(png),mime:'image/png',width:512,height:512,bytes:png.length};
+   files[file]={sha256:sha256(png),mime:'image/png',width:size,height:size,bytes:png.length};
    console.log('GENERATED '+slug+'/raster/'+file);
  }
  const versions={};
