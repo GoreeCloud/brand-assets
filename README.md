@@ -28,6 +28,8 @@ human visual/favicon acceptance remain distinct gates.
 
 The [official Files icon](products/files/README.md), Folio Fold, was approved by the founder on December 5, 2026. It has been blue and gold since December 26, 2026, with a dark, a light and a one-color version and rasters. The ember version is kept as history. The app is not built yet, and external artwork rights remain separate.
 
+The [official Terminal icon](products/terminal/README.md), Ready for input, was approved by the founder on December 26, 2026, in graphite, with a dark, a light and a one-color version and rasters. The app is not built yet, and external artwork rights remain separate.
+
 ## GoreeMark
 
 The [official GoreeMark icon](products/goreemark/README.md), Living Page, was approved by the founder on December 23, 2026. The approved shapes and colors are preserved exactly, with a one-color version. Nothing uses it yet, and external artwork rights remain separate.
