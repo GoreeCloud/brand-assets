@@ -11,6 +11,8 @@ const ICO_SIZES=[16,32,48,256];
 const PRODUCTS=['gc-ui','search','music','notify','photos','messenger','browser-mobile','notes','drive','context','ai','identity','identity-admin','commander','open-sync','vault','vault-passkey','codi','interactive-ui','backup','dav','dav-connect','goreeshield','spaces','browser','github-access','mail','apk-installer','memos','support','support-desk','support-report','gallery','home','files','terminal','gateway','clock','lite-browser','work','vpn','app-store'];
 // Products with a dark and a light version of the approved icon.
 const VERSIONS={'vault-passkey':['dark','light'],'mail':['dark','light'],'dav-connect':['dark','light'],'context':['dark','light'],'identity':['dark','light'],'identity-admin':['dark','light'],'apk-installer':['dark','light'],'memos':['dark','light'],'support':['dark','light'],'support-desk':['dark','light'],'support-report':['dark','light'],'gallery':['dark','light'],'home':['dark','light'],'files':['dark','light'],'terminal':['dark','light'],'clock':['dark','light'],'gateway':['dark','light'],'lite-browser':['dark','light'],'work':['dark','light'],'vpn':['dark','light'],'app-store':['dark','light']};
+// Products whose approved favicon is a simpler drawing than the app icon.
+const OWN_FAVICON=['vpn'];
 const requested=process.argv.slice(2);
 if(requested.some(slug=>!PRODUCTS.includes(slug))) {
   throw new Error('Unknown or unapproved product slug: '+requested.join(', '));
@@ -55,7 +57,23 @@ for(const slug of selected){
    files[file]={sha256:sha256(png),mime:'image/png',width:size,height:size,bytes:png.length};
    console.log('GENERATED '+slug+'/raster/'+file);
  }
- const ico=makeIco(new Map(ICO_SIZES.map(size=>[size,rasters.get(size)])));
+ let icoRasters=new Map(ICO_SIZES.map(size=>[size,rasters.get(size)])),favicon;
+ if(OWN_FAVICON.includes(slug)){
+   const drawing=await readFile(new URL('favicon.svg',folder));
+   favicon={source:'../favicon.svg',source_git_blob_sha:gitBlobId(drawing)};
+   icoRasters=new Map();
+   for(const size of ICO_SIZES){
+     const png=await sharp(drawing,{density:384})
+       .resize(size,size,{fit:'contain'})
+       .png({compressionLevel:9}).toBuffer();
+     const file='favicon-'+size+'.png';
+     icoRasters.set(size,png);
+     await writeFile(new URL('raster/'+file,folder),png);
+     files[file]={sha256:sha256(png),mime:'image/png',width:size,height:size,bytes:png.length};
+     console.log('GENERATED '+slug+'/raster/'+file);
+   }
+ }
+ const ico=makeIco(icoRasters);
  await writeFile(new URL('raster/favicon.ico',folder),ico);
  files['favicon.ico']={sha256:sha256(ico),mime:'image/x-icon',sizes:ICO_SIZES.map(v=>v+'x'+v),bytes:ico.length};
  // Android adaptive foregrounds use the same approved family silhouettes,
@@ -97,6 +115,7 @@ for(const slug of selected){
    source:'../app-icon.svg',
    source_git_blob_sha:gitBlobId(source),
    ...(VERSIONS[slug]&&{versions}),
+   ...(favicon&&{favicon}),
    generator:'npm run icons:build (sharp '+sharp.versions.sharp+')',
    files
  };
