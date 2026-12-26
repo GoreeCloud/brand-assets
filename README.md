@@ -54,7 +54,7 @@ Three icons of one family were approved by the founder on December 25, 2026: [Su
 
 ## GoreeCloud Home
 
-The [official Dialer icon](products/dialer/README.md), Rotary dial, was approved by the founder on December 25, 2026, and replaces the stock phone symbol. The dark, light and one-color versions are not approved yet, and external artwork rights remain separate.
+The [official Dialer icon](products/dialer/README.md), Rotary dial, was approved by the founder on December 25, 2026, and replaces the stock phone symbol. Its dark, light and one-color versions were approved the same day. External artwork rights remain separate.
 
 The [official Home icon](products/home/README.md), One Big Switch, was approved by the founder on December 25, 2026, with a dark, a light and a one-color version and rasters. No app uses it yet, and external artwork rights remain separate.
 
