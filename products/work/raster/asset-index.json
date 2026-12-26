@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "product": "work",
+  "source": "../app-icon.svg",
+  "source_git_blob_sha": "daafda0b4f82c831ada9bd33933652a405e21fd5",
+  "generator": "npm run icons:build (sharp 0.34.5)",
+  "files": {
+    "icon-16.png": {
+      "sha256": "30aa228cbe330aab05ed3422d15e90cc6068480a4bd6771f1d5e5cc76b8a05f5",
+      "mime": "image/png",
+      "width": 16,
+      "height": 16,
+      "bytes": 570
+    },
+    "icon-32.png": {
+      "sha256": "9896adaa4731b6079a07efe4f19a3500853605b8043954d0d07de1e7575b4393",
+      "mime": "image/png",
+      "width": 32,
+      "height": 32,
+      "bytes": 1125
+    },
+    "icon-48.png": {
+      "sha256": "9fd29e7422d92768cb51869c22f8c99382f16d24c6c0bae510b35c4a46233f5f",
+      "mime": "image/png",
+      "width": 48,
+      "height": 48,
+      "bytes": 1453
+    },
+    "icon-64.png": {
+      "sha256": "239de73c149d377fd386110f2f8a0b661388c6a91e6d67c4771543c54989e0f8",
+      "mime": "image/png",
+      "width": 64,
+      "height": 64,
+      "bytes": 2049
+    },
+    "icon-128.png": {
+      "sha256": "0197d1082b5db64b62071f81848f7a4f04c728583fdc5e605cf99a5badc79825",
+      "mime": "image/png",
+      "width": 128,
+      "height": 128,
+      "bytes": 4033
+    },
+    "icon-192.png": {
+      "sha256": "e4b0b51ed9aab5bf20051b27c7a9ebba3db5c7b9b2dda9a0beb2afd08723cb72",
+      "mime": "image/png",
+      "width": 192,
+      "height": 192,
+      "bytes": 4567
+    },
+    "icon-256.png": {
+      "sha256": "4b6afa662697736ace11f89bb0126ec186f37136c879e9b9e75de46a7d91fda8",
+      "mime": "image/png",
+      "width": 256,
+      "height": 256,
+      "bytes": 8480
+    },
+    "icon-512.png": {
+      "sha256": "9a7f5e59b921099e5362a78040b41292ecf17ae8e7f712f52eb349b27751c8d7",
+      "mime": "image/png",
+      "width": 512,
+      "height": 512,
+      "bytes": 18996
+    },
+    "favicon.ico": {
+      "sha256": "c60d827ac4c05d31980b8a6e7a33a741f5df0c4cec5373d108b186ba3c5d07bf",
+      "mime": "image/x-icon",
+      "sizes": [
+        "16x16",
+        "32x32",
+        "48x48",
+        "256x256"
+      ],
+      "bytes": 11698
+    }
+  }
+}

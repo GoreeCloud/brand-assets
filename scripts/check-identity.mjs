@@ -195,6 +195,8 @@ const expected={
   'products/gateway/app-icon.svg':'aca01a96ed6bd843e8849c6860bb7bda4714705b',
   'products/gateway/favicon.svg':'aca01a96ed6bd843e8849c6860bb7bda4714705b',
   'products/gateway/monochrome.svg':'4b5a4856daf947fde936ca25c5e0d533de0a97e2',
+  'products/work/app-icon.svg':'daafda0b4f82c831ada9bd33933652a405e21fd5',
+  'products/work/favicon.svg':'daafda0b4f82c831ada9bd33933652a405e21fd5',
   'products/contacts/app-icon.svg':'2281264bda184023bb4586bc6ea590a4833aa9b4',
   'products/contacts/favicon.svg':'2281264bda184023bb4586bc6ea590a4833aa9b4',
   'brand/goreecloud/profile-logo-1024.png':'ce1a975bd0500bc7f79386926decb1be3523b992',
