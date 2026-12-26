@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "scope": "All tracked raster/vector visual assets under brand/ and products/ at this revision; source integrity only, not a license grant",
-  "review_note": "The root Apache-2.0 license grants rights to original GoreeCloud code/docs, not automatically to these 936 visual assets. Graphic rights must be decided and recorded individually before external reuse; trademarks remain separate. Update this list if any visual file is added, renamed, removed or edited.",
+  "review_note": "The root Apache-2.0 license grants rights to original GoreeCloud code/docs, not automatically to these 966 visual assets. Graphic rights must be decided and recorded individually before external reuse; trademarks remain separate. Update this list if any visual file is added, renamed, removed or edited.",
   "assets": [
     {
       "path": "brand/goreecloud/app-icon.svg",
@@ -6563,6 +6563,216 @@
     {
       "path": "products/clock/raster/icon-light-64.png",
       "git_blob_sha1": "f0a1c06a511d0df60539f0dc149e575068916c4d",
+      "source_group": "founder_approved_product_identity_derivative",
+      "external_artwork_license": null,
+      "review_state": "copyright_and_trademark_review_required"
+    },
+    {
+      "path": "products/vpn/app-icon-dark.svg",
+      "git_blob_sha1": "96c54014c54adb35c7b89b117a5188a5a600e081",
+      "source_group": "founder_approved_product_identity_derivative",
+      "external_artwork_license": null,
+      "review_state": "copyright_and_trademark_review_required"
+    },
+    {
+      "path": "products/vpn/app-icon-light.svg",
+      "git_blob_sha1": "17d7c239af698bf58e65ab5e21281dc4fd7d9c30",
+      "source_group": "founder_approved_product_identity_derivative",
+      "external_artwork_license": null,
+      "review_state": "copyright_and_trademark_review_required"
+    },
+    {
+      "path": "products/vpn/app-icon.svg",
+      "git_blob_sha1": "a76f2989b436326abed0a2f953d47e68692590cc",
+      "source_group": "founder_approved_product_identity_derivative",
+      "external_artwork_license": null,
+      "review_state": "copyright_and_trademark_review_required"
+    },
+    {
+      "path": "products/vpn/favicon.svg",
+      "git_blob_sha1": "a76f2989b436326abed0a2f953d47e68692590cc",
+      "source_group": "founder_approved_product_identity_derivative",
+      "external_artwork_license": null,
+      "review_state": "copyright_and_trademark_review_required"
+    },
+    {
+      "path": "products/vpn/monochrome.svg",
+      "git_blob_sha1": "25246e391a3265d79fe179671dd9552d9d0e31e1",
+      "source_group": "founder_approved_product_identity_derivative",
+      "external_artwork_license": null,
+      "review_state": "copyright_and_trademark_review_required"
+    },
+    {
+      "path": "products/vpn/raster/favicon.ico",
+      "git_blob_sha1": "54ab641f14d79dab5eefd10f4862727d96899d21",
+      "source_group": "founder_approved_product_identity_derivative",
+      "external_artwork_license": null,
+      "review_state": "copyright_and_trademark_review_required"
+    },
+    {
+      "path": "products/vpn/raster/icon-128.png",
+      "git_blob_sha1": "ec189c3bc5046a10826a13abfc2287db7bb30c0d",
+      "source_group": "founder_approved_product_identity_derivative",
+      "external_artwork_license": null,
+      "review_state": "copyright_and_trademark_review_required"
+    },
+    {
+      "path": "products/vpn/raster/icon-16.png",
+      "git_blob_sha1": "8dbfc5b14bc417d097ed6fe4f40558471da279cf",
+      "source_group": "founder_approved_product_identity_derivative",
+      "external_artwork_license": null,
+      "review_state": "copyright_and_trademark_review_required"
+    },
+    {
+      "path": "products/vpn/raster/icon-192.png",
+      "git_blob_sha1": "07214e6de849c551691b294990cdeaba094a1a52",
+      "source_group": "founder_approved_product_identity_derivative",
+      "external_artwork_license": null,
+      "review_state": "copyright_and_trademark_review_required"
+    },
+    {
+      "path": "products/vpn/raster/icon-256.png",
+      "git_blob_sha1": "9cea53a3840043ad5cda4b8a252bfb0867dcfac6",
+      "source_group": "founder_approved_product_identity_derivative",
+      "external_artwork_license": null,
+      "review_state": "copyright_and_trademark_review_required"
+    },
+    {
+      "path": "products/vpn/raster/icon-32.png",
+      "git_blob_sha1": "c4e3b79a98e15226499a98eadd75a6d2f52b3631",
+      "source_group": "founder_approved_product_identity_derivative",
+      "external_artwork_license": null,
+      "review_state": "copyright_and_trademark_review_required"
+    },
+    {
+      "path": "products/vpn/raster/icon-48.png",
+      "git_blob_sha1": "c6e363bcb2df930cdc4833eba805ee685c690410",
+      "source_group": "founder_approved_product_identity_derivative",
+      "external_artwork_license": null,
+      "review_state": "copyright_and_trademark_review_required"
+    },
+    {
+      "path": "products/vpn/raster/icon-512.png",
+      "git_blob_sha1": "f026dca4f71765c1f10f53b267a1b5232b963274",
+      "source_group": "founder_approved_product_identity_derivative",
+      "external_artwork_license": null,
+      "review_state": "copyright_and_trademark_review_required"
+    },
+    {
+      "path": "products/vpn/raster/icon-64.png",
+      "git_blob_sha1": "9359bc36022b9a6acf996c7fe65128938c6168f7",
+      "source_group": "founder_approved_product_identity_derivative",
+      "external_artwork_license": null,
+      "review_state": "copyright_and_trademark_review_required"
+    },
+    {
+      "path": "products/vpn/raster/icon-dark-128.png",
+      "git_blob_sha1": "f6886a276377a335663525b840b7b9c9fe911039",
+      "source_group": "founder_approved_product_identity_derivative",
+      "external_artwork_license": null,
+      "review_state": "copyright_and_trademark_review_required"
+    },
+    {
+      "path": "products/vpn/raster/icon-dark-16.png",
+      "git_blob_sha1": "79ac39dda35fd4f5af0131af8664f20cfffe78e7",
+      "source_group": "founder_approved_product_identity_derivative",
+      "external_artwork_license": null,
+      "review_state": "copyright_and_trademark_review_required"
+    },
+    {
+      "path": "products/vpn/raster/icon-dark-192.png",
+      "git_blob_sha1": "d7e236c617a6a69d00c9f4884175935285aa5d71",
+      "source_group": "founder_approved_product_identity_derivative",
+      "external_artwork_license": null,
+      "review_state": "copyright_and_trademark_review_required"
+    },
+    {
+      "path": "products/vpn/raster/icon-dark-256.png",
+      "git_blob_sha1": "27a3f72b9aa17c08bb762208f852909edd2f50b3",
+      "source_group": "founder_approved_product_identity_derivative",
+      "external_artwork_license": null,
+      "review_state": "copyright_and_trademark_review_required"
+    },
+    {
+      "path": "products/vpn/raster/icon-dark-32.png",
+      "git_blob_sha1": "50d39e63e946220e7e17c160e11e62a7bec59ede",
+      "source_group": "founder_approved_product_identity_derivative",
+      "external_artwork_license": null,
+      "review_state": "copyright_and_trademark_review_required"
+    },
+    {
+      "path": "products/vpn/raster/icon-dark-48.png",
+      "git_blob_sha1": "17a80a1cb22503fbd4af6edaf1a50a2bd3a74c8f",
+      "source_group": "founder_approved_product_identity_derivative",
+      "external_artwork_license": null,
+      "review_state": "copyright_and_trademark_review_required"
+    },
+    {
+      "path": "products/vpn/raster/icon-dark-512.png",
+      "git_blob_sha1": "4f2b664ce6296e3b771909f26e9e7258a067d6d2",
+      "source_group": "founder_approved_product_identity_derivative",
+      "external_artwork_license": null,
+      "review_state": "copyright_and_trademark_review_required"
+    },
+    {
+      "path": "products/vpn/raster/icon-dark-64.png",
+      "git_blob_sha1": "39f3ebb448a84d30a38b9b8bef26b2d0060e5f5a",
+      "source_group": "founder_approved_product_identity_derivative",
+      "external_artwork_license": null,
+      "review_state": "copyright_and_trademark_review_required"
+    },
+    {
+      "path": "products/vpn/raster/icon-light-128.png",
+      "git_blob_sha1": "1facbdd4b4cc622a400e595234d7bc4563e58688",
+      "source_group": "founder_approved_product_identity_derivative",
+      "external_artwork_license": null,
+      "review_state": "copyright_and_trademark_review_required"
+    },
+    {
+      "path": "products/vpn/raster/icon-light-16.png",
+      "git_blob_sha1": "cbd4661d52c595bbcc2c79c744151ce576f5af6a",
+      "source_group": "founder_approved_product_identity_derivative",
+      "external_artwork_license": null,
+      "review_state": "copyright_and_trademark_review_required"
+    },
+    {
+      "path": "products/vpn/raster/icon-light-192.png",
+      "git_blob_sha1": "4a2c20a56c068094fbd047bc9b4d2859c1d7c7fe",
+      "source_group": "founder_approved_product_identity_derivative",
+      "external_artwork_license": null,
+      "review_state": "copyright_and_trademark_review_required"
+    },
+    {
+      "path": "products/vpn/raster/icon-light-256.png",
+      "git_blob_sha1": "00068729e42e8315b92ca112bbda6a708e851634",
+      "source_group": "founder_approved_product_identity_derivative",
+      "external_artwork_license": null,
+      "review_state": "copyright_and_trademark_review_required"
+    },
+    {
+      "path": "products/vpn/raster/icon-light-32.png",
+      "git_blob_sha1": "3d285081e19b11c2f61cbffb18be3bde224f35bb",
+      "source_group": "founder_approved_product_identity_derivative",
+      "external_artwork_license": null,
+      "review_state": "copyright_and_trademark_review_required"
+    },
+    {
+      "path": "products/vpn/raster/icon-light-48.png",
+      "git_blob_sha1": "e8782f37a8368dff05dfada56b8a01951add6fb9",
+      "source_group": "founder_approved_product_identity_derivative",
+      "external_artwork_license": null,
+      "review_state": "copyright_and_trademark_review_required"
+    },
+    {
+      "path": "products/vpn/raster/icon-light-512.png",
+      "git_blob_sha1": "0a6da5274d171f2aaebe68248ba337828ac7a985",
+      "source_group": "founder_approved_product_identity_derivative",
+      "external_artwork_license": null,
+      "review_state": "copyright_and_trademark_review_required"
+    },
+    {
+      "path": "products/vpn/raster/icon-light-64.png",
+      "git_blob_sha1": "51081c1fba958430e533acb47eae59f8bbac3bc4",
       "source_group": "founder_approved_product_identity_derivative",
       "external_artwork_license": null,
       "review_state": "copyright_and_trademark_review_required"

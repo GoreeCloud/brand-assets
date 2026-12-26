@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-labelledby="title desc">
+<title id="title">GoreeCloud VPN</title>
+<desc id="desc">A computer, a phone and a server joined over the globe through a shield that holds a key.</desc>
+<defs>
+<mask id="vpn-mono-m" maskUnits="userSpaceOnUse" x="0" y="0" width="128" height="128">
+<circle cx="64" cy="68" r="48" fill="none" stroke="#fff" stroke-width="4.5"/>
+<path d="M52 4H76A6 6 0 0 1 82 10V25H83A5 5 0 0 1 83 36H45A5 5 0 0 1 45 25H46V10A6 6 0 0 1 52 4Z" fill="#000" stroke="#000" stroke-width="9" stroke-linejoin="round"/>
+<rect x="6" y="78" width="27" height="42" rx="7" fill="#000" stroke="#000" stroke-width="9" stroke-linejoin="round"/>
+<rect x="90" y="84" width="33" height="36" rx="7" fill="#000" stroke="#000" stroke-width="9" stroke-linejoin="round"/>
+<path d="M64 51C70 56 76.5 58.5 84 58.5V72C84 86 75.5 94 64 98.5C52.5 94 44 86 44 72V58.5C51.5 58.5 58 56 64 51Z" fill="#000" stroke="#000" stroke-width="9" stroke-linejoin="round"/>
+<path d="M64 74V26M64 74L18 106M64 74L110 106" fill="none" stroke="#000" stroke-width="17"/>
+<path d="M64 74V26M64 74L18 106M64 74L110 106" fill="none" stroke="#fff" stroke-width="8"/>
+<path d="M52 4H76A6 6 0 0 1 82 10V25H83A5 5 0 0 1 83 36H45A5 5 0 0 1 45 25H46V10A6 6 0 0 1 52 4Z" fill="#fff"/>
+<rect x="6" y="78" width="27" height="42" rx="7" fill="#fff"/>
+<rect x="90" y="84" width="33" height="36" rx="7" fill="#fff"/>
+<path d="M64 51C70 56 76.5 58.5 84 58.5V72C84 86 75.5 94 64 98.5C52.5 94 44 86 44 72V58.5C51.5 58.5 58 56 64 51Z" fill="#fff"/>
+<rect x="52" y="10" width="24" height="11" rx="2" fill="#000"/>
+<rect x="12" y="84.5" width="15" height="29" rx="2" fill="#000"/>
+<path d="M90 102H123" stroke="#000" stroke-width="4"/>
+<path d="M98 93H105M98 111H105" stroke="#000" stroke-width="4.5" stroke-linecap="round"/>
+<circle cx="114.5" cy="93" r="3.2" fill="#000"/>
+<circle cx="114.5" cy="111" r="3.2" fill="#000"/>
+<g transform="translate(63.8 74.5) rotate(-45) scale(0.66)" fill="none" stroke="#000" stroke-width="5.4" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="-9.5" cy="0" r="7"/>
+<path d="M-2.5 0H17V7M9 0V6"/>
+</g>
+</mask>
+</defs>
+<rect width="128" height="128" fill="#12295C" mask="url(#vpn-mono-m)"/>
+</svg>
