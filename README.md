@@ -80,6 +80,10 @@ The [official VPN icon](products/vpn/README.md), Through a shield, was approved 
 
 The [official Dispatch icon](products/dispatch/README.md), Pick a card, was approved by the founder on December 26, 2026, with a dark, a light and a one-color version and rasters. The app is in development and not released, and external artwork rights remain separate.
 
+## GoreeCloud Family
+
+The [official Family icon](products/family/README.md), The family and everyone’s day, was approved by the founder on December 26, 2026, with a dark, a light, a one-color and a simpler browser tab version and rasters. The app is in early development and not released, and external artwork rights remain separate.
+
 ## GoreeCloud Clock
 
 The [official Clock icon](products/clock/README.md), Twin bells, was approved by the founder on December 26, 2026, with a dark, a light and a one-color version and rasters. The app is not built yet, and external artwork rights remain separate.
