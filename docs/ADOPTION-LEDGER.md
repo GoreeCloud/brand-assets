@@ -20,6 +20,7 @@ As GoreeCloud's founder, I require official, correctly integrated icons, logos, 
 | [`DNS`](https://github.com/GoreeCloud/DNS) | Not assessed | No central product asset verification in this audit |
 | [`drive`](https://github.com/GoreeCloud/drive) | Icon approved for now; not in use yet | Founder choice of December 23, 2026: [Drive icon](../products/drive/README.md). The web client still shows the GoreeCloud logo |
 | [`firefox-addons`](https://github.com/GoreeCloud/firefox-addons) | Not assessed | No central product asset verification in this audit |
+| [`files`](https://github.com/GoreeCloud/files) | Icon approved in four versions; the app is not built yet | Founder approval of December 26, 2026: [Files icon](../products/files/README.md), Folio Fold in blue and gold. The ember colors of December 5, 2026 are history. There is no wordmark |
 | [`gallery`](https://github.com/GoreeCloud/gallery) | Icon approved in four versions; the app is not built yet | Founder choice of December 25, 2026: [Gallery icon](../products/gallery/README.md), Panorama. It replaces Mosaic Stack of December 4, 2026. There is no wordmark |
 | [`gateway`](https://github.com/GoreeCloud/gateway) | Not assessed | No central product asset verification in this audit |
 | [`gc-ui`](https://github.com/GoreeCloud/gc-ui) | Partially evidenced | Four source-matched official SVGs and PNG/ICO derivatives published; native packaging and consumer rendering still require verification |

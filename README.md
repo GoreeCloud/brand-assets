@@ -26,7 +26,7 @@ human visual/favicon acceptance remain distinct gates.
 
 ## GoreeCloud Files
 
-The [official Folio Fold app icon](products/files/README.md) was explicitly approved December 5, 2026. The reviewed SVG is preserved exactly; owner-local consumer qualification and separate artwork rights review remain required.
+The [official Files icon](products/files/README.md), Folio Fold, was approved by the founder on December 5, 2026. It has been blue and gold since December 26, 2026, with a dark, a light and a one-color version and rasters. The ember version is kept as history. The app is not built yet, and external artwork rights remain separate.
 
 ## GoreeMark
 

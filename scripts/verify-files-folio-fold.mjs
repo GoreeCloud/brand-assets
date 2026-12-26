@@ -8,7 +8,10 @@ const m=JSON.parse(readFileSync(root+"/manifest.json","utf8"));
 assert.equal(m.approved,true);
 assert.equal(m.approved_source_revision,"10b0e2f62f03d459ee8281629d4bd83d5cfdf5d7");
 assert.equal(m.sha256,createHash("sha256").update(bytes).digest("hex"));
-assert.deepEqual(readFileSync("products/files/app-icon.svg"),bytes,"approved artwork must remain byte-identical");
+// The official icon has the same shape in the blue and gold that the founder approved on December 26, 2026.
+const shape=text=>text.replace(/<(title|desc)[\s\S]*?<\/\1>/g,"").replace(/#[0-9A-F]{6}/g,"#");
+for(const version of ["","-dark","-light"]) assert.equal(shape(readFileSync("products/files/app-icon"+version+".svg","utf8")),shape(svg),"the approved shape must stay the same"+version);
+assert.deepEqual(readFileSync("products/files/favicon.svg"),readFileSync("products/files/app-icon.svg"));
 assert.match(svg,/viewBox="0 0 128 128"/);
 assert.match(svg,/<title id="title">/);
 assert.match(svg,/<desc id="desc">/);
@@ -18,7 +21,7 @@ assert.doesNotMatch(svg,/\b(?:href|src|style|on[a-z]+)\s*=|url\s*\(|<!|<\?/i);
 const colors=new Set([...svg.matchAll(/#[0-9A-F]{6}/g)].map(x=>x[0]));
 assert.deepEqual([...colors].sort(),["#76270F","#A43F1D","#FFB79F","#FFE1D4","#FFFFFF"].sort());
 function lum(c){const a=c.slice(1).match(/../g).map(s=>parseInt(s,16)/255).map(s=>s<=.04045?s/12.92:((s+.055)/1.055)**2.4);return .2126*a[0]+.7152*a[1]+.0722*a[2];}
-for(const [fg,bg] of [["#FFE1D4","#76270F"],["#FFFFFF","#76270F"],["#A43F1D","#FFE1D4"]]){
+for(const [fg,bg] of [["#FFCB52","#0F4C81"],["#0F4C81","#FFCB52"],["#F2B93B","#08141F"],["#0F4C81","#E3F0FC"],["#FFE1D4","#76270F"],["#FFFFFF","#76270F"],["#A43F1D","#FFE1D4"]]){
  const contrast=(Math.max(lum(fg),lum(bg))+.05)/(Math.min(lum(fg),lum(bg))+.05);
  assert.ok(contrast>=3);console.log("PASS contrast",fg,bg,contrast.toFixed(2));
 }

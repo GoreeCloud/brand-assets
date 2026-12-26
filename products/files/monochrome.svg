@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-labelledby="title desc">
+  <title id="title">GoreeCloud Files, one color</title>
+  <desc id="desc">A document tucked into a folder.</desc>
+  <g fill="#202020">
+    <path d="M24 43Q24 35 32 35H48Q51 35 52 37V56H24Z"/>
+    <path d="M56 27Q56 23 60 23H82V37Q82 41 86 41H100V56H56Z"/>
+    <path d="M86 24L99 37H86Z"/>
+    <path fill-rule="evenodd" d="M27 60H105Q111 60 109 67L103 94Q102 101 95 101H33Q27 101 25 95L19 70Q17 60 27 60ZM43 76A4 4 0 0 0 43 84H82A4 4 0 0 0 82 76ZM43 88A3 3 0 0 0 43 94H64A3 3 0 0 0 64 88Z"/>
+  </g>
+</svg>
