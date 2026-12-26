@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-labelledby="title desc">
+  <title id="title">GoreeCloud Gateway, one color</title>
+  <desc id="desc">One server that faces the internet and stands in front of three others.</desc>
+  <path fill="#1C2A3E" fill-rule="evenodd" d="M22 12H46A12 12 0 0 1 58 24V104A12 12 0 0 1 46 116H22A12 12 0 0 1 10 104V24A12 12 0 0 1 22 12ZM16 42A18 18 0 0 0 52 42A18 18 0 0 0 16 42ZM22 71.5A2.5 2.5 0 0 0 22 76.5H46A2.5 2.5 0 0 0 46 71.5ZM22 83.5A2.5 2.5 0 0 0 22 88.5H46A2.5 2.5 0 0 0 46 83.5ZM18.8 102A4.2 4.2 0 0 0 27.2 102A4.2 4.2 0 0 0 18.8 102ZM29.8 102A4.2 4.2 0 0 0 38.2 102A4.2 4.2 0 0 0 29.8 102ZM40.8 102A4.2 4.2 0 0 0 49.2 102A4.2 4.2 0 0 0 40.8 102Z"/>
+  <path fill="#1C2A3E" fill-rule="evenodd" d="M83 15H111A7 7 0 0 1 118 22V36A7 7 0 0 1 111 43H83A7 7 0 0 1 76 36V22A7 7 0 0 1 83 15ZM82.4 29A4.6 4.6 0 0 0 91.6 29A4.6 4.6 0 0 0 82.4 29ZM98 26.5A2.5 2.5 0 0 0 98 31.5H109A2.5 2.5 0 0 0 109 26.5ZM83 50H111A7 7 0 0 1 118 57V71A7 7 0 0 1 111 78H83A7 7 0 0 1 76 71V57A7 7 0 0 1 83 50ZM82.4 64A4.6 4.6 0 0 0 91.6 64A4.6 4.6 0 0 0 82.4 64ZM98 61.5A2.5 2.5 0 0 0 98 66.5H109A2.5 2.5 0 0 0 109 61.5ZM83 85H111A7 7 0 0 1 118 92V106A7 7 0 0 1 111 113H83A7 7 0 0 1 76 106V92A7 7 0 0 1 83 85ZM82.4 99A4.6 4.6 0 0 0 91.6 99A4.6 4.6 0 0 0 82.4 99ZM98 96.5A2.5 2.5 0 0 0 98 101.5H109A2.5 2.5 0 0 0 109 96.5Z"/>
+  <g fill="none" stroke="#1C2A3E">
+    <path d="M34 24V60M16 42H52" stroke-width="3"/>
+    <ellipse cx="34" cy="42" rx="7.9" ry="17.1" stroke-width="3"/>
+    <path d="M56 64H68" stroke-width="8"/>
+    <path d="M66 64C82 64 60 29 78 29M66 64H78M66 64C82 64 60 99 78 99" stroke-width="7"/>
+  </g>
+</svg>

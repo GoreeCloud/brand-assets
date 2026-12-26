@@ -49,6 +49,7 @@ As GoreeCloud's founder, I require real, traceable, officially branded app icons
 | GoreeCloud Support Desk | [Support Desk app icon](../products/support-desk/app-icon.svg) | [Support Desk app rasters](../products/support-desk/raster/asset-index.json) |
 | Report a bug | [Report a bug icon](../products/support-report/app-icon.svg) | [Report a bug rasters](../products/support-report/raster/asset-index.json) |
 | GoreeCloud Home | [Home app icon](../products/home/app-icon.svg) | [Home rasters](../products/home/raster/asset-index.json) |
+| GoreeCloud Gateway | [Gateway app icon](../products/gateway/app-icon.svg) | [Gateway rasters](../products/gateway/raster/asset-index.json) |
 | GoreeCloud Context | [Context app icon](../products/context/app-icon.svg) | [Context rasters](../products/context/raster/asset-index.json) |
 
 Each delivery directory contains eight square PNGs, with widths and heights of **16, 32, 48, 64, 128, 192, 256, and 512 pixels**, plus `favicon.ico` embedding **16, 32, 48, and 256-pixel PNG entries**, and a machine-readable `asset-index.json` containing the canonical source Git blob ID, SHA-256 checksums, byte sizes, format and dimensions.
