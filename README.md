@@ -80,6 +80,10 @@ The [official Clock icon](products/clock/README.md), Twin bells, was approved by
 
 The [official Work icon](products/work/README.md), The Planner, was approved by the founder on December 26, 2026, with a dark, a light and a one-color version and rasters. Work's sign-in page uses the standard version; Work is not deployed. External artwork rights remain separate.
 
+## GoreeCloud Sync
+
+The [official Sync icon](products/sync/README.md), Happy Hop, was approved by the founder on December 26, 2026, with a dark, a light and a one-color version and rasters. The app is not built yet, and external artwork rights remain separate.
+
 ## GoreeCloud Context
 
 The [official Context icon](products/context/README.md), The Missing Piece, was approved by the founder on December 23, 2026. The approved SVG is preserved exactly, with a dark, a light and a one-color version and rasters. Context has no app or site that uses it yet, and external artwork rights remain separate.
