@@ -11,9 +11,11 @@ const ICO_SIZES=[16,32,48,256];
 const PNG_SIGNATURE=Buffer.from('89504e470d0a1a0a','hex');
 const hash=buffer=>createHash('sha256').update(buffer).digest('hex');
 const gitBlobId=bytes=>createHash('sha1').update('blob '+bytes.length).update(Buffer.from([0])).update(bytes).digest('hex');
-const VERSIONS={'vault-passkey':['dark','light'],'mail':['dark','light'],'dav-connect':['dark','light'],'context':['dark','light'],'identity':['dark','light'],'identity-admin':['dark','light'],'apk-installer':['dark','light'],'memos':['dark','light'],'support':['dark','light'],'support-desk':['dark','light'],'support-report':['dark','light'],'gallery':['dark','light'],'home':['dark','light'],'files':['dark','light'],'terminal':['dark','light'],'clock':['dark','light'],'gateway':['dark','light'],'work':['dark','light'],'vpn':['dark','light'],'sync':['dark','light'],'dispatch':['dark','light']};
+const VERSIONS={'vault-passkey':['dark','light'],'mail':['dark','light'],'dav-connect':['dark','light'],'context':['dark','light'],'identity':['dark','light'],'identity-admin':['dark','light'],'apk-installer':['dark','light'],'memos':['dark','light'],'support':['dark','light'],'support-desk':['dark','light'],'support-report':['dark','light'],'gallery':['dark','light'],'home':['dark','light'],'files':['dark','light'],'terminal':['dark','light'],'clock':['dark','light'],'gateway':['dark','light'],'work':['dark','light'],'vpn':['dark','light'],'sync':['dark','light'],'dispatch':['dark','light'],'drive':['dark','light']};
 // Products whose approved favicon is a simpler drawing than the app icon.
-const OWN_FAVICON=['vpn','sync'];
+const OWN_FAVICON=['vpn','sync','drive'];
+// Products with two finished Android layers.
+const ANDROID=['browser-mobile','drive'];
 let checked=0;
 for(const product of ['gc-ui','search','music','notify','photos','messenger','browser-mobile','notes','drive','context','ai','identity','identity-admin','commander','open-sync','vault','vault-passkey','codi','interactive-ui','backup','dav','dav-connect','goreeshield','spaces','browser','github-access','mail','apk-installer','memos','support','support-desk','support-report','gallery','home','files','terminal','gateway','clock','work','vpn','sync','dispatch']){
  const folder=new URL('../products/'+product+'/',import.meta.url);
@@ -23,7 +25,7 @@ for(const product of ['gc-ui','search','music','notify','photos','messenger','br
  assert.equal(manifest.product,product);
  const source=await readFile(new URL('app-icon.svg',folder));
  assert.equal(manifest.source_git_blob_sha,gitBlobId(source));
- assert.equal(Object.keys(manifest.files).length,(product==='browser-mobile'?11:9)+(VERSIONS[product]??[]).length*SIZES.length+(OWN_FAVICON.includes(product)?ICO_SIZES.length:0));
+ assert.equal(Object.keys(manifest.files).length,(ANDROID.includes(product)?11:9)+(VERSIONS[product]??[]).length*SIZES.length+(OWN_FAVICON.includes(product)?ICO_SIZES.length:0));
  const pngs=new Map();
  for(const size of SIZES){
    const name='icon-'+size+'.png';
@@ -42,7 +44,9 @@ for(const product of ['gc-ui','search','music','notify','photos','messenger','br
    pngs.set(size,bytes);
    checked++;
  }
- if(product==='browser-mobile'){
+ assert.equal(Boolean(manifest.small_sizes),product==='drive');
+ for(const [name,blob] of Object.entries(manifest.small_sizes?.sources??{})) assert.equal(blob,gitBlobId(await readFile(new URL(name,raster))));
+ if(ANDROID.includes(product)){
    for(const name of ['android-foreground-512.png','android-monochrome-512.png']){
      const bytes=await readFile(new URL(name,raster));
      const meta=await sharp(bytes).metadata();
@@ -97,7 +101,8 @@ for(const product of ['gc-ui','search','music','notify','photos','messenger','br
      assert.equal(spec.mime,'image/png');
      assert.equal(spec.bytes,bytes.length);
      assert.equal(spec.sha256,hash(bytes));
-     assert.ok(!bytes.equals(pngs.get(size)),name+' is the standard icon');
+     // Drive's simplest drawing is approved for both at 16 pixels, and only there.
+     assert.equal(bytes.equals(pngs.get(size)),product==='drive'&&size===16,name+' is the standard icon');
      icoPngs.set(size,bytes);
      checked++;
    }

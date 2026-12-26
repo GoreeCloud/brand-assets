@@ -10,9 +10,11 @@ const ICON_SIZES=[16,32,48,64,128,192,256,512];
 const ICO_SIZES=[16,32,48,256];
 const PRODUCTS=['gc-ui','search','music','notify','photos','messenger','browser-mobile','notes','drive','context','ai','identity','identity-admin','commander','open-sync','vault','vault-passkey','codi','interactive-ui','backup','dav','dav-connect','goreeshield','spaces','browser','github-access','mail','apk-installer','memos','support','support-desk','support-report','gallery','home','files','terminal','gateway','clock','lite-browser','work','vpn','sync','app-store','dispatch'];
 // Products with a dark and a light version of the approved icon.
-const VERSIONS={'vault-passkey':['dark','light'],'mail':['dark','light'],'dav-connect':['dark','light'],'context':['dark','light'],'identity':['dark','light'],'identity-admin':['dark','light'],'apk-installer':['dark','light'],'memos':['dark','light'],'support':['dark','light'],'support-desk':['dark','light'],'support-report':['dark','light'],'gallery':['dark','light'],'home':['dark','light'],'files':['dark','light'],'terminal':['dark','light'],'clock':['dark','light'],'gateway':['dark','light'],'lite-browser':['dark','light'],'work':['dark','light'],'vpn':['dark','light'],'sync':['dark','light'],'app-store':['dark','light'],'dispatch':['dark','light']};
+const VERSIONS={'vault-passkey':['dark','light'],'mail':['dark','light'],'dav-connect':['dark','light'],'context':['dark','light'],'identity':['dark','light'],'identity-admin':['dark','light'],'apk-installer':['dark','light'],'memos':['dark','light'],'support':['dark','light'],'support-desk':['dark','light'],'support-report':['dark','light'],'gallery':['dark','light'],'home':['dark','light'],'files':['dark','light'],'terminal':['dark','light'],'clock':['dark','light'],'gateway':['dark','light'],'lite-browser':['dark','light'],'work':['dark','light'],'vpn':['dark','light'],'sync':['dark','light'],'app-store':['dark','light'],'dispatch':['dark','light'],'drive':['dark','light']};
 // Products whose approved favicon is a simpler drawing than the app icon.
-const OWN_FAVICON=['vpn','sync'];
+const OWN_FAVICON=['vpn','sync','drive'];
+// Products with approved simpler drawings for small sizes: up to 48 pixels, and the favicon drawing at 16.
+const SMALL=['drive'];
 const requested=process.argv.slice(2);
 if(requested.some(slug=>!PRODUCTS.includes(slug))) {
   throw new Error('Unknown or unapproved product slug: '+requested.join(', '));
@@ -43,11 +45,17 @@ function makeIco(rasters){
 for(const slug of selected){
  const folder=new URL('../products/'+slug+'/',import.meta.url);
  const source=await readFile(new URL('app-icon.svg',folder));
+ const small=SMALL.includes(slug)&&{
+   standard:await readFile(new URL('app-icon-small.svg',folder)),
+   dark:await readFile(new URL('app-icon-dark-small.svg',folder)),
+   light:await readFile(new URL('app-icon-light-small.svg',folder)),
+   tab:await readFile(new URL('favicon.svg',folder))
+ };
  const rasters=new Map();
  const files={};
  await mkdir(new URL('raster/',folder),{recursive:true});
  for(const size of ICON_SIZES){
-   const png=await sharp(source,{density:384})
+   const png=await sharp(small&&size<=48?(size===16?small.tab:small.standard):source,{density:384})
      .resize(size,size,{fit:'contain'})
      .png({compressionLevel:9})
      .toBuffer();
@@ -95,12 +103,21 @@ for(const slug of selected){
      console.log('GENERATED '+slug+'/raster/'+filename);
    }
  }
+ // Drive's Android layers already have their margin.
+ if(slug==='drive') for(const layer of ['foreground','monochrome']){
+   const png=await sharp(await readFile(new URL('android-'+layer+'.svg',folder)),{density:384})
+     .resize(512,512,{fit:'contain'}).png({compressionLevel:9}).toBuffer();
+   const file='android-'+layer+'-512.png';
+   await writeFile(new URL('raster/'+file,folder),png);
+   files[file]={sha256:sha256(png),mime:'image/png',width:512,height:512,bytes:png.length};
+   console.log('GENERATED '+slug+'/raster/'+file);
+ }
  const versions={};
  for(const version of VERSIONS[slug]??[]){
    const drawing=await readFile(new URL('app-icon-'+version+'.svg',folder));
    versions[version]={source:'../app-icon-'+version+'.svg',source_git_blob_sha:gitBlobId(drawing)};
    for(const size of ICON_SIZES){
-     const png=await sharp(drawing,{density:384})
+     const png=await sharp(small&&size<=48?small[version]:drawing,{density:384})
        .resize(size,size,{fit:'contain'})
        .png({compressionLevel:9}).toBuffer();
      const file='icon-'+version+'-'+size+'.png';
@@ -116,6 +133,10 @@ for(const slug of selected){
    source_git_blob_sha:gitBlobId(source),
    ...(VERSIONS[slug]&&{versions}),
    ...(favicon&&{favicon}),
+   ...(small&&{small_sizes:{up_to:48,sources:{
+     '../app-icon-small.svg':gitBlobId(small.standard),
+     '../app-icon-dark-small.svg':gitBlobId(small.dark),
+     '../app-icon-light-small.svg':gitBlobId(small.light)}}}),
    generator:'npm run icons:build (sharp '+sharp.versions.sharp+')',
    files
  };
