@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="18 18 72 72" role="img" aria-labelledby="title desc">
+  <title id="title">Lite Browser, light</title>
+  <desc id="desc">A small window with an arrow, opening in front of a browser window with two dots.</desc>
+  <rect x="18" y="18" width="72" height="72" rx="17.3" fill="#FFF1E9"/>
+  <path fill="#F7B08E" d="M36,33h30a7,7 0,0 1,7 7v4h-20a9,9 0,0 0,-9 9v20h-8a7,7 0,0 1,-7 -7v-26a7,7 0,0 1,7 -7z"/>
+  <path fill="#FFF1E9" d="M37,38.5m-2.2,0a2.2,2.2 0,1 1,4.4 0a2.2,2.2 0,1 1,-4.4 0M44,38.5m-2.2,0a2.2,2.2 0,1 1,4.4 0a2.2,2.2 0,1 1,-4.4 0"/>
+  <path fill="#C2410C" d="M56,48h17a8,8 0,0 1,8 8v17a8,8 0,0 1,-8 8h-17a8,8 0,0 1,-8 -8v-17a8,8 0,0 1,8 -8z"/>
+  <path fill="none" stroke="#FFFFFF" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" d="M58,71l13,-13M61,58h10v10"/>
+</svg>

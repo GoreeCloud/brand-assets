@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="18 18 72 72" role="img" aria-labelledby="title desc">
+  <title id="title">Lite Browser, one color</title>
+  <desc id="desc">A small window with an arrow, opening in front of a browser window with two dots.</desc>
+  <path fill="#1B1B1F" fill-opacity="0.6" d="M36,33h30a7,7 0,0 1,7 7v4h-20a9,9 0,0 0,-9 9v20h-8a7,7 0,0 1,-7 -7v-26a7,7 0,0 1,7 -7z"/>
+  <path fill="#1B1B1F" fill-rule="evenodd" d="M56,48h17a8,8 0,0 1,8 8v17a8,8 0,0 1,-8 8h-17a8,8 0,0 1,-8 -8v-17a8,8 0,0 1,8 -8zM61,55.75a2.25,2.25 0,0 0,0 4.5h4.6l-9.2,9.2a2.25,2.25 0,0 0,3.2 3.2l9.2,-9.2v4.6a2.25,2.25 0,0 0,4.5 0v-10a2.25,2.25 0,0 0,-2.25 -2.3z"/>
+</svg>
