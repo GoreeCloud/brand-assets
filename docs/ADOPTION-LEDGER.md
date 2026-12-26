@@ -62,7 +62,7 @@ As GoreeCloud's founder, I require official, correctly integrated icons, logos, 
 | [`spaces`](https://github.com/GoreeCloud/spaces) | Icon approved; being added to the Android app | Founder choice of December 23, 2026: [Spaces icon](../products/spaces/README.md) |
 | [`sync`](https://github.com/GoreeCloud/sync) | Not assessed | No central product asset verification in this audit |
 | [`vault`](https://github.com/GoreeCloud/vault) | Not assessed | No central product asset verification in this audit |
-| [`VPN`](https://github.com/GoreeCloud/VPN) | Not assessed | No central product asset verification in this audit |
+| [`VPN`](https://github.com/GoreeCloud/VPN) | Icon approved in four versions; no app uses it yet | Founder approval of December 26, 2026: [VPN icon](../products/vpn/README.md), Through a shield. There is no wordmark |
 | [`wardveil`](https://github.com/GoreeCloud/wardveil) | Not assessed | No central product asset verification in this audit |
 | [`workspace-ai`](https://github.com/GoreeCloud/workspace-ai) | Not assessed | No central product asset verification in this audit |
 | [`workspace-teams`](https://github.com/GoreeCloud/workspace-teams) | Not assessed | No central product asset verification in this audit |
