@@ -62,7 +62,7 @@ As GoreeCloud's founder, I require official, correctly integrated icons, logos, 
 | [`workspace-ai`](https://github.com/GoreeCloud/workspace-ai) | Not assessed | No central product asset verification in this audit |
 | [`workspace-teams`](https://github.com/GoreeCloud/workspace-teams) | Not assessed | No central product asset verification in this audit |
 
-| [`dialer`](https://github.com/GoreeCloud/dialer) | Founder-approved existing Android launcher recovered; central source hashes verified | White handset on teal, Material Icons phone design provenance and upstream Apache-2.0 notice recorded. Native resource copies match existing package; consumer revision pin and actual device rendering remain pending. |
+| [`dialer`](https://github.com/GoreeCloud/dialer) | Founder-approved Rotary dial since December 25, 2026; central source hashes verified | Original artwork that replaces the white Material Icons handset. The Android app gets it next; dark, light and one-color versions and real device rendering are pending. |
 
 ## Verification semantics
 
