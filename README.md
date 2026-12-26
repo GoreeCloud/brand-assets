@@ -72,6 +72,10 @@ The [official Lite Browser icon](products/lite-browser/README.md) was approved b
 
 The [official VPN icon](products/vpn/README.md), Through a shield, was approved by the founder on December 26, 2026, in blue, with a dark, a light and a one-color version and rasters. The app is in early development and does not use it yet, and external artwork rights remain separate.
 
+## GoreeCloud Dispatch
+
+The [official Dispatch icon](products/dispatch/README.md), Pick a card, was approved by the founder on December 26, 2026, with a dark, a light and a one-color version and rasters. The app is in development and not released, and external artwork rights remain separate.
+
 ## GoreeCloud Clock
 
 The [official Clock icon](products/clock/README.md), Twin bells, was approved by the founder on December 26, 2026, with a dark, a light and a one-color version and rasters. The app is not built yet, and external artwork rights remain separate.
