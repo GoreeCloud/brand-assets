@@ -12,6 +12,6 @@
     "identity:review:local": "node scripts/gc-ui-candidate-review-server.mjs"
   },
   "devDependencies": {
-    "sharp": "0.34.5"
+    "sharp": "0.35.5"
   }
 }
