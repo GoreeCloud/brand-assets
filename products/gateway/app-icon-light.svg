@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-labelledby="title desc">
+  <title id="title">GoreeCloud Gateway, light</title>
+  <desc id="desc">One server that faces the internet and stands in front of three others.</desc>
+  <rect width="128" height="128" rx="31" fill="#F2F6FB"/>
+  <path d="M54 64H68" fill="none" stroke="#3D7BF0" stroke-width="8" stroke-linecap="round"/>
+  <path d="M64 64C82 64 60 29 80 29M64 64H80M64 64C82 64 60 99 80 99" fill="none" stroke="#3D7BF0" stroke-width="7" stroke-linecap="round"/>
+  <rect x="76" y="15" width="42" height="28" rx="7" fill="#33507A"/>
+  <rect x="76" y="50" width="42" height="28" rx="7" fill="#33507A"/>
+  <rect x="76" y="85" width="42" height="28" rx="7" fill="#33507A"/>
+  <rect x="10" y="12" width="48" height="104" rx="12" fill="#33507A"/>
+  <circle cx="87" cy="29" r="4.6" fill="#FFC83D"/>
+  <circle cx="87" cy="64" r="4.6" fill="#5EF0B0"/>
+  <circle cx="87" cy="99" r="4.6" fill="#FF9DBE"/>
+  <path d="M98 29H109M98 64H109M98 99H109M22 74H46M22 86H46" fill="none" stroke="#7E9AC2" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="34" cy="42" r="18" fill="#FFFFFF"/>
+  <path d="M34 24V60M16 42H52" fill="none" stroke="#33507A" stroke-width="3"/>
+  <ellipse cx="34" cy="42" rx="7.9" ry="17.1" fill="none" stroke="#33507A" stroke-width="3"/>
+  <circle cx="23" cy="102" r="4.2" fill="#5EF0B0"/>
+  <circle cx="34" cy="102" r="4.2" fill="#5EF0B0"/>
+  <circle cx="45" cy="102" r="4.2" fill="#FFC83D"/>
+</svg>

@@ -60,6 +60,10 @@ The [official Dialer icon](products/dialer/README.md), Rotary dial, was approved
 
 The [official Home icon](products/home/README.md), One Big Switch, was approved by the founder on December 25, 2026, with a dark, a light and a one-color version and rasters. No app uses it yet, and external artwork rights remain separate.
 
+## GoreeCloud Gateway
+
+The [official Gateway icon](products/gateway/README.md), One Server in Front, was approved by the founder on December 26, 2026, with a dark, a light and a one-color version and rasters. No app uses it yet, and external artwork rights remain separate.
+
 ## GoreeCloud Context
 
 The [official Context icon](products/context/README.md), The Missing Piece, was approved by the founder on December 23, 2026. The approved SVG is preserved exactly, with a dark, a light and a one-color version and rasters. Context has no app or site that uses it yet, and external artwork rights remain separate.
