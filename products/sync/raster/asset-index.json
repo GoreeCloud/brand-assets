@@ -13,7 +13,7 @@
       "source_git_blob_sha": "b1de4a44b49e57161a1d3ed346251621ad72feee"
     }
   },
-  "generator": "npm run icons:build (sharp 0.34.5)",
+  "generator": "npm run icons:build (sharp 0.35.5)",
   "files": {
     "icon-16.png": {
       "sha256": "319e4fea8e50d681d90d8266744999c5a5baba6fe9230f823b31ff6ac49a0690",

@@ -8,9 +8,9 @@ import {createHash} from 'node:crypto';
 
 const ICON_SIZES=[16,32,48,64,128,192,256,512];
 const ICO_SIZES=[16,32,48,256];
-const PRODUCTS=['gc-ui','search','music','notify','photos','messenger','browser-mobile','notes','drive','context','ai','identity','identity-admin','commander','open-sync','vault','vault-passkey','codi','interactive-ui','backup','dav','dav-connect','goreeshield','spaces','browser','github-access','mail','apk-installer','memos','support','support-desk','support-report','gallery','home','files','terminal','gateway','clock','lite-browser','work','sync'];
+const PRODUCTS=['gc-ui','search','music','notify','photos','messenger','browser-mobile','notes','drive','context','ai','identity','identity-admin','commander','open-sync','vault','vault-passkey','codi','interactive-ui','backup','dav','dav-connect','goreeshield','spaces','browser','github-access','mail','apk-installer','memos','support','support-desk','support-report','gallery','home','files','terminal','gateway','clock','lite-browser','work','vpn','sync'];
 // Products with a dark and a light version of the approved icon.
-const VERSIONS={'vault-passkey':['dark','light'],'mail':['dark','light'],'dav-connect':['dark','light'],'context':['dark','light'],'identity':['dark','light'],'identity-admin':['dark','light'],'apk-installer':['dark','light'],'memos':['dark','light'],'support':['dark','light'],'support-desk':['dark','light'],'support-report':['dark','light'],'gallery':['dark','light'],'home':['dark','light'],'files':['dark','light'],'terminal':['dark','light'],'clock':['dark','light'],'gateway':['dark','light'],'lite-browser':['dark','light'],'work':['dark','light'],'sync':['dark','light']};
+const VERSIONS={'vault-passkey':['dark','light'],'mail':['dark','light'],'dav-connect':['dark','light'],'context':['dark','light'],'identity':['dark','light'],'identity-admin':['dark','light'],'apk-installer':['dark','light'],'memos':['dark','light'],'support':['dark','light'],'support-desk':['dark','light'],'support-report':['dark','light'],'gallery':['dark','light'],'home':['dark','light'],'files':['dark','light'],'terminal':['dark','light'],'clock':['dark','light'],'gateway':['dark','light'],'lite-browser':['dark','light'],'work':['dark','light'],'vpn':['dark','light'],'sync':['dark','light']};
 const requested=process.argv.slice(2);
 if(requested.some(slug=>!PRODUCTS.includes(slug))) {
   throw new Error('Unknown or unapproved product slug: '+requested.join(', '));
@@ -97,7 +97,7 @@ for(const slug of selected){
    source:'../app-icon.svg',
    source_git_blob_sha:gitBlobId(source),
    ...(VERSIONS[slug]&&{versions}),
-   generator:'npm run icons:build (sharp 0.34.5)',
+   generator:'npm run icons:build (sharp '+sharp.versions.sharp+')',
    files
  };
  await writeFile(new URL('raster/asset-index.json',folder),JSON.stringify(manifest,null,2)+'\n');
