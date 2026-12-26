@@ -13,6 +13,10 @@
       "source_git_blob_sha": "17d7c239af698bf58e65ab5e21281dc4fd7d9c30"
     }
   },
+  "favicon": {
+    "source": "../favicon.svg",
+    "source_git_blob_sha": "7eb987f28a2f773fa5251d614f1a54e6d1f504ac"
+  },
   "generator": "npm run icons:build (sharp 0.35.5)",
   "files": {
     "icon-16.png": {
@@ -71,8 +75,36 @@
       "height": 512,
       "bytes": 30016
     },
+    "favicon-16.png": {
+      "sha256": "2399fbe57dd26ec702dacaa7d68ff942bbed45419386c015cdf7b52aa897aa57",
+      "mime": "image/png",
+      "width": 16,
+      "height": 16,
+      "bytes": 637
+    },
+    "favicon-32.png": {
+      "sha256": "e0883237e57e353ffee046608111d729bf30ac41f8be1f2c05b643a9186c79e0",
+      "mime": "image/png",
+      "width": 32,
+      "height": 32,
+      "bytes": 1246
+    },
+    "favicon-48.png": {
+      "sha256": "c8ed5baca849e91636a501339cd3ccbc7daf4fc31b1fe89316972b066f3bd052",
+      "mime": "image/png",
+      "width": 48,
+      "height": 48,
+      "bytes": 1785
+    },
+    "favicon-256.png": {
+      "sha256": "5cc69c0df616f30ae27a7b5ae884e0db717213337cc8fe35f7ba02852e1ead8b",
+      "mime": "image/png",
+      "width": 256,
+      "height": 256,
+      "bytes": 9580
+    },
     "favicon.ico": {
-      "sha256": "f56974a8866b9e025641f1a7ee9fd7b36ef3fb680f8fe0c90f827fdb0914af12",
+      "sha256": "68855e42fedf03ecb9688eab9d7be9275f2a129baeb263b2e41ae28880d0a701",
       "mime": "image/x-icon",
       "sizes": [
         "16x16",
@@ -80,7 +112,7 @@
         "48x48",
         "256x256"
       ],
-      "bytes": 18444
+      "bytes": 13318
     },
     "icon-dark-16.png": {
       "sha256": "0e501f24403ad52606a70852d2e1d3a559213facbe5bd92fb3df3f5808f46f77",
