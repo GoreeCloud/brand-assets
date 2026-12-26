@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="GoreeCloud Clock">
+  <defs>
+    <mask id="gap" maskUnits="userSpaceOnUse" x="0" y="0" width="128" height="128"><rect width="128" height="128" fill="#FFFFFF"/><circle cx="64" cy="69" r="42" fill="#000000"/></mask>
+    <mask id="hands" maskUnits="userSpaceOnUse" x="0" y="0" width="128" height="128"><rect width="128" height="128" fill="#FFFFFF"/><path d="M64 47V69L79 78" fill="none" stroke="#000000" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/></mask>
+  </defs>
+  <g mask="url(#gap)">
+    <path d="M42 96L33 108M86 96L95 108" fill="none" stroke="#2B0F1A" stroke-width="9" stroke-linecap="round"/>
+    <circle cx="38" cy="37" r="18" fill="#2B0F1A"/>
+    <circle cx="90" cy="37" r="18" fill="#2B0F1A"/>
+  </g>
+  <circle cx="64" cy="69" r="36" fill="#2B0F1A" mask="url(#hands)"/>
+</svg>

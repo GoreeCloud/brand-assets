@@ -64,9 +64,13 @@ The [official Home icon](products/home/README.md), One Big Switch, was approved 
 
 The [official Gateway icon](products/gateway/README.md), One Server in Front, was approved by the founder on December 26, 2026, with a dark, a light and a one-color version and rasters. No app uses it yet, and external artwork rights remain separate.
 
+## GoreeCloud Clock
+
+The [official Clock icon](products/clock/README.md), Twin bells, was approved by the founder on December 26, 2026, with a dark, a light and a one-color version and rasters. The app is not built yet, and external artwork rights remain separate.
+
 ## GoreeCloud Work
 
-The [official Work icon](products/work/README.md), The Planner, was approved by the founder on December 26, 2026, with rasters. Its dark, light and one-color versions are drawn and wait for approval. No app uses it yet, and external artwork rights remain separate.
+The [official Work icon](products/work/README.md), The Planner, was approved by the founder on December 26, 2026, with a dark, a light and a one-color version and rasters. Work's sign-in page uses the standard version; Work is not deployed. External artwork rights remain separate.
 
 ## GoreeCloud Context
 
