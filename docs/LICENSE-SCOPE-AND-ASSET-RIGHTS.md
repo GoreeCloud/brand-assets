@@ -34,7 +34,7 @@ The [per-file rights manifest](ASSET-RIGHTS-MANIFEST.json) provides a source-pin
 
 This mapping is **group-level** and based on inspected current-source evidence. Before public art licensing, inventory each relevant source and generated derivative, confirm creator/rightsholder authority, check inherited licenses, font/image/stock provenance, attribution, and relevant existing consumer distribution terms. A root software license is insufficient proof that those checks are complete.
 
-Dialer-specific provenance: see [approved launcher identity](../products/dialer/README.md). The upstream Google Material Icons phone design is Apache-2.0; the composite artwork has no additional public grant here.
+Dialer-specific provenance: see the [approved icon](../products/dialer/README.md). It is original since December 25, 2026. The earlier icon used the Google Material Icons phone design (Apache-2.0) and is only in this repository's history.
 
 ## Next rights decisions
 
