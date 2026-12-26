@@ -12,6 +12,8 @@ const PNG_SIGNATURE=Buffer.from('89504e470d0a1a0a','hex');
 const hash=buffer=>createHash('sha256').update(buffer).digest('hex');
 const gitBlobId=bytes=>createHash('sha1').update('blob '+bytes.length).update(Buffer.from([0])).update(bytes).digest('hex');
 const VERSIONS={'vault-passkey':['dark','light'],'mail':['dark','light'],'dav-connect':['dark','light'],'context':['dark','light'],'identity':['dark','light'],'identity-admin':['dark','light'],'apk-installer':['dark','light'],'memos':['dark','light'],'support':['dark','light'],'support-desk':['dark','light'],'support-report':['dark','light'],'gallery':['dark','light'],'home':['dark','light'],'files':['dark','light'],'terminal':['dark','light'],'clock':['dark','light'],'gateway':['dark','light'],'work':['dark','light'],'vpn':['dark','light'],'dispatch':['dark','light']};
+// Products whose approved favicon is a simpler drawing than the app icon.
+const OWN_FAVICON=['vpn'];
 let checked=0;
 for(const product of ['gc-ui','search','music','notify','photos','messenger','browser-mobile','notes','drive','context','ai','identity','identity-admin','commander','open-sync','vault','vault-passkey','codi','interactive-ui','backup','dav','dav-connect','goreeshield','spaces','browser','github-access','mail','apk-installer','memos','support','support-desk','support-report','gallery','home','files','terminal','gateway','clock','work','vpn','dispatch']){
  const folder=new URL('../products/'+product+'/',import.meta.url);
@@ -21,7 +23,7 @@ for(const product of ['gc-ui','search','music','notify','photos','messenger','br
  assert.equal(manifest.product,product);
  const source=await readFile(new URL('app-icon.svg',folder));
  assert.equal(manifest.source_git_blob_sha,gitBlobId(source));
- assert.equal(Object.keys(manifest.files).length,(product==='browser-mobile'?11:9)+(VERSIONS[product]??[]).length*SIZES.length);
+ assert.equal(Object.keys(manifest.files).length,(product==='browser-mobile'?11:9)+(VERSIONS[product]??[]).length*SIZES.length+(OWN_FAVICON.includes(product)?ICO_SIZES.length:0));
  const pngs=new Map();
  for(const size of SIZES){
    const name='icon-'+size+'.png';
@@ -77,6 +79,29 @@ for(const product of ['gc-ui','search','music','notify','photos','messenger','br
      checked++;
    }
  }
+ let icoPngs=pngs;
+ if(OWN_FAVICON.includes(product)){
+   const drawing=await readFile(new URL('favicon.svg',folder));
+   assert.equal(manifest.favicon.source_git_blob_sha,gitBlobId(drawing));
+   icoPngs=new Map();
+   for(const size of ICO_SIZES){
+     const name='favicon-'+size+'.png';
+     const bytes=await readFile(new URL(name,raster));
+     const spec=manifest.files[name];
+     const meta=await sharp(bytes).metadata();
+     assert.equal(meta.format,'png');
+     assert.equal(meta.width,size);
+     assert.equal(meta.height,size);
+     assert.equal(spec.width,size);
+     assert.equal(spec.height,size);
+     assert.equal(spec.mime,'image/png');
+     assert.equal(spec.bytes,bytes.length);
+     assert.equal(spec.sha256,hash(bytes));
+     assert.ok(!bytes.equals(pngs.get(size)),name+' is the standard icon');
+     icoPngs.set(size,bytes);
+     checked++;
+   }
+ }
  const ico=await readFile(new URL('favicon.ico',raster));
  const icoSpec=manifest.files['favicon.ico'];
  assert.equal(icoSpec.sha256,hash(ico));
@@ -91,7 +116,7 @@ for(const product of ['gc-ui','search','music','notify','photos','messenger','br
    assert.equal(ico[at+1]||256,size);
    assert.equal(ico.readUInt16LE(at+6),32);
    const length=ico.readUInt32LE(at+8),offset=ico.readUInt32LE(at+12);
-   assert.ok(ico.subarray(offset,offset+length).equals(pngs.get(size)));
+   assert.ok(ico.subarray(offset,offset+length).equals(icoPngs.get(size)));
  }
  checked++;
 }
