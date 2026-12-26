@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="GoreeCloud Dialer, dark">
+    <rect width="128" height="128" rx="30" fill="#0E1A1C"/>
+    <circle cx="64" cy="64" r="49" fill="#8BE7F1"/>
+    <circle cx="98.5" cy="64.0" r="7.4" fill="#0B343B"/>
+    <circle cx="93.9" cy="46.8" r="7.4" fill="#0B343B"/>
+    <circle cx="81.2" cy="34.1" r="7.4" fill="#0B343B"/>
+    <circle cx="64.0" cy="29.5" r="7.4" fill="#FFB938"/>
+    <circle cx="46.8" cy="34.1" r="7.4" fill="#0B343B"/>
+    <circle cx="34.1" cy="46.8" r="7.4" fill="#0B343B"/>
+    <circle cx="29.5" cy="64.0" r="7.4" fill="#0B343B"/>
+    <circle cx="34.1" cy="81.2" r="7.4" fill="#0B343B"/>
+    <circle cx="46.7" cy="93.9" r="7.4" fill="#0B343B"/>
+    <circle cx="64.0" cy="98.5" r="7.4" fill="#0B343B"/>
+    <path d="M84.5 84.5L99.4 99.4" stroke="#FFB938" stroke-width="9" stroke-linecap="round"/>
+    <circle cx="64" cy="64" r="17.5" fill="#0E1A1C"/>
+    <g transform="translate(64 65) rotate(-135) scale(.25) translate(-64 -46)"><path d="M20 56C20 36 40 25 64 25s44 11 44 31v5a7 7 0 0 1-7 7H86a7 7 0 0 1-7-7v-7c-4-2-9.5-3-15-3s-11 1-15 3v7a7 7 0 0 1-7 7H27a7 7 0 0 1-7-7z" fill="#D7FAFF"/></g>
+</svg>
