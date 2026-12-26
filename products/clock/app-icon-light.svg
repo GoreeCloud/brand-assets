@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="GoreeCloud Clock">
+  <rect width="128" height="128" rx="30" fill="#FFE3EB"/>
+  <path d="M42 96L33 108M86 96L95 108" fill="none" stroke="#B3134F" stroke-width="9" stroke-linecap="round"/>
+  <circle cx="38" cy="37" r="18" fill="#D98200"/>
+  <circle cx="90" cy="37" r="18" fill="#D98200"/>
+  <circle cx="64" cy="69" r="42" fill="#FFE3EB"/>
+  <circle cx="64" cy="69" r="36" fill="#B3134F"/>
+  <path d="M64 47V69L79 78" fill="none" stroke="#FFF4F0" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
