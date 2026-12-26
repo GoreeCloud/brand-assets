@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="GoreeCloud Dispatch">
+  <clipPath id="dispatch-app-icon-light-tile">
+    <rect x="4" y="4" width="120" height="120" rx="30"/></clipPath>
+  <rect x="4" y="4" width="120" height="120" rx="30" fill="#FFF3E2"/>
+  <g clip-path="url(#dispatch-app-icon-light-tile)">
+    <g transform="rotate(-15 64 190) translate(64 73)">
+      <rect x="-24" y="-29" width="48" height="58" rx="13" fill="#F28322"/>
+      <path d="M-14 -17L-3 -10.5L-14 -4Z" fill="#FFF3E2" stroke="#FFF3E2" stroke-width="5" stroke-linejoin="round"/>
+    </g>
+    <g transform="rotate(15 64 190) translate(64 73)">
+      <rect x="-24" y="-29" width="48" height="58" rx="13" fill="#2F9E8B"/>
+      <circle cx="11" cy="-12" r="7" fill="none" stroke="#FFF3E2" stroke-width="5.5"/>
+    </g>
+    <g transform="translate(64 60)">
+      <rect x="-32" y="-40" width="64" height="80" rx="19" fill="#FFF3E2"/>
+      <rect x="-27" y="-35" width="54" height="70" rx="14.5" fill="#4A2818"/>
+      <g transform="rotate(-45) scale(1.02)" fill="none" stroke="#FFF3E2" stroke-width="6.4" stroke-linecap="round">
+        <path d="M-5 -8.5H-12.5A8.5 8.5 0 0 0 -12.5 8.5H-5"/>
+        <path d="M5 -8.5H12.5A8.5 8.5 0 0 1 12.5 8.5H5"/>
+        <path d="M-8 0H8"/>
+      </g>
+    </g>
+  </g>
+</svg>
