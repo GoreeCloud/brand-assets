@@ -17,7 +17,7 @@ const OWN_FAVICON=['vpn','sync','drive','family'];
 // Products with two finished Android layers.
 const ANDROID=['browser-mobile','drive'];
 let checked=0;
-for(const product of ['gc-ui','search','music','notify','photos','messenger','browser-mobile','notes','drive','context','ai','identity','identity-admin','commander','open-sync','vault','vault-passkey','codi','interactive-ui','backup','dav','dav-connect','dav-admin','goreeshield','spaces','browser','github-access','mail','apk-installer','memos','support','support-desk','support-report','gallery','home','files','terminal','gateway','clock','work','vpn','sync','dispatch','family','dialer','lite-browser','app-store']){
+for(const product of ['gc-ui','search','music','notify','photos','messenger','browser-mobile','notes','drive','context','ai','identity','identity-admin','commander','open-sync','vault','vault-passkey','codi','interactive-ui','backup','dav','dav-connect','dav-admin','goreeshield','spaces','browser','github-access','mail','apk-installer','memos','support','support-desk','support-report','gallery','home','files','terminal','gateway','clock','work','vpn','sync','dispatch','family','dialer','lite-browser','app-store','shade']){
  const folder=new URL('../products/'+product+'/',import.meta.url);
  const raster=new URL('raster/',folder);
  const manifest=JSON.parse(await readFile(new URL('asset-index.json',raster),'utf8'));

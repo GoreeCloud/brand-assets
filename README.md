@@ -114,6 +114,8 @@ The [official DAV icon](products/dav/README.md), Kept on one ring, was approved 
 
 The [official DAV Connect icon](products/dav-connect/README.md), The ring keeps turning, was approved by the founder on December 24, 2026. Its shapes and colors are preserved exactly, with rasters. The app is being built and does not exist yet.
 
+The [official Shade icon](products/shade/README.md), The blind, was approved by the founder on December 26, 2026. Its shapes and colors are preserved exactly, with rasters. The app does not exist yet.
+
 The [official DAV Admin icon](products/dav-admin/README.md), The key ring, was approved by the founder on December 26, 2026. Its shapes and colors are preserved exactly, with dark, light and one-color versions and rasters. The app is being built and does not exist yet.
 
 ## GoreeCloud Backup

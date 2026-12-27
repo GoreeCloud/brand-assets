@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "scope": "All tracked raster/vector visual assets under brand/ and products/ at this revision; source integrity only, not a license grant",
-  "review_note": "The root Apache-2.0 license grants rights to original GoreeCloud code/docs, not automatically to these 1157 visual assets. Graphic rights must be decided and recorded individually before external reuse; trademarks remain separate. Update this list if any visual file is added, renamed, removed or edited.",
+  "review_note": "The root Apache-2.0 license grants rights to original GoreeCloud code/docs, not automatically to these 1168 visual assets. Graphic rights must be decided and recorded individually before external reuse; trademarks remain separate. Update this list if any visual file is added, renamed, removed or edited.",
   "assets": [
     {
       "path": "brand/goreecloud/app-icon.svg",
@@ -8110,6 +8110,83 @@
     {
       "path": "products/family/raster/icon-light-64.png",
       "git_blob_sha1": "470a80d0feb03e2813f8c7bbca72552adb60c68c",
+      "source_group": "founder_approved_product_identity_derivative",
+      "external_artwork_license": null,
+      "review_state": "copyright_and_trademark_review_required"
+    },
+    {
+      "path": "products/shade/app-icon.svg",
+      "git_blob_sha1": "68ae1e788d853dc16549bf542baa488e2c33e965",
+      "source_group": "founder_approved_product_identity_derivative",
+      "external_artwork_license": null,
+      "review_state": "copyright_and_trademark_review_required"
+    },
+    {
+      "path": "products/shade/favicon.svg",
+      "git_blob_sha1": "68ae1e788d853dc16549bf542baa488e2c33e965",
+      "source_group": "founder_approved_product_identity_derivative",
+      "external_artwork_license": null,
+      "review_state": "copyright_and_trademark_review_required"
+    },
+    {
+      "path": "products/shade/raster/favicon.ico",
+      "git_blob_sha1": "8724c7de8dbb2bd37ecf4c8cc4b47af6e34b38ca",
+      "source_group": "founder_approved_product_identity_derivative",
+      "external_artwork_license": null,
+      "review_state": "copyright_and_trademark_review_required"
+    },
+    {
+      "path": "products/shade/raster/icon-128.png",
+      "git_blob_sha1": "7375c3a8e4fe9ba84dd184c8baf88bcc39350812",
+      "source_group": "founder_approved_product_identity_derivative",
+      "external_artwork_license": null,
+      "review_state": "copyright_and_trademark_review_required"
+    },
+    {
+      "path": "products/shade/raster/icon-16.png",
+      "git_blob_sha1": "56681580518c8397d4dc7bd4886f238dc76c9be5",
+      "source_group": "founder_approved_product_identity_derivative",
+      "external_artwork_license": null,
+      "review_state": "copyright_and_trademark_review_required"
+    },
+    {
+      "path": "products/shade/raster/icon-192.png",
+      "git_blob_sha1": "a6f1622008174781bd7a6e1d28075b0550887726",
+      "source_group": "founder_approved_product_identity_derivative",
+      "external_artwork_license": null,
+      "review_state": "copyright_and_trademark_review_required"
+    },
+    {
+      "path": "products/shade/raster/icon-256.png",
+      "git_blob_sha1": "8c16372d83280cbb0c481648d6ba9f50cf77ac76",
+      "source_group": "founder_approved_product_identity_derivative",
+      "external_artwork_license": null,
+      "review_state": "copyright_and_trademark_review_required"
+    },
+    {
+      "path": "products/shade/raster/icon-32.png",
+      "git_blob_sha1": "ab45186e96fff75bb04115e19142be6b98284467",
+      "source_group": "founder_approved_product_identity_derivative",
+      "external_artwork_license": null,
+      "review_state": "copyright_and_trademark_review_required"
+    },
+    {
+      "path": "products/shade/raster/icon-48.png",
+      "git_blob_sha1": "24932a6d6914adb0a48fa4f64b8d85fbe97dc9f6",
+      "source_group": "founder_approved_product_identity_derivative",
+      "external_artwork_license": null,
+      "review_state": "copyright_and_trademark_review_required"
+    },
+    {
+      "path": "products/shade/raster/icon-512.png",
+      "git_blob_sha1": "3df9ec9a0617a5e81a268b979c6fb3595094379d",
+      "source_group": "founder_approved_product_identity_derivative",
+      "external_artwork_license": null,
+      "review_state": "copyright_and_trademark_review_required"
+    },
+    {
+      "path": "products/shade/raster/icon-64.png",
+      "git_blob_sha1": "36e799d636307be5f16f96ab2083f6586f154ef9",
       "source_group": "founder_approved_product_identity_derivative",
       "external_artwork_license": null,
       "review_state": "copyright_and_trademark_review_required"
