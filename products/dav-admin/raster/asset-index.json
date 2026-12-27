@@ -7,6 +7,10 @@
     "dark": {
       "source": "../app-icon-dark.svg",
       "source_git_blob_sha": "08c399ca5c461935a5d978ab3a62f4bc10efeabd"
+    },
+    "yellow": {
+      "source": "../app-icon-yellow.svg",
+      "source_git_blob_sha": "5054259fe4d65e16817ef200a458c14a912fcc4f"
     }
   },
   "generator": "npm run icons:build (sharp 0.35.5)",
@@ -133,6 +137,62 @@
       "width": 512,
       "height": 512,
       "bytes": 19101
+    },
+    "icon-yellow-16.png": {
+      "sha256": "524dd141560902ce764dced2739d2e16609cfe7f1c5bd49611141eea3a051682",
+      "mime": "image/png",
+      "width": 16,
+      "height": 16,
+      "bytes": 554
+    },
+    "icon-yellow-32.png": {
+      "sha256": "7564daf78d4eaccfda2a4a43a1212b03d71b73b5cccd2b9e6d9db24afeb07cd9",
+      "mime": "image/png",
+      "width": 32,
+      "height": 32,
+      "bytes": 1125
+    },
+    "icon-yellow-48.png": {
+      "sha256": "d93a11ff89be1678036736a339e00cb59891197ae78d0c9ce734a6845e3fc65a",
+      "mime": "image/png",
+      "width": 48,
+      "height": 48,
+      "bytes": 1655
+    },
+    "icon-yellow-64.png": {
+      "sha256": "916cbef170c30f4eac2e156216b428ae35b77e90f3b93ad02d2ddf1374b6233f",
+      "mime": "image/png",
+      "width": 64,
+      "height": 64,
+      "bytes": 2200
+    },
+    "icon-yellow-128.png": {
+      "sha256": "dc0ab293c0ee304f44ec4d5a99c05156ae7fe02f11074336524ea5bcc85c643a",
+      "mime": "image/png",
+      "width": 128,
+      "height": 128,
+      "bytes": 4228
+    },
+    "icon-yellow-192.png": {
+      "sha256": "f217d1ea6406ff64b4e13a9d7b1c6b184825a603926fa261a1fcd4d97f9146ff",
+      "mime": "image/png",
+      "width": 192,
+      "height": 192,
+      "bytes": 6443
+    },
+    "icon-yellow-256.png": {
+      "sha256": "8d1042b7b6c1c36809457f9fba9c6dba6acdb7b8de26ad3c2c204f9358da94f5",
+      "mime": "image/png",
+      "width": 256,
+      "height": 256,
+      "bytes": 8760
+    },
+    "icon-yellow-512.png": {
+      "sha256": "e6032533bca9db22121c83b77f75deec9dc705be1f70e24ca304cd22b7ecf411",
+      "mime": "image/png",
+      "width": 512,
+      "height": 512,
+      "bytes": 19346
     }
   }
 }
