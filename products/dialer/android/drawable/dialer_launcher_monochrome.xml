@@ -1,14 +1,23 @@
 <vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
     <!-- The approved one-color drawing. Android gives it the color of the phone's theme. -->
     <group android:scaleX="0.5625" android:scaleY="0.5625" android:translateX="18" android:translateY="18">
-        <group>
-            <clip-path android:pathData="M15.0,64.0a49,49 0 1,0 98,0a49,49 0 1,0 -98,0z"/>
-            <path android:fillColor="#FFFFFFFF" android:fillType="evenOdd" android:pathData="M10,10H118V118H10zM91.1,64.0a7.4,7.4 0 1,0 14.8,0a7.4,7.4 0 1,0 -14.8,0zM86.5,46.8a7.4,7.4 0 1,0 14.8,0a7.4,7.4 0 1,0 -14.8,0zM73.8,34.1a7.4,7.4 0 1,0 14.8,0a7.4,7.4 0 1,0 -14.8,0zM56.6,29.5a7.4,7.4 0 1,0 14.8,0a7.4,7.4 0 1,0 -14.8,0zM39.4,34.1a7.4,7.4 0 1,0 14.8,0a7.4,7.4 0 1,0 -14.8,0zM26.7,46.8a7.4,7.4 0 1,0 14.8,0a7.4,7.4 0 1,0 -14.8,0zM22.1,64.0a7.4,7.4 0 1,0 14.8,0a7.4,7.4 0 1,0 -14.8,0zM26.7,81.2a7.4,7.4 0 1,0 14.8,0a7.4,7.4 0 1,0 -14.8,0zM39.3,93.9a7.4,7.4 0 1,0 14.8,0a7.4,7.4 0 1,0 -14.8,0zM56.6,98.5a7.4,7.4 0 1,0 14.8,0a7.4,7.4 0 1,0 -14.8,0zM46.5,64.0a17.5,17.5 0 1,0 35,0a17.5,17.5 0 1,0 -35,0zM89.80,79.20L104.70,94.10A7.5,7.5 0 0,1 94.10,104.70L79.20,89.80A7.5,7.5 0 0,1 89.80,79.20z"/>
-        </group>
-        <path android:fillColor="#FFFFFFFF" android:pathData="M59.8,29.5a4.2,4.2 0 1,0 8.4,0a4.2,4.2 0 1,0 -8.4,0z"/>
-        <path android:strokeColor="#FFFFFFFF" android:strokeWidth="8" android:strokeLineCap="round" android:pathData="M84.5,84.5L99.4,99.4"/>
-        <group android:pivotX="64" android:pivotY="46" android:scaleX="0.25" android:scaleY="0.25" android:rotation="-135" android:translateY="19">
-            <path android:fillColor="#FFFFFFFF" android:pathData="M20 56C20 36 40 25 64 25s44 11 44 31v5a7 7 0 0 1-7 7H86a7 7 0 0 1-7-7v-7c-4-2-9.5-3-15-3s-11 1-15 3v7a7 7 0 0 1-7 7H27a7 7 0 0 1-7-7z"/>
+        <group android:scaleX="0.88" android:scaleY="0.88" android:translateX="5.92" android:translateY="5.92">
+            <group android:pivotX="82" android:pivotY="70" android:rotation="10">
+                <group>
+                    <!-- Everything but the front phone and the gap around it. -->
+                    <clip-path android:pathData="M-60,-60H200V200H-60zM66,17A20,20 0 0 0 46,37V107A20,20 0 0 0 66,127H94A20,20 0 0 0 114,107V37A20,20 0 0 0 94,17z"/>
+                    <group android:pivotX="82" android:pivotY="70" android:rotation="-10">
+                        <group android:pivotX="50" android:pivotY="60" android:rotation="-14">
+                            <path android:fillColor="#FFFFFFFF" android:fillType="evenOdd" android:pathData="M35,14H59A16,16 0 0 1 75,30V96A16,16 0 0 1 59,112H35A16,16 0 0 1 19,96V30A16,16 0 0 1 35,14zM29,30a6,6 0 1,0 12,0a6,6 0 1,0 -12,0zM41,42a6,6 0 1,0 12,0a6,6 0 1,0 -12,0z"/>
+                        </group>
+                    </group>
+                </group>
+                <path android:fillColor="#FFFFFFFF" android:fillType="evenOdd" android:pathData="M67,21H93A17,17 0 0 1 110,38V106A17,17 0 0 1 93,123H67A17,17 0 0 1 50,106V38A17,17 0 0 1 67,21zM68,27.5H92A11.5,11.5 0 0 1 103.5,39V105A11.5,11.5 0 0 1 92,116.5H68A11.5,11.5 0 0 1 56.5,105V39A11.5,11.5 0 0 1 68,27.5z"/>
+                <path android:fillColor="#FFFFFFFF" android:pathData="M74,32H86A3,3 0 0 1 89,35V35A3,3 0 0 1 86,38H74A3,3 0 0 1 71,35V35A3,3 0 0 1 74,32z"/>
+                <group android:pivotX="64" android:pivotY="46" android:scaleX="0.42" android:scaleY="0.42" android:rotation="-135" android:translateX="16" android:translateY="31">
+                    <path android:fillColor="#FFFFFFFF" android:pathData="M20 56C20 36 40 25 64 25s44 11 44 31v5a7 7 0 0 1-7 7H86a7 7 0 0 1-7-7v-7c-4-2-9.5-3-15-3s-11 1-15 3v7a7 7 0 0 1-7 7H27a7 7 0 0 1-7-7z"/>
+                </group>
+            </group>
         </group>
     </group>
 </vector>

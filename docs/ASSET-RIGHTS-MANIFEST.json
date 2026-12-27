@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "scope": "All tracked raster/vector visual assets under brand/ and products/ at this revision; source integrity only, not a license grant",
-  "review_note": "The root Apache-2.0 license grants rights to original GoreeCloud code/docs, not automatically to these 1102 visual assets. Graphic rights must be decided and recorded individually before external reuse; trademarks remain separate. Update this list if any visual file is added, renamed, removed or edited.",
+  "review_note": "The root Apache-2.0 license grants rights to original GoreeCloud code/docs, not automatically to these 1157 visual assets. Graphic rights must be decided and recorded individually before external reuse; trademarks remain separate. Update this list if any visual file is added, renamed, removed or edited.",
   "assets": [
     {
       "path": "brand/goreecloud/app-icon.svg",
@@ -395,35 +395,210 @@
     },
     {
       "path": "products/dialer/app-icon.svg",
-      "git_blob_sha1": "5969bb8f86ab056a3dd4fb3d4a2fba34119a3685",
+      "git_blob_sha1": "a4c69f81c08012dd17c5f1ea24ecf08373c9cfec",
       "source_group": "founder_approved_product_identity_derivative",
       "external_artwork_license": null,
       "review_state": "copyright_and_trademark_review_required"
     },
     {
       "path": "products/dialer/app-icon-dark.svg",
-      "git_blob_sha1": "8b6d4f8891ab6c58c8d0ba06fffd009c1be7a484",
+      "git_blob_sha1": "680bbe06e9830eaf3addd98517a00705dd0a40ed",
       "source_group": "founder_approved_product_identity_derivative",
       "external_artwork_license": null,
       "review_state": "copyright_and_trademark_review_required"
     },
     {
       "path": "products/dialer/app-icon-light.svg",
-      "git_blob_sha1": "ee9b61b75db844f210174b29ad5e6e7c00f2f6dd",
+      "git_blob_sha1": "d9ddbda3cecce18b78d9635a687d6338de5883e5",
       "source_group": "founder_approved_product_identity_derivative",
       "external_artwork_license": null,
       "review_state": "copyright_and_trademark_review_required"
     },
     {
       "path": "products/dialer/monochrome.svg",
-      "git_blob_sha1": "d92813d8d63f550e3745e6bfa42bbb8c5094b177",
+      "git_blob_sha1": "93069f41d364a418163597100ec39274d28d1339",
       "source_group": "founder_approved_product_identity_derivative",
       "external_artwork_license": null,
       "review_state": "copyright_and_trademark_review_required"
     },
     {
       "path": "products/dialer/favicon.svg",
-      "git_blob_sha1": "5969bb8f86ab056a3dd4fb3d4a2fba34119a3685",
+      "git_blob_sha1": "a4c69f81c08012dd17c5f1ea24ecf08373c9cfec",
+      "source_group": "founder_approved_product_identity_derivative",
+      "external_artwork_license": null,
+      "review_state": "copyright_and_trademark_review_required"
+    },
+    {
+      "path": "products/dialer/raster/favicon.ico",
+      "git_blob_sha1": "948458b0c85fc285c3aad0a93510de7521b95f6c",
+      "source_group": "founder_approved_product_identity_derivative",
+      "external_artwork_license": null,
+      "review_state": "copyright_and_trademark_review_required"
+    },
+    {
+      "path": "products/dialer/raster/icon-128.png",
+      "git_blob_sha1": "5e7a460b61dd3a9db2ad6648ee6b408bc483d327",
+      "source_group": "founder_approved_product_identity_derivative",
+      "external_artwork_license": null,
+      "review_state": "copyright_and_trademark_review_required"
+    },
+    {
+      "path": "products/dialer/raster/icon-16.png",
+      "git_blob_sha1": "c903537a2bdb4be106d4a6801f466ec0999f7348",
+      "source_group": "founder_approved_product_identity_derivative",
+      "external_artwork_license": null,
+      "review_state": "copyright_and_trademark_review_required"
+    },
+    {
+      "path": "products/dialer/raster/icon-192.png",
+      "git_blob_sha1": "3c12b1ca86b3c897462a2e2253fe90f7963d7b9a",
+      "source_group": "founder_approved_product_identity_derivative",
+      "external_artwork_license": null,
+      "review_state": "copyright_and_trademark_review_required"
+    },
+    {
+      "path": "products/dialer/raster/icon-256.png",
+      "git_blob_sha1": "c22b15ca4ce923ad3cfe892f2f95607230982d90",
+      "source_group": "founder_approved_product_identity_derivative",
+      "external_artwork_license": null,
+      "review_state": "copyright_and_trademark_review_required"
+    },
+    {
+      "path": "products/dialer/raster/icon-32.png",
+      "git_blob_sha1": "11e60c0491e97d1557421044dcec369a46001da0",
+      "source_group": "founder_approved_product_identity_derivative",
+      "external_artwork_license": null,
+      "review_state": "copyright_and_trademark_review_required"
+    },
+    {
+      "path": "products/dialer/raster/icon-48.png",
+      "git_blob_sha1": "76b5d4f0162b4f2f371c838ab725cbe641b3a4fd",
+      "source_group": "founder_approved_product_identity_derivative",
+      "external_artwork_license": null,
+      "review_state": "copyright_and_trademark_review_required"
+    },
+    {
+      "path": "products/dialer/raster/icon-512.png",
+      "git_blob_sha1": "679813f23b05d24e1d5cd602eea635d325ef92b2",
+      "source_group": "founder_approved_product_identity_derivative",
+      "external_artwork_license": null,
+      "review_state": "copyright_and_trademark_review_required"
+    },
+    {
+      "path": "products/dialer/raster/icon-64.png",
+      "git_blob_sha1": "f9b982d0ba22a22ea0d6ab94f0b58fd75c8bed81",
+      "source_group": "founder_approved_product_identity_derivative",
+      "external_artwork_license": null,
+      "review_state": "copyright_and_trademark_review_required"
+    },
+    {
+      "path": "products/dialer/raster/icon-dark-128.png",
+      "git_blob_sha1": "c3f92dd2207648935cefa867b054f5ed2ee6aeb5",
+      "source_group": "founder_approved_product_identity_derivative",
+      "external_artwork_license": null,
+      "review_state": "copyright_and_trademark_review_required"
+    },
+    {
+      "path": "products/dialer/raster/icon-dark-16.png",
+      "git_blob_sha1": "2535e991a8956367ae4b8c0185584fafc65c8aa1",
+      "source_group": "founder_approved_product_identity_derivative",
+      "external_artwork_license": null,
+      "review_state": "copyright_and_trademark_review_required"
+    },
+    {
+      "path": "products/dialer/raster/icon-dark-192.png",
+      "git_blob_sha1": "b67b08059abb499c9a7378601796c640885c639a",
+      "source_group": "founder_approved_product_identity_derivative",
+      "external_artwork_license": null,
+      "review_state": "copyright_and_trademark_review_required"
+    },
+    {
+      "path": "products/dialer/raster/icon-dark-256.png",
+      "git_blob_sha1": "e230c57b4b312e0ae3eacfcba98699427da7996a",
+      "source_group": "founder_approved_product_identity_derivative",
+      "external_artwork_license": null,
+      "review_state": "copyright_and_trademark_review_required"
+    },
+    {
+      "path": "products/dialer/raster/icon-dark-32.png",
+      "git_blob_sha1": "17b929c93f9311a9add77a698fd7ae335c000f41",
+      "source_group": "founder_approved_product_identity_derivative",
+      "external_artwork_license": null,
+      "review_state": "copyright_and_trademark_review_required"
+    },
+    {
+      "path": "products/dialer/raster/icon-dark-48.png",
+      "git_blob_sha1": "41a0383ec6506f5845ba27393249a75e492281c0",
+      "source_group": "founder_approved_product_identity_derivative",
+      "external_artwork_license": null,
+      "review_state": "copyright_and_trademark_review_required"
+    },
+    {
+      "path": "products/dialer/raster/icon-dark-512.png",
+      "git_blob_sha1": "0a6dbf329ae8f753bbcccb285f365360c65734e1",
+      "source_group": "founder_approved_product_identity_derivative",
+      "external_artwork_license": null,
+      "review_state": "copyright_and_trademark_review_required"
+    },
+    {
+      "path": "products/dialer/raster/icon-dark-64.png",
+      "git_blob_sha1": "89a1854f1f6e0e681255bed2ed18844d369a0236",
+      "source_group": "founder_approved_product_identity_derivative",
+      "external_artwork_license": null,
+      "review_state": "copyright_and_trademark_review_required"
+    },
+    {
+      "path": "products/dialer/raster/icon-light-128.png",
+      "git_blob_sha1": "6ead1700325a74e7777f6fd4df250f9afe313095",
+      "source_group": "founder_approved_product_identity_derivative",
+      "external_artwork_license": null,
+      "review_state": "copyright_and_trademark_review_required"
+    },
+    {
+      "path": "products/dialer/raster/icon-light-16.png",
+      "git_blob_sha1": "fa8a1e4531f1f6c01b5e841305ce793f09cd7fa3",
+      "source_group": "founder_approved_product_identity_derivative",
+      "external_artwork_license": null,
+      "review_state": "copyright_and_trademark_review_required"
+    },
+    {
+      "path": "products/dialer/raster/icon-light-192.png",
+      "git_blob_sha1": "5e762d22fb84ea34f5ddff88c2903ec65c092dbf",
+      "source_group": "founder_approved_product_identity_derivative",
+      "external_artwork_license": null,
+      "review_state": "copyright_and_trademark_review_required"
+    },
+    {
+      "path": "products/dialer/raster/icon-light-256.png",
+      "git_blob_sha1": "d987b4911b80fe3e5d77c70a245f0027f1c378d3",
+      "source_group": "founder_approved_product_identity_derivative",
+      "external_artwork_license": null,
+      "review_state": "copyright_and_trademark_review_required"
+    },
+    {
+      "path": "products/dialer/raster/icon-light-32.png",
+      "git_blob_sha1": "b441e5e477f0ca436a608d84edc53b9048d4183d",
+      "source_group": "founder_approved_product_identity_derivative",
+      "external_artwork_license": null,
+      "review_state": "copyright_and_trademark_review_required"
+    },
+    {
+      "path": "products/dialer/raster/icon-light-48.png",
+      "git_blob_sha1": "db425a99276b55082f55453deae712a96cd85d69",
+      "source_group": "founder_approved_product_identity_derivative",
+      "external_artwork_license": null,
+      "review_state": "copyright_and_trademark_review_required"
+    },
+    {
+      "path": "products/dialer/raster/icon-light-512.png",
+      "git_blob_sha1": "6b5ee1bd6613ec77eba715930d68893edab9a69f",
+      "source_group": "founder_approved_product_identity_derivative",
+      "external_artwork_license": null,
+      "review_state": "copyright_and_trademark_review_required"
+    },
+    {
+      "path": "products/dialer/raster/icon-light-64.png",
+      "git_blob_sha1": "6b8caf51a9c066205ad665bddbdcb26e6e493f97",
       "source_group": "founder_approved_product_identity_derivative",
       "external_artwork_license": null,
       "review_state": "copyright_and_trademark_review_required"

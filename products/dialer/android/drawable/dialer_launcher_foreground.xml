@@ -1,13 +1,23 @@
 <vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
     <!-- The approved 128-unit drawing on the middle 72 of Android's 108 units. -->
     <group android:scaleX="0.5625" android:scaleY="0.5625" android:translateX="18" android:translateY="18">
-        <path android:fillColor="#F2FBFB" android:pathData="M15.0,64.0a49,49 0 1,0 98,0a49,49 0 1,0 -98,0z"/>
-        <path android:fillColor="#064D58" android:pathData="M91.1,64.0a7.4,7.4 0 1,0 14.8,0a7.4,7.4 0 1,0 -14.8,0zM86.5,46.8a7.4,7.4 0 1,0 14.8,0a7.4,7.4 0 1,0 -14.8,0zM73.8,34.1a7.4,7.4 0 1,0 14.8,0a7.4,7.4 0 1,0 -14.8,0zM39.4,34.1a7.4,7.4 0 1,0 14.8,0a7.4,7.4 0 1,0 -14.8,0zM26.7,46.8a7.4,7.4 0 1,0 14.8,0a7.4,7.4 0 1,0 -14.8,0zM22.1,64.0a7.4,7.4 0 1,0 14.8,0a7.4,7.4 0 1,0 -14.8,0zM26.7,81.2a7.4,7.4 0 1,0 14.8,0a7.4,7.4 0 1,0 -14.8,0zM39.3,93.9a7.4,7.4 0 1,0 14.8,0a7.4,7.4 0 1,0 -14.8,0zM56.6,98.5a7.4,7.4 0 1,0 14.8,0a7.4,7.4 0 1,0 -14.8,0z"/>
-        <path android:fillColor="#FFB938" android:pathData="M56.6,29.5a7.4,7.4 0 1,0 14.8,0a7.4,7.4 0 1,0 -14.8,0z"/>
-        <path android:strokeColor="#FFB938" android:strokeWidth="9" android:strokeLineCap="round" android:pathData="M84.5,84.5L99.4,99.4"/>
-        <path android:fillColor="#00697A" android:pathData="M46.5,64.0a17.5,17.5 0 1,0 35,0a17.5,17.5 0 1,0 -35,0z"/>
-        <group android:pivotX="64" android:pivotY="46" android:scaleX="0.25" android:scaleY="0.25" android:rotation="-135" android:translateY="19">
-            <path android:fillColor="#FFFFFF" android:pathData="M20 56C20 36 40 25 64 25s44 11 44 31v5a7 7 0 0 1-7 7H86a7 7 0 0 1-7-7v-7c-4-2-9.5-3-15-3s-11 1-15 3v7a7 7 0 0 1-7 7H27a7 7 0 0 1-7-7z"/>
+        <group android:scaleX="0.88" android:scaleY="0.88" android:translateX="5.92" android:translateY="5.92">
+            <group android:pivotX="50" android:pivotY="60" android:rotation="-14">
+                <path android:fillColor="#FFB938" android:pathData="M35,14H59A16,16 0 0 1 75,30V96A16,16 0 0 1 59,112H35A16,16 0 0 1 19,96V30A16,16 0 0 1 35,14z"/>
+                <path android:fillColor="#B97100" android:pathData="M34.5,20H42.5A9.5,9.5 0 0 1 52,29.5V37.5A9.5,9.5 0 0 1 42.5,47H34.5A9.5,9.5 0 0 1 25,37.5V29.5A9.5,9.5 0 0 1 34.5,20z"/>
+                <path android:fillColor="#FFE3AE" android:pathData="M28.2,28a4.8,4.8 0 1,0 9.6,0a4.8,4.8 0 1,0 -9.6,0zM39.2,39a4.8,4.8 0 1,0 9.6,0a4.8,4.8 0 1,0 -9.6,0z"/>
+            </group>
+            <group android:pivotX="82" android:pivotY="70" android:rotation="10">
+                <!-- The gap between the phones has the color of the background. -->
+                <path android:fillColor="#00697A" android:pathData="M66,17H94A20,20 0 0 1 114,37V107A20,20 0 0 1 94,127H66A20,20 0 0 1 46,107V37A20,20 0 0 1 66,17z"/>
+                <path android:fillColor="#F2FBFB" android:pathData="M67,21H93A17,17 0 0 1 110,38V106A17,17 0 0 1 93,123H67A17,17 0 0 1 50,106V38A17,17 0 0 1 67,21z"/>
+                <path android:fillColor="#064D58" android:pathData="M67.5,25.5H92.5A13,13 0 0 1 105.5,38.5V105.5A13,13 0 0 1 92.5,118.5H67.5A13,13 0 0 1 54.5,105.5V38.5A13,13 0 0 1 67.5,25.5z"/>
+                <path android:fillColor="#F2FBFB" android:pathData="M74.25,30H85.75A2.75,2.75 0 0 1 88.5,32.75V32.75A2.75,2.75 0 0 1 85.75,35.5H74.25A2.75,2.75 0 0 1 71.5,32.75V32.75A2.75,2.75 0 0 1 74.25,30z"/>
+                <path android:fillColor="#35C97A" android:pathData="M60,76a20,20 0 1,0 40,0a20,20 0 1,0 -40,0z"/>
+                <group android:pivotX="64" android:pivotY="46" android:scaleX="0.29" android:scaleY="0.29" android:rotation="-135" android:translateX="16" android:translateY="30">
+                    <path android:fillColor="#FFFFFF" android:pathData="M20 56C20 36 40 25 64 25s44 11 44 31v5a7 7 0 0 1-7 7H86a7 7 0 0 1-7-7v-7c-4-2-9.5-3-15-3s-11 1-15 3v7a7 7 0 0 1-7 7H27a7 7 0 0 1-7-7z"/>
+                </group>
+            </group>
         </group>
     </group>
 </vector>
