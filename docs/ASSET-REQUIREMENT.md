@@ -25,7 +25,7 @@ Use approved product icons and artwork from this repository first. When the rele
 
 Review launcher and package resources, native splash screens, web favicons/manifests, login, onboarding, documentation and other preview surfaces. Remove default marks from GoreeCloud-controlled surfaces without removing required third-party notices or modifying upstream framework internals unnecessarily.
 
-The canonical OpenCloud Directive.md §11 retains the December 1 official-icon gate for installation and deployment. Preview placeholders do not waive this gate, authorize external artwork redistribution, or establish release readiness. Create missing product-specific artwork and obtain required approval before installation/deployment. Actual packaging, rendering and consumer rollout require independent verification.
+The canonical GoreeCloud Drive `Directive.md` §11 retains the December 1 official-icon gate for installation and deployment. Preview placeholders do not waive this gate, authorize external artwork redistribution, or establish release readiness. Create missing product-specific artwork and obtain required approval before installation/deployment. Actual packaging, rendering and consumer rollout require independent verification.
 
 See [GoreeCloud Placeholders source candidates](../brand/placeholders/README.md) for provisional shared vectors and usage boundaries.
 
