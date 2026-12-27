@@ -42,6 +42,8 @@ const expected={
   'products/dav-connect/app-icon-dark.svg':'11a460b7a436d6e990569450cc2098894903aa9f',
   'products/dav-connect/app-icon-light.svg':'4b0c9bb2be1dfb3766db71133e2549f02b5404ef',
   'products/dav-connect/monochrome.svg':'41d2cd1e488db2b5ba97f9fe98751fe44b85920d',
+  'products/settings/app-icon.svg':'d002402a8060880b39c6e58b495a10cc5818bbfa',
+  'products/settings/favicon.svg':'d002402a8060880b39c6e58b495a10cc5818bbfa',
   'products/shade/app-icon.svg':'68ae1e788d853dc16549bf542baa488e2c33e965',
   'products/shade/favicon.svg':'68ae1e788d853dc16549bf542baa488e2c33e965',
   'products/dav-admin/app-icon.svg':'8bda0a64adfacfb6b36d3869cbfdb5853c3bf1f6',
