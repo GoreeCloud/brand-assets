@@ -33,6 +33,7 @@ As GoreeCloud's founder, I require real, traceable, officially branded app icons
 | GoreeCloud VPN | [VPN app icon](../products/vpn/app-icon.svg) | [VPN rasters](../products/vpn/raster/asset-index.json) |
 | GoreeCloud Dispatch | [Dispatch app icon](../products/dispatch/app-icon.svg) | [Dispatch rasters](../products/dispatch/raster/asset-index.json) |
 | GoreeCloud Family | [Family app icon](../products/family/app-icon.svg) | [Family rasters](../products/family/raster/asset-index.json) |
+| GoreeCloud Dialer | [Dialer app icon](../products/dialer/app-icon.svg) | [Dialer rasters](../products/dialer/raster/asset-index.json) |
 | GoreeCloud Gallery | [Gallery app icon](../products/gallery/app-icon.svg) | [Gallery rasters](../products/gallery/raster/asset-index.json) |
 | GoreeCloud Commander | [Commander app icon](../products/commander/app-icon.svg) | [Commander rasters](../products/commander/raster/asset-index.json) |
 | GoreeCloud Open Sync | [Open Sync app icon](../products/open-sync/app-icon.svg) | [Open Sync rasters](../products/open-sync/raster/asset-index.json) |
