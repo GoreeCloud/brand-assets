@@ -110,15 +110,15 @@ The [official Open Sync icon](products/open-sync/README.md), Same Switch, was ap
 
 ## GoreeCloud DAV
 
-The [official DAV icon](products/dav/README.md), Kept on one ring, was approved by the founder on December 23, 2026. Its shapes and colors are preserved exactly, with a one-color version and rasters. Nothing uses it yet, and external artwork rights remain separate.
+The [official DAV icon](products/dav/README.md), Kept on one ring, is white with yellow and black since the founder's approval of December 27, 2026. It has a dark and a one-color version and rasters. Nothing uses it yet. External artwork rights remain separate.
 
-The [official DAV Connect icon](products/dav-connect/README.md), The ring keeps turning, was approved by the founder on December 24, 2026. Its shapes and colors are preserved exactly, with rasters. The app is being built and does not exist yet.
+The [official DAV Connect icon](products/dav-connect/README.md), The ring keeps turning, is white with yellow and black since the founder's approval of December 27, 2026. It has a dark and a one-color version and rasters. The app is not released and still carries the earlier colors. External artwork rights remain separate.
 
 The [official Settings icon](products/settings/README.md), Two gears, was chosen by the founder on December 27, 2026. Its shapes and colors are preserved exactly, with rasters. The app does not exist yet.
 
 The [official Shade icon](products/shade/README.md), The blind, was approved by the founder on December 26, 2026. Its shapes and colors are preserved exactly, with rasters. The app does not exist yet.
 
-The [official DAV Admin icon](products/dav-admin/README.md), The key ring, was approved by the founder on December 26, 2026. Its shapes and colors are preserved exactly, with dark, light and one-color versions and rasters. The app is being built and does not exist yet.
+The [official DAV Admin icon](products/dav-admin/README.md), The key ring, is white with yellow and black since the founder's approval of December 27, 2026. It has a dark and a one-color version and rasters. The app is not released. External artwork rights remain separate.
 
 ## GoreeCloud Backup
 
