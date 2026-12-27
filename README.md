@@ -114,6 +114,8 @@ The [official DAV icon](products/dav/README.md), Kept on one ring, is white with
 
 The [official DAV Connect icon](products/dav-connect/README.md), The ring keeps turning, is white with yellow and black since the founder's approval of December 27, 2026. It has a dark, a yellow and a one-color version and rasters. The app is not released and still carries the earlier colors. External artwork rights remain separate.
 
+The [official Settings icon](products/settings/README.md), Two gears, was chosen by the founder on December 27, 2026. Its shapes and colors are preserved exactly, with rasters. The app does not exist yet.
+
 The [official Shade icon](products/shade/README.md), The blind, was approved by the founder on December 26, 2026. Its shapes and colors are preserved exactly, with rasters. The app does not exist yet.
 
 The [official DAV Admin icon](products/dav-admin/README.md), The key ring, is white with yellow and black since the founder's approval of December 27, 2026. It has a dark, a yellow and a one-color version and rasters. The app is not released. External artwork rights remain separate.

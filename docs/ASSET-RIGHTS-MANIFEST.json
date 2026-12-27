@@ -8316,6 +8316,83 @@
       "source_group": "founder_approved_product_identity_derivative",
       "external_artwork_license": null,
       "review_state": "copyright_and_trademark_review_required"
+    },
+    {
+      "path": "products/settings/app-icon.svg",
+      "git_blob_sha1": "d002402a8060880b39c6e58b495a10cc5818bbfa",
+      "source_group": "founder_approved_product_identity_derivative",
+      "external_artwork_license": null,
+      "review_state": "copyright_and_trademark_review_required"
+    },
+    {
+      "path": "products/settings/favicon.svg",
+      "git_blob_sha1": "d002402a8060880b39c6e58b495a10cc5818bbfa",
+      "source_group": "founder_approved_product_identity_derivative",
+      "external_artwork_license": null,
+      "review_state": "copyright_and_trademark_review_required"
+    },
+    {
+      "path": "products/settings/raster/favicon.ico",
+      "git_blob_sha1": "4ac0806c61df031c717a96ba128203f14ffe7bf9",
+      "source_group": "founder_approved_product_identity_derivative",
+      "external_artwork_license": null,
+      "review_state": "copyright_and_trademark_review_required"
+    },
+    {
+      "path": "products/settings/raster/icon-128.png",
+      "git_blob_sha1": "43f46f3239d74ee0b68e235f88b2abbf1a6da61c",
+      "source_group": "founder_approved_product_identity_derivative",
+      "external_artwork_license": null,
+      "review_state": "copyright_and_trademark_review_required"
+    },
+    {
+      "path": "products/settings/raster/icon-16.png",
+      "git_blob_sha1": "1c96a7135a33acb6141b0abfe53696a29667e6d4",
+      "source_group": "founder_approved_product_identity_derivative",
+      "external_artwork_license": null,
+      "review_state": "copyright_and_trademark_review_required"
+    },
+    {
+      "path": "products/settings/raster/icon-192.png",
+      "git_blob_sha1": "581b35ae914dacb021c8806145da2baace67ab9d",
+      "source_group": "founder_approved_product_identity_derivative",
+      "external_artwork_license": null,
+      "review_state": "copyright_and_trademark_review_required"
+    },
+    {
+      "path": "products/settings/raster/icon-256.png",
+      "git_blob_sha1": "3ee1e6d492baf080e7826eca442f58069676c7ef",
+      "source_group": "founder_approved_product_identity_derivative",
+      "external_artwork_license": null,
+      "review_state": "copyright_and_trademark_review_required"
+    },
+    {
+      "path": "products/settings/raster/icon-32.png",
+      "git_blob_sha1": "593d7eb1324cc18ef4473c6225f2de45f8cbb36b",
+      "source_group": "founder_approved_product_identity_derivative",
+      "external_artwork_license": null,
+      "review_state": "copyright_and_trademark_review_required"
+    },
+    {
+      "path": "products/settings/raster/icon-48.png",
+      "git_blob_sha1": "6a8fb254b91b80deaaab8c18d8b8605bebc0ac44",
+      "source_group": "founder_approved_product_identity_derivative",
+      "external_artwork_license": null,
+      "review_state": "copyright_and_trademark_review_required"
+    },
+    {
+      "path": "products/settings/raster/icon-512.png",
+      "git_blob_sha1": "e697bd781eec717bf5f123bbe49a65aa7a1595ba",
+      "source_group": "founder_approved_product_identity_derivative",
+      "external_artwork_license": null,
+      "review_state": "copyright_and_trademark_review_required"
+    },
+    {
+      "path": "products/settings/raster/icon-64.png",
+      "git_blob_sha1": "f860eeadf42f44364e21d4b75023a1e5d1126022",
+      "source_group": "founder_approved_product_identity_derivative",
+      "external_artwork_license": null,
+      "review_state": "copyright_and_trademark_review_required"
     }
   ]
 }
