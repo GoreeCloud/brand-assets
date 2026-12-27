@@ -7,6 +7,10 @@
     "dark": {
       "source": "../app-icon-dark.svg",
       "source_git_blob_sha": "b1cb2c212466379b3f4f2dc4d3324bea6f99a466"
+    },
+    "yellow": {
+      "source": "../app-icon-yellow.svg",
+      "source_git_blob_sha": "5277f9897c56375d83c9bd21b847adab687b30a5"
     }
   },
   "generator": "npm run icons:build (sharp 0.35.5)",
@@ -133,6 +137,62 @@
       "width": 512,
       "height": 512,
       "bytes": 24587
+    },
+    "icon-yellow-16.png": {
+      "sha256": "ec7bb00afd729471c0f5bb550f298df663e867bbc2184b6ccf50a341d01b17a2",
+      "mime": "image/png",
+      "width": 16,
+      "height": 16,
+      "bytes": 632
+    },
+    "icon-yellow-32.png": {
+      "sha256": "9cecaa7b5259ef3f1f0d0d5bd993818fa3b05b891d126408155d89256d89e853",
+      "mime": "image/png",
+      "width": 32,
+      "height": 32,
+      "bytes": 1308
+    },
+    "icon-yellow-48.png": {
+      "sha256": "d3668efdd34f327bcbb241cfd0daea5dd71741acc2cd6a382c9d4cee663b5f11",
+      "mime": "image/png",
+      "width": 48,
+      "height": 48,
+      "bytes": 2015
+    },
+    "icon-yellow-64.png": {
+      "sha256": "8f832ab70ff85ee9719ffec345cbbe9b5cf68bb321db7b6e33cc7f6c0345409d",
+      "mime": "image/png",
+      "width": 64,
+      "height": 64,
+      "bytes": 2609
+    },
+    "icon-yellow-128.png": {
+      "sha256": "9f8c03ada27642c5cff7c7408bbc30a6e3696a9757afbbd6c6f99ff0a0c89694",
+      "mime": "image/png",
+      "width": 128,
+      "height": 128,
+      "bytes": 5234
+    },
+    "icon-yellow-192.png": {
+      "sha256": "3bf7b7cc335512d14d99323104e1fc7a495c16217ea045c83f2129406e8df69b",
+      "mime": "image/png",
+      "width": 192,
+      "height": 192,
+      "bytes": 7902
+    },
+    "icon-yellow-256.png": {
+      "sha256": "8a43b5dd7284f192856abc557b1fd063c61b0eef143606ef7659d67eb8d95660",
+      "mime": "image/png",
+      "width": 256,
+      "height": 256,
+      "bytes": 10991
+    },
+    "icon-yellow-512.png": {
+      "sha256": "f2861075d446e28220b8196a018b2e3931b709187eb1780ac8ba7e136989f851",
+      "mime": "image/png",
+      "width": 512,
+      "height": 512,
+      "bytes": 24548
     }
   }
 }

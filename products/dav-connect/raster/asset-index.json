@@ -7,6 +7,10 @@
     "dark": {
       "source": "../app-icon-dark.svg",
       "source_git_blob_sha": "6d750524837c523422b6e21dc7b687f4f4de9f72"
+    },
+    "yellow": {
+      "source": "../app-icon-yellow.svg",
+      "source_git_blob_sha": "dbdddbcb67a54866eaaddc5d3510830aa249304f"
     }
   },
   "generator": "npm run icons:build (sharp 0.35.5)",
@@ -133,6 +137,62 @@
       "width": 512,
       "height": 512,
       "bytes": 26164
+    },
+    "icon-yellow-16.png": {
+      "sha256": "3a4e14a334d4d2549f225c53701791b428b6795cb2444654367ed41670672d74",
+      "mime": "image/png",
+      "width": 16,
+      "height": 16,
+      "bytes": 655
+    },
+    "icon-yellow-32.png": {
+      "sha256": "f6a76d8a52514c5d14850dd05fbf27eab15c0526958cd90c90ea529f0bffce42",
+      "mime": "image/png",
+      "width": 32,
+      "height": 32,
+      "bytes": 1369
+    },
+    "icon-yellow-48.png": {
+      "sha256": "aea754bcfeeb2588fd325f9d24f71b3934fafa4f364717a5dc3ea5d1713dc46c",
+      "mime": "image/png",
+      "width": 48,
+      "height": 48,
+      "bytes": 2105
+    },
+    "icon-yellow-64.png": {
+      "sha256": "a33425ce0f39e60330269578270161fbef5be8a0dff35ff0601b7d4b183376b7",
+      "mime": "image/png",
+      "width": 64,
+      "height": 64,
+      "bytes": 2836
+    },
+    "icon-yellow-128.png": {
+      "sha256": "a4c09e4b5b83d7a7fb6f7731de0c6be04c083c8088219cfab560c648daf743af",
+      "mime": "image/png",
+      "width": 128,
+      "height": 128,
+      "bytes": 5563
+    },
+    "icon-yellow-192.png": {
+      "sha256": "97106421f5263abdfc5c763a65b35a20a0e2e31981e0ca41acbb999081c89f9a",
+      "mime": "image/png",
+      "width": 192,
+      "height": 192,
+      "bytes": 8664
+    },
+    "icon-yellow-256.png": {
+      "sha256": "fff2358a520c67c9afa3b84a070c09021b6f88a4708b6383581f7efcf4f53c6a",
+      "mime": "image/png",
+      "width": 256,
+      "height": 256,
+      "bytes": 11638
+    },
+    "icon-yellow-512.png": {
+      "sha256": "f0fa4e08b2b4bbbc955adbbc31f3a348e717e8db9babb29c186b0f5b8cfffc4c",
+      "mime": "image/png",
+      "width": 512,
+      "height": 512,
+      "bytes": 26227
     }
   }
 }
