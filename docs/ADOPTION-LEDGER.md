@@ -1,6 +1,8 @@
 # GoreeCloud central brand asset adoption ledger
 
-**Scope and last targeted review:** This selective, non-exhaustive brand asset adoption ledger originated October 29, 2026 and was updated for the current Photos source on November 7, 2026. The canonical GoreeCloud GitHub repository index in Google Drive remains authoritative for current repository counts; this file does not assert an owner-wide source audit. Repository count is not product count, and private/non-GitHub products are excluded.
+Revision: 1 · Last edited: 2026-12-09T18:32Z
+
+**Scope and last targeted review:** This selective, non-exhaustive brand asset adoption ledger originated October 29, 2026 and was updated for the current Photos source on November 7, 2026. GitHub is authoritative for live repository existence and state; the GoreeCloud repository reference is maintained in OpenCloud. This ledger is not an owner-wide repository audit. A retired or recreated repository can reuse a name without inheriting its former asset-adoption evidence. Repository count is not product count, and private/non-GitHub products are excluded.
 
 As GoreeCloud's founder, I require official, correctly integrated icons, logos, artwork and applicable favicons in **all application and service lifecycle stages**, including development and alpha. The central repository owns their masters. This ledger tracks where real evidence exists rather than treating the existence of a public repository as proof of compliant artwork.
 
