@@ -116,6 +116,8 @@ The [official DAV Connect icon](products/dav-connect/README.md), The ring keeps 
 
 The [official Dictation icon](products/dictation/README.md), Mic on the page, was chosen by the founder on January 1, 2027. It has a dark, a light and a one-color version, a simpler drawing for browser tabs, Android layers and rasters. The app does not exist yet.
 
+The [official Calendar icon](products/calendar/README.md), Everyone together, was chosen by the founder on January 1, 2027. It has a dark, a light and a one-color version, a simpler drawing for browser tabs, Android layers and rasters. The app has no screens yet.
+
 The [official Settings icon](products/settings/README.md), Two gears, was chosen by the founder on December 27, 2026. Its shapes and colors are preserved exactly, with rasters. The app does not exist yet.
 
 The [official Shade icon](products/shade/README.md), The blind, was approved by the founder on December 26, 2026. Its shapes and colors are preserved exactly, with rasters. The app does not exist yet.
