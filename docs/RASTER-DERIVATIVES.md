@@ -43,6 +43,7 @@ As GoreeCloud's founder, I require real, traceable, officially branded app icons
 | GoreeCloud Backup | [Backup app icon](../products/backup/app-icon.svg) | [Backup rasters](../products/backup/raster/asset-index.json) |
 | GoreeCloud DAV | [DAV app icon](../products/dav/app-icon.svg) | [DAV rasters](../products/dav/raster/asset-index.json) |
 | GoreeCloud DAV Connect | [DAV Connect app icon](../products/dav-connect/app-icon.svg) | [DAV Connect rasters](../products/dav-connect/raster/asset-index.json) |
+| GoreeCloud Dictation | [Dictation app icon](../products/dictation/app-icon.svg) | [Dictation rasters](../products/dictation/raster/asset-index.json) |
 | GoreeCloud Settings | [Settings app icon](../products/settings/app-icon.svg) | [Settings rasters](../products/settings/raster/asset-index.json) |
 | GoreeCloud Shade | [Shade app icon](../products/shade/app-icon.svg) | [Shade rasters](../products/shade/raster/asset-index.json) |
 | GoreeCloud DAV Admin | [DAV Admin app icon](../products/dav-admin/app-icon.svg) | [DAV Admin rasters](../products/dav-admin/raster/asset-index.json) |

@@ -34,6 +34,8 @@ const expected={
   'products/goreeshield/app-icon.svg':'eb641a600b2a601714863046dda39a25d2a5a601',
   'products/goreeshield/favicon.svg':'eb641a600b2a601714863046dda39a25d2a5a601',
   'products/goreeshield/monochrome.svg':'6f90e179d8ea6dbfd6d673dbffdf161d92bcaaba',
+  'products/dictation/app-icon.svg':'58e54bed6bf3b1e5c8d161da214887af48f2715d',
+  'products/dictation/favicon.svg':'58e54bed6bf3b1e5c8d161da214887af48f2715d',
   'products/settings/app-icon.svg':'d002402a8060880b39c6e58b495a10cc5818bbfa',
   'products/settings/favicon.svg':'d002402a8060880b39c6e58b495a10cc5818bbfa',
   'products/shade/app-icon.svg':'68ae1e788d853dc16549bf542baa488e2c33e965',
