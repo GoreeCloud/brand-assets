@@ -114,7 +114,7 @@ The [official DAV icon](products/dav/README.md), Kept on one ring, is white with
 
 The [official DAV Connect icon](products/dav-connect/README.md), The ring keeps turning, is white with yellow and black since the founder's approval of December 27, 2026. It has a dark, a yellow and a one-color version and rasters. The app is not released and still carries the earlier colors. External artwork rights remain separate.
 
-The [official Dictation icon](products/dictation/README.md), Mic on the page, was chosen by the founder on January 1, 2027. Its shapes and colors are preserved exactly, with rasters. The app does not exist yet.
+The [official Dictation icon](products/dictation/README.md), Mic on the page, was chosen by the founder on January 1, 2027. It has a dark, a light and a one-color version, a simpler drawing for browser tabs, Android layers and rasters. The app does not exist yet.
 
 The [official Settings icon](products/settings/README.md), Two gears, was chosen by the founder on December 27, 2026. Its shapes and colors are preserved exactly, with rasters. The app does not exist yet.
 
