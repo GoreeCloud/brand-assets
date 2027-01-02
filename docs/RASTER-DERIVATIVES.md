@@ -62,6 +62,7 @@ As GoreeCloud's founder, I require real, traceable, officially branded app icons
 | GoreeCloud Home | [Home app icon](../products/home/app-icon.svg) | [Home rasters](../products/home/raster/asset-index.json) |
 | GoreeCloud Gateway | [Gateway app icon](../products/gateway/app-icon.svg) | [Gateway rasters](../products/gateway/raster/asset-index.json) |
 | GoreeCloud App Store | [App Store app icon](../products/app-store/app-icon.svg) | [App Store rasters](../products/app-store/raster/asset-index.json) |
+| GoreeCloud App Explorer | [App Explorer app icon](../products/app-explorer/app-icon.svg) | [App Explorer rasters](../products/app-explorer/raster/asset-index.json) |
 | Lite Browser | [Lite Browser app icon](../products/lite-browser/app-icon.svg) | [Lite Browser rasters](../products/lite-browser/raster/asset-index.json) |
 | GoreeCloud Work | [Work app icon](../products/work/app-icon.svg) | [Work rasters](../products/work/raster/asset-index.json) |
 | GoreeCloud Context | [Context app icon](../products/context/app-icon.svg) | [Context rasters](../products/context/raster/asset-index.json) |
