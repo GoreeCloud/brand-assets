@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="GoreeCloud Dictation">
+  <rect width="128" height="128" rx="30" fill="#5A35E0"/>
+  <path d="M26 27C26 20 31 15 38 15H73L96 38V101C96 108 91 113 84 113H38C31 113 26 108 26 101Z" fill="#FFFFFF"/>
+  <path d="M73 15L96 38H81C76 38 73 35 73 30Z" fill="#CBBEFF"/>
+  <path d="M41 38H58M41 55H58M41 72H52" stroke="#2A1670" stroke-width="7" stroke-linecap="round"/>
+  <g stroke="#5A35E0" stroke-width="18" stroke-linecap="round" stroke-linejoin="round" fill="#5A35E0"><rect x="77" y="52" width="20" height="34" rx="10"/><path d="M67 76C67 89 76 96 87 96S107 89 107 76M87 97V110M77 111H97" fill="none"/></g>
+  <rect x="75" y="50" width="24" height="38" rx="12" fill="#FF6A3D"/>
+  <path d="M67 76C67 89 76 96 87 96S107 89 107 76M87 97V110M77 111H97" fill="none" stroke="#FFFFFF" stroke-width="6.5" stroke-linecap="round"/>
+</svg>

@@ -61,6 +61,7 @@ As GoreeCloud's founder, I require official, correctly integrated icons, logos, 
 | [`backup`](https://github.com/GoreeCloud/backup) | Icon approved; not in use yet | Founder choice of December 23, 2026: [Backup icon](../products/backup/README.md). Backup has no app or site yet |
 | [`dav`](https://github.com/GoreeCloud/dav) | Icon approved; not in use yet | Founder choice of December 23, 2026: [DAV icon](../products/dav/README.md). DAV has no app or site yet. White with yellow and black since December 27, 2026 |
 | [`dav`](https://github.com/GoreeCloud/dav), DAV Connect | Icon approved; the app does not exist yet | Founder choice of December 24, 2026: [DAV Connect icon](../products/dav-connect/README.md). White with yellow and black since December 27, 2026 |
+| Dictation, its repository is not created yet | Icon approved; the app does not exist yet | Founder choice of January 1, 2027: [Dictation icon](../products/dictation/README.md) |
 | Settings, its repository is not created yet | Icon approved; the app does not exist yet | Founder choice of December 27, 2026: [Settings icon](../products/settings/README.md) |
 | [`shade`](https://github.com/GoreeCloud/shade) | Icon in the app since version 0.1.0-dev, no release yet | Founder choice of December 26, 2026: [Shade icon](../products/shade/README.md) |
 | [`dav`](https://github.com/GoreeCloud/dav), DAV Admin | Icon approved; the app does not exist yet | Founder choice of December 26, 2026: [DAV Admin icon](../products/dav-admin/README.md). White with yellow and black since December 27, 2026 |
