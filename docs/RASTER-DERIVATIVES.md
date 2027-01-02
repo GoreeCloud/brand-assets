@@ -28,6 +28,7 @@ As GoreeCloud's founder, I require real, traceable, officially branded app icons
 | GoreeCloud Identity Admin | [Identity Admin app icon](../products/identity-admin/app-icon.svg) | [Identity Admin rasters](../products/identity-admin/raster/asset-index.json) |
 | GoreeCloud Files | [Files app icon](../products/files/app-icon.svg) | [Files rasters](../products/files/raster/asset-index.json) |
 | GoreeCloud Terminal | [Terminal app icon](../products/terminal/app-icon.svg) | [Terminal rasters](../products/terminal/raster/asset-index.json) |
+| GoreeCloud Terminal Remote | [Terminal Remote app icon](../products/terminal-remote/app-icon.svg) | [Terminal Remote rasters](../products/terminal-remote/raster/asset-index.json) |
 | GoreeCloud Clock | [Clock app icon](../products/clock/app-icon.svg) | [Clock rasters](../products/clock/raster/asset-index.json) |
 | GoreeCloud Sync | [Sync app icon](../products/sync/app-icon.svg) | [Sync rasters](../products/sync/raster/asset-index.json) |
 | GoreeCloud VPN | [VPN app icon](../products/vpn/app-icon.svg) | [VPN rasters](../products/vpn/raster/asset-index.json) |
