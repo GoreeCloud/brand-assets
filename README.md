@@ -68,6 +68,10 @@ The [official Gateway icon](products/gateway/README.md), One Server in Front, wa
 
 The [official App Store icon](products/app-store/README.md), A bag full of apps, was approved by the founder on December 26, 2026, with a dark, a light and a one-color version and rasters. The app is not built yet, and external artwork rights remain separate.
 
+## GoreeCloud App Explorer
+
+The [official App Explorer icon](products/app-explorer/README.md), Shop and magnifier, was approved by the founder on January 1, 2027, with a dark, a light and a one-color version and rasters. The app is not built yet, and external artwork rights remain separate.
+
 ## Lite Browser
 
 The [official Lite Browser icon](products/lite-browser/README.md) was approved by the founder on December 22, 2026, and its dark, light and one-color versions on December 26, 2026, with rasters. The Android app uses the standard and the one-color version. External artwork rights remain separate.
