@@ -1,6 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="GoreeCloud Contacts">
-  <rect x="4" y="4" width="120" height="120" rx="30" fill="#00697A"/>
-  <path d="M35 30H88Q96 30 96 38V90Q96 98 88 98H35Q28 98 28 91V37Q28 30 35 30Z" fill="#C4F2F4"/>
-  <path d="M96 42H103V53H96ZM96 61H103V72H96ZM96 80H103V91H96Z" fill="#FFFFFF"/>
-  <path d="M62 43A13 13 0 1 1 62 69A13 13 0 1 1 62 43ZM42 88V84C42 75 51 72 62 72C73 72 82 75 82 84V88Z" fill="#064D58"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="GoreeCloud Contacts"><defs><clipPath id="c"><rect x="26" y="40" width="76" height="70" rx="13"/></clipPath></defs><rect width="128" height="128" rx="30" fill="#00697A"/><rect x="28" y="8" width="30" height="26" rx="8" fill="#FF7A59"/><rect x="70" y="8" width="30" height="26" rx="8" fill="#FFB938"/><rect x="18" y="19" width="92" height="40" rx="12" fill="#B9E4E6"/><circle cx="13" cy="80" r="13" fill="#FFB938"/><circle cx="115" cy="80" r="13" fill="#FFB938"/><rect x="11" y="28" width="106" height="94" rx="22" fill="#00697A"/><rect x="17" y="33" width="94" height="84" rx="18" fill="#FFFFFF"/><g clip-path="url(#c)"><rect x="26" y="40" width="76" height="70" fill="#FFD58A"/><path d="M31 118V108Q31 87 64 87T97 108V118Z" fill="#00697A"/><circle cx="64" cy="66" r="19" fill="#8A4B2B"/><path d="M44.300 68.500Q43 43.500 64.500 43.500Q86 43.500 83.700 68.500Q80.500 58 69.200 54.500Q56.200 61.500 44.300 68.500Z" fill="#2A1610"/></g></svg>

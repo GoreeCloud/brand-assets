@@ -188,7 +188,7 @@ The [official GoreeCloud Launcher icon](products/launcher/README.md), a home tha
 
 ## GoreeCloud Contacts
 
-The first-party [Contacts app icon and favicon](products/contacts/README.md) are centrally maintained from original source vectors. Consumer build and founder visual acceptance are separate gates.
+The [official Contacts icon](products/contacts/README.md), The card wheel, was approved by the founder on January 1, 2027, with a dark, a light and a one-color version, a simpler drawing for browser tabs, Android layers and rasters. It replaces the flat contact book of November 30, 2026. External artwork rights remain separate.
 
 ## Verified asset recovery
 
