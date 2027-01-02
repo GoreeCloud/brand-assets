@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="GoreeCloud Dictation, one color">
+  <mask id="m" maskUnits="userSpaceOnUse" x="0" y="0" width="128" height="128">
+    <path d="M26 27C26 20 31 15 38 15H73L96 38V101C96 108 91 113 84 113H38C31 113 26 108 26 101Z" fill="#fff"/>
+    <path d="M73 12V30C73 35 76 38 81 38H99" fill="none" stroke="#000" stroke-width="5"/>
+    <path d="M41 38H58M41 55H58M41 72H52" stroke="#000" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    <g stroke="#000" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"><rect x="77" y="52" width="20" height="34" rx="10"/><path d="M67 76C67 89 76 96 87 96S107 89 107 76M87 97V110M77 111H97" fill="none"/></g>
+  </mask>
+  <rect width="128" height="128" fill="#1B1F20" mask="url(#m)"/>
+  <rect x="75" y="50" width="24" height="38" rx="12" fill="#1B1F20"/>
+  <path d="M67 76C67 89 76 96 87 96S107 89 107 76M87 97V110M77 111H97" fill="none" stroke="#1B1F20" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
